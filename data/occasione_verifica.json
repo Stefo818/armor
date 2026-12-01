@@ -1,6 +1,6 @@
 {
  "protocollo": "3e0aa440e3b531aa4c7b6630",
- "asof": "2026-11-20",
+ "asof": "2026-11-30",
  "epoche": [
   {
    "periodo": "1928-1949",
@@ -145,7 +145,7 @@
   {
    "periodo": "2008-2026",
    "tutti": {
-    "giorni": 4753,
+    "giorni": 4758,
     "gruppi": 1,
     "m6": 6.8,
     "m12": 13.7,
@@ -174,7 +174,7 @@
     "m6": 7.6,
     "m12": 18.5,
     "pos12": 71,
-    "discesa6m": -12.9
+    "discesa6m": -12.8
    }
   }
  ],
@@ -301,7 +301,7 @@
     "abilita": 5.9
    },
    "2013-2026": {
-    "n": 698,
+    "n": 699,
     "copertura": 79,
     "copertura_storica": 83,
     "abilita": 5.6
@@ -316,10 +316,10 @@
     "abilita": 2.2
    },
    "2013-2026": {
-    "n": 695,
+    "n": 696,
     "copertura": 78,
     "copertura_storica": 82,
-    "abilita": 4.3
+    "abilita": 4.2
    },
    "regge": true
   },
@@ -331,7 +331,7 @@
     "abilita": -0.3
    },
    "2013-2026": {
-    "n": 686,
+    "n": 687,
     "copertura": 80,
     "copertura_storica": 82,
     "abilita": 1.9
@@ -346,7 +346,7 @@
     "abilita": 1.5
    },
    "2013-2026": {
-    "n": 674,
+    "n": 675,
     "copertura": 79,
     "copertura_storica": 86,
     "abilita": 3.1
@@ -361,10 +361,10 @@
     "abilita": 1.4
    },
    "2013-2026": {
-    "n": 649,
+    "n": 650,
     "copertura": 76,
     "copertura_storica": 86,
-    "abilita": 0.8
+    "abilita": 0.9
    },
    "regge": true
   }
@@ -536,15 +536,15 @@
    "1995-2010": [
     {
      "giorni": 46,
-     "discesa": 5.8
+     "discesa": 5.9
     },
     {
      "giorni": 42,
-     "discesa": 25.2
+     "discesa": 25.3
     },
     {
      "giorni": 10,
-     "discesa": 39.0
+     "discesa": 38.5
     },
     {
      "giorni": 2,
@@ -557,22 +557,22 @@
    "2011-2026": [
     {
      "giorni": 65,
-     "discesa": 5.9
+     "discesa": 6.0
     },
     {
      "giorni": 29,
-     "discesa": 22.9
+     "discesa": 23.0
     },
     {
      "giorni": 6,
-     "discesa": 24.7
+     "discesa": 24.4
     },
     {
      "giorni": 0,
      "discesa": 35.3
     },
     {
-     "base": 12.0
+     "base": 12.1
     }
    ],
    "1995-2026": [
@@ -582,11 +582,11 @@
     },
     {
      "giorni": 36,
-     "discesa": 24.2
+     "discesa": 24.4
     },
     {
      "giorni": 8,
-     "discesa": 34.0
+     "discesa": 33.6
     },
     {
      "giorni": 1,
@@ -600,20 +600,20 @@
   "economia": {
    "1995-2010": [
     {
-     "giorni": 25,
-     "discesa": 5.1
+     "giorni": 90,
+     "discesa": 15.5
     },
     {
-     "giorni": 24,
-     "discesa": 8.9
+     "giorni": 5,
+     "discesa": 39.7
     },
     {
-     "giorni": 23,
-     "discesa": 13.6
+     "giorni": 3,
+     "discesa": 50.4
     },
     {
-     "giorni": 28,
-     "discesa": 40.9
+     "giorni": 2,
+     "discesa": 24.4
     },
     {
      "base": 18.1
@@ -621,41 +621,41 @@
    ],
    "2011-2026": [
     {
-     "giorni": 34,
-     "discesa": 8.3
+     "giorni": 98,
+     "discesa": 12.4
     },
     {
-     "giorni": 24,
-     "discesa": 17.4
+     "giorni": 0,
+     "discesa": 0.0
     },
     {
-     "giorni": 26,
-     "discesa": 14.3
+     "giorni": 0,
+     "discesa": 0.0
     },
     {
-     "giorni": 16,
-     "discesa": 8.1
+     "giorni": 2,
+     "discesa": 0.0
     },
     {
-     "base": 12.0
+     "base": 12.1
     }
    ],
    "1995-2026": [
     {
-     "giorni": 30,
-     "discesa": 7.0
+     "giorni": 94,
+     "discesa": 13.9
     },
     {
-     "giorni": 24,
-     "discesa": 13.1
+     "giorni": 3,
+     "discesa": 37.6
     },
     {
-     "giorni": 24,
-     "discesa": 14.0
+     "giorni": 2,
+     "discesa": 45.3
     },
     {
-     "giorni": 22,
-     "discesa": 29.2
+     "giorni": 2,
+     "discesa": 13.3
     },
     {
      "base": 15.1

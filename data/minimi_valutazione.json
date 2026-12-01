@@ -1,20 +1,20 @@
 {
  "protocollo": "PROTOCOLLO_MINIMI.md",
- "asof": "2026-11-13",
+ "asof": "2026-11-30",
  "scale": {
   "1s": {
    "nome": "1 settimana",
    "tolleranza": 0.01,
-   "n_giorni": 1857,
-   "n_candidati": 1036,
+   "n_giorni": 1859,
+   "n_candidati": 1038,
    "tutto": {
-    "n": 1036,
+    "n": 1038,
     "risparmio": 4.1,
     "ic90": [
      2.0,
-     6.8
+     6.5
     ],
-    "auc": 0.617,
+    "auc": 0.616,
     "freq": 0.6,
     "q_media": 0.615
    },
@@ -30,20 +30,20 @@
     "q_media": 0.603
    },
    "conferma": {
-    "n": 391,
-    "risparmio": 3.6,
+    "n": 393,
+    "risparmio": 3.5,
     "ic90": [
      1.0,
-     6.8
+     6.9
     ],
-    "auc": 0.62,
+    "auc": 0.619,
     "freq": 0.606,
     "q_media": 0.635
    },
    "fasce": [
     {
      "fascia": "bassa",
-     "n": 282,
+     "n": 284,
      "q_media": 0.489,
      "reale": 0.475
     },
@@ -61,9 +61,9 @@
     }
    ],
    "copertura80": {
-    "tutto": 0.789,
+    "tutto": 0.788,
     "taratura": 0.788,
-    "conferma": 0.79
+    "conferma": 0.789
    },
    "calibrazione_adottata": false,
    "prove": {
@@ -81,9 +81,9 @@
       "positivi": 0.6951
      },
      "tutti": {
-      "n": 1853,
+      "n": 1855,
       "mediana": 0.0123,
-      "positivi": 0.6426
+      "positivi": 0.6419
      }
     },
     "3m": {
@@ -93,9 +93,9 @@
       "positivi": 0.8293
      },
      "tutti": {
-      "n": 1845,
-      "mediana": 0.0321,
-      "positivi": 0.697
+      "n": 1847,
+      "mediana": 0.032,
+      "positivi": 0.6962
      }
     },
     "12m": {
@@ -105,9 +105,9 @@
       "positivi": 0.7927
      },
      "tutti": {
-      "n": 1807,
-      "mediana": 0.1187,
-      "positivi": 0.7847
+      "n": 1809,
+      "mediana": 0.1186,
+      "positivi": 0.7849
      }
     }
    }
@@ -115,17 +115,17 @@
   "1m": {
    "nome": "1 mese",
    "tolleranza": 0.02,
-   "n_giorni": 1853,
-   "n_candidati": 619,
+   "n_giorni": 1855,
+   "n_candidati": 621,
    "tutto": {
-    "n": 619,
-    "risparmio": 5.3,
+    "n": 621,
+    "risparmio": 5.2,
     "ic90": [
-     0.9,
-     9.8
+     0.7,
+     9.9
     ],
     "auc": 0.617,
-    "freq": 0.538,
+    "freq": 0.536,
     "q_media": 0.547
    },
    "taratura": {
@@ -140,14 +140,14 @@
     "q_media": 0.542
    },
    "conferma": {
-    "n": 218,
-    "risparmio": 1.2,
+    "n": 220,
+    "risparmio": 1.1,
     "ic90": [
-     -6.6,
-     9.4
+     -6.3,
+     9.6
     ],
-    "auc": 0.565,
-    "freq": 0.541,
+    "auc": 0.564,
+    "freq": 0.536,
     "q_media": 0.555
    },
    "fasce": [
@@ -159,9 +159,9 @@
     },
     {
      "fascia": "media",
-     "n": 304,
-     "q_media": 0.635,
-     "reale": 0.622
+     "n": 306,
+     "q_media": 0.634,
+     "reale": 0.618
     },
     {
      "fascia": "alta",
@@ -171,9 +171,9 @@
     }
    ],
    "copertura80": {
-    "tutto": 0.79,
+    "tutto": 0.789,
     "taratura": 0.783,
-    "conferma": 0.803
+    "conferma": 0.8
    },
    "calibrazione_adottata": false,
    "prove": {
@@ -191,9 +191,9 @@
       "positivi": 0.75
      },
      "tutti": {
-      "n": 1853,
+      "n": 1855,
       "mediana": 0.0123,
-      "positivi": 0.6426
+      "positivi": 0.6419
      }
     },
     "3m": {
@@ -203,9 +203,9 @@
       "positivi": 0.75
      },
      "tutti": {
-      "n": 1845,
-      "mediana": 0.0321,
-      "positivi": 0.697
+      "n": 1847,
+      "mediana": 0.032,
+      "positivi": 0.6962
      }
     },
     "12m": {
@@ -215,9 +215,9 @@
       "positivi": 0.5
      },
      "tutti": {
-      "n": 1807,
-      "mediana": 0.1187,
-      "positivi": 0.7847
+      "n": 1809,
+      "mediana": 0.1186,
+      "positivi": 0.7849
      }
     }
    }
@@ -225,7 +225,7 @@
   "3m": {
    "nome": "3 mesi",
    "tolleranza": 0.04,
-   "n_giorni": 1845,
+   "n_giorni": 1847,
    "n_candidati": 469,
    "tutto": {
     "n": 469,
@@ -301,9 +301,9 @@
       "positivi": 0.5882
      },
      "tutti": {
-      "n": 1853,
+      "n": 1855,
       "mediana": 0.0123,
-      "positivi": 0.6426
+      "positivi": 0.6419
      }
     },
     "3m": {
@@ -313,9 +313,9 @@
       "positivi": 0.6471
      },
      "tutti": {
-      "n": 1845,
-      "mediana": 0.0321,
-      "positivi": 0.697
+      "n": 1847,
+      "mediana": 0.032,
+      "positivi": 0.6962
      }
     },
     "12m": {
@@ -325,9 +325,9 @@
       "positivi": 0.4118
      },
      "tutti": {
-      "n": 1807,
-      "mediana": 0.1187,
-      "positivi": 0.7847
+      "n": 1809,
+      "mediana": 0.1186,
+      "positivi": 0.7849
      }
     }
    }
@@ -335,7 +335,7 @@
   "1a": {
    "nome": "1 anno",
    "tolleranza": 0.08,
-   "n_giorni": 1807,
+   "n_giorni": 1809,
    "n_candidati": 236,
    "tutto": {
     "n": 236,
@@ -411,9 +411,9 @@
       "positivi": 0.8
      },
      "tutti": {
-      "n": 1853,
+      "n": 1855,
       "mediana": 0.0123,
-      "positivi": 0.6426
+      "positivi": 0.6419
      }
     },
     "3m": {
@@ -423,9 +423,9 @@
       "positivi": 0.7
      },
      "tutti": {
-      "n": 1845,
-      "mediana": 0.0321,
-      "positivi": 0.697
+      "n": 1847,
+      "mediana": 0.032,
+      "positivi": 0.6962
      }
     },
     "12m": {
@@ -435,9 +435,9 @@
       "positivi": 0.8
      },
      "tutti": {
-      "n": 1807,
-      "mediana": 0.1187,
-      "positivi": 0.7847
+      "n": 1809,
+      "mediana": 0.1186,
+      "positivi": 0.7849
      }
     }
    }
