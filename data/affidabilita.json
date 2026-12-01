@@ -1,10 +1,10 @@
 {
- "asof": "2026-11-27",
+ "asof": "2026-11-30",
  "segnali": [
   {
    "id": "disaccordo",
    "acceso": true,
-   "dettaglio": "1 mese: calo ≥10% → A1 5%, sfidante 11%; 3 mesi: calo ≥10% → A1 10%, sfidante 25%"
+   "dettaglio": "1 mese: calo ≥10% → A1 5%, sfidante 10%; 3 mesi: calo ≥10% → A1 10%, sfidante 23%"
   },
   {
    "id": "dati",
@@ -14,9 +14,9 @@
   {
    "id": "mai_visto",
    "acceso": false,
-   "dettaglio": "distanza dalla norma 3.5, limite 8.9 (superato solo dall'1% dei 9294 giorni di storia)",
-   "valore": 3.4750576520925027,
-   "soglia": 8.93696124191602
+   "dettaglio": "distanza dalla norma 3.7, limite 8.9 (superato solo dall'1% dei 9295 giorni di storia)",
+   "valore": 3.7190144226746398,
+   "soglia": 8.935991068728223
   },
   {
    "id": "errori",
@@ -27,54 +27,54 @@
   {
    "id": "instabilita",
    "acceso": true,
-   "dettaglio": "a 3 mesi la probabilità va da 22% a 30% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
+   "dettaglio": "a 3 mesi la probabilità va da 22% a 29% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
    "per_finestra": {
     "dal 1950": {
-     "1m": 0.14366666666666666,
-     "3m": 0.29633333333333334
+     "1m": 0.13933333333333334,
+     "3m": 0.28833333333333333
     },
     "dal 1990": {
-     "1m": 0.14766666666666667,
-     "3m": 0.2823333333333333
+     "1m": 0.13366666666666666,
+     "3m": 0.27466666666666667
     },
     "ultimi 15 anni": {
-     "1m": 0.12033333333333333,
-     "3m": 0.21833333333333332
+     "1m": 0.12266666666666666,
+     "3m": 0.222
     }
    }
   }
  ],
  "livello": "bassa",
  "n_accesi": 2,
- "avviso": "Stima poco affidabile: disaccordo tra i modelli (1 mese: calo ≥10% → A1 5%, sfidante 11%; 3 mesi: calo ≥10% → A1 10%, sfidante 25%); stima instabile (a 3 mesi la probabilità va da 22% a 30% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)).",
+ "avviso": "Stima poco affidabile: disaccordo tra i modelli (1 mese: calo ≥10% → A1 5%, sfidante 10%; 3 mesi: calo ≥10% → A1 10%, sfidante 23%); stima instabile (a 3 mesi la probabilità va da 22% a 29% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)).",
  "orizzonti": [
   {
    "hz": "10g",
    "soglia": 5,
-   "a1": 0.08441114882858859,
-   "sfidante": 0.1342,
-   "normale": 0.06225902025244531
+   "a1": 0.08064062478195928,
+   "sfidante": 0.1212,
+   "normale": 0.06229707792207792
   },
   {
    "hz": "1m",
    "soglia": 10,
-   "a1": 0.04798107567339433,
-   "sfidante": 0.11,
-   "normale": 0.05185786802030457
+   "a1": 0.04539704716113849,
+   "sfidante": 0.0968,
+   "normale": 0.05189636969057094
   },
   {
    "hz": "3m",
    "soglia": 10,
-   "a1": 0.09909066408614402,
-   "sfidante": 0.2516,
-   "normale": 0.15213765610381158
+   "a1": 0.09586462598584744,
+   "sfidante": 0.2272,
+   "normale": 0.15217214448421737
   },
   {
    "hz": "6m",
    "soglia": 10,
-   "a1": 0.1842647647992812,
-   "sfidante": 0.3276,
-   "normale": 0.2541190864600326
+   "a1": 0.1789372200042194,
+   "sfidante": 0.3012,
+   "normale": 0.25410872313527183
   }
  ]
 }

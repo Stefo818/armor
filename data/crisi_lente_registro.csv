@@ -1,2 +1,3 @@
-data,terreno,percentile,allarme,V,K,L,M
-2026-10-31,0.549,68.7,0,1.9168,0.0777,0.1599,0.0415
+data,score,chiave1,chiave2,boom,shock,stretta,allarme
+2026-10-31,,,,,,,0
+2026-11-30,0.7108,0.7108,0.3788,0.7108,0.7649,0.3788,0
