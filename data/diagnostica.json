@@ -1,14 +1,14 @@
 {
- "data_utc": "2026-12-01T12:06:49Z",
+ "data_utc": "2026-12-01T23:10:03Z",
  "oggi": "2026-12-01",
- "ultima_previsione": "2026-11-30",
- "giorni_da_ultima": 1,
+ "ultima_previsione": "2026-12-01",
+ "giorni_da_ultima": 0,
  "fonti": [
   {
    "nome": "aaa_d",
    "chiave": false,
-   "ultima_data": "2026-11-27",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-11-30",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -43,8 +43,8 @@
   {
    "nome": "armor_index",
    "chiave": false,
-   "ultima_data": "2026-11-27",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-11-30",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -57,8 +57,8 @@
   {
    "nome": "baa_d",
    "chiave": false,
-   "ultima_data": "2026-11-27",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-11-30",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -407,15 +407,15 @@
   {
    "nome": "breadth200",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "breadth50",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -1429,8 +1429,8 @@
   {
    "nome": "delinq_mut",
    "chiave": false,
-   "ultima_data": "2026-04-01",
-   "giorni_ritardo": 244,
+   "ultima_data": "2026-07-01",
+   "giorni_ritardo": 153,
    "stato": "ok"
   },
   {
@@ -1450,15 +1450,15 @@
   {
    "nome": "dgs10",
    "chiave": false,
-   "ultima_data": "2026-11-27",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-11-30",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dgs2",
    "chiave": false,
-   "ultima_data": "2026-11-27",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-11-30",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -4383,8 +4383,8 @@
   {
    "nome": "eem",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -4474,8 +4474,8 @@
   {
    "nome": "emb",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -6357,8 +6357,8 @@
   {
    "nome": "fedfunds",
    "chiave": false,
-   "ultima_data": "2026-11-27",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-11-30",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -6805,8 +6805,8 @@
   {
    "nome": "fvx",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -6987,22 +6987,22 @@
   {
    "nome": "gpr",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "gpr_act",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "gpr_threat",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7036,15 +7036,15 @@
   {
    "nome": "hy_oas",
    "chiave": true,
-   "ultima_data": "2026-11-27",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-11-30",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "hyg",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7057,8 +7057,8 @@
   {
    "nome": "ief",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7071,8 +7071,8 @@
   {
    "nome": "ig_oas",
    "chiave": false,
-   "ultima_data": "2026-11-27",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-11-30",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7106,8 +7106,8 @@
   {
    "nome": "irx",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7120,15 +7120,15 @@
   {
    "nome": "iwm",
    "chiave": true,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "iyt",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7239,22 +7239,22 @@
   {
    "nome": "jnk",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "jpy",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "kbe",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7267,15 +7267,15 @@
   {
    "nome": "kre",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "lqd",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7337,8 +7337,8 @@
   {
    "nome": "move",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7351,8 +7351,8 @@
   {
    "nome": "nasdaq100",
    "chiave": true,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7414,8 +7414,8 @@
   {
    "nome": "nh_nl",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7673,8 +7673,8 @@
   {
    "nome": "pput",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7715,8 +7715,8 @@
   {
    "nome": "real10y",
    "chiave": false,
-   "ultima_data": "2026-11-27",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-11-30",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7736,36 +7736,36 @@
   {
    "nome": "rel_banche",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "rel_cicl",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "rel_credito",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "rel_emergenti",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "rel_eqw",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7778,22 +7778,22 @@
   {
    "nome": "rel_semi",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "rel_small",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "rel_trasp",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7820,22 +7820,22 @@
   {
    "nome": "rrp",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "rsp",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "rut",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7862,78 +7862,78 @@
   {
    "nome": "sec_xlb",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sec_xlc",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sec_xle",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sec_xlf",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sec_xli",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sec_xlk",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sec_xlp",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sec_xlre",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sec_xlu",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sec_xlv",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sec_xly",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8191,8 +8191,8 @@
   {
    "nome": "shy",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8205,8 +8205,8 @@
   {
    "nome": "skew",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8233,50 +8233,50 @@
   {
    "nome": "smh",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sp500",
    "chiave": true,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sp_high",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sp_low",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sp_open",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "sp_vol",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "spy",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8338,15 +8338,15 @@
   {
    "nome": "tlt",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "tnx",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8380,8 +8380,8 @@
   {
    "nome": "tyx",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8401,8 +8401,8 @@
   {
    "nome": "urth",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8702,50 +8702,50 @@
   {
    "nome": "vix",
    "chiave": true,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "vix1y",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "vix3m",
    "chiave": true,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "vix6m",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "vix9d",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "vt",
    "chiave": true,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "vvix",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8758,15 +8758,15 @@
   {
    "nome": "vwce_ls",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "vxd",
    "chiave": false,
-   "ultima_data": "2026-11-30",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {

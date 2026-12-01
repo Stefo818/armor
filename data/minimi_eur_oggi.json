@@ -10,7 +10,7 @@
    "minimo_livello": 158.72,
    "minimo_data": "2026-11-25",
    "candidato": false,
-   "q": 0.5566326279191094,
+   "q": 0.5603249285006309,
    "q_grezza": 0.502,
    "r50": 0.009932377504879186,
    "r80": 0.02883379004139547,
@@ -20,9 +20,9 @@
    "fasce": [
     {
      "fascia": "bassa",
-     "n": 101,
-     "q_media": 0.501,
-     "reale": 0.545
+     "n": 102,
+     "q_media": 0.5,
+     "reale": 0.549
     },
     {
      "fascia": "media",
@@ -38,7 +38,7 @@
     }
    ],
    "copertura80": {
-    "tutto": 0.836,
+    "tutto": 0.837,
     "taratura": 0.827,
     "conferma": 0.845
    }
@@ -61,15 +61,15 @@
    "fasce": [
     {
      "fascia": "bassa",
-     "n": 159,
-     "q_media": 0.476,
-     "reale": 0.547
+     "n": 161,
+     "q_media": 0.477,
+     "reale": 0.54
     },
     {
      "fascia": "media",
-     "n": 96,
+     "n": 97,
      "q_media": 0.591,
-     "reale": 0.625
+     "reale": 0.619
     },
     {
      "fascia": "alta",
@@ -79,9 +79,9 @@
     }
    ],
    "copertura80": {
-    "tutto": 0.863,
+    "tutto": 0.857,
     "taratura": 0.848,
-    "conferma": 0.88
+    "conferma": 0.867
    }
   },
   "3m": {
