@@ -1,12 +1,12 @@
 {
-"date": "2026-12-02",
+"date": "2026-12-03",
 "fonte": "Yahoo Finance (bilanci trimestrali e annuali); contratti già firmati (RPO): SEC EDGAR",
 "pesi": "stimati dalla capitalizzazione",
 "aziende": [
 {
 "sym": "AAPL",
 "nome": "Apple",
-"cap_usd": 5101086365984.68,
+"cap_usd": 5100069450294.8,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -86,14 +86,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 4.25,
+"peso": 4.24,
 "ordine_statico": 1,
-"ps": 10.653141518740691
+"ps": 10.65101778548474
 },
 {
 "sym": "NVDA",
 "nome": "NVIDIA",
-"cap_usd": 3680000441894.5312,
+"cap_usd": 3663582869476.3184,
 "q": {
 "fine": "2026-07-31",
 "mesi": 3,
@@ -172,14 +172,14 @@
 "diminuiti": [],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 3.07,
+"peso": 3.04,
 "ordine_statico": 0,
-"ps": 12.146458686844301
+"ps": 12.09226973543933
 },
 {
 "sym": "GOOGL",
 "nome": "Alphabet (Google)",
-"cap_usd": 3603924494934.082,
+"cap_usd": 3585299280029.297,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -259,14 +259,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 3.0,
+"peso": 2.98,
 "ordine_statico": 4,
-"ps": 7.650052632221071
+"ps": 7.610516877654536
 },
 {
 "sym": "MSFT",
 "nome": "Microsoft",
-"cap_usd": 3520424603957.2866,
+"cap_usd": 3538878815266.332,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -345,14 +345,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 2.93,
+"peso": 2.94,
 "ordine_statico": 2,
-"ps": 10.161568514359528
+"ps": 10.214835876593202
 },
 {
 "sym": "AMZN",
 "nome": "Amazon",
-"cap_usd": 2833582761090.983,
+"cap_usd": 2838124424375.4517,
 "q": {
 "fine": "2026-09-30",
 "mesi": 6,
@@ -434,12 +434,12 @@
 "fx_bilancio": 1.0,
 "peso": 2.36,
 "ordine_statico": 3,
-"ps": 7.389455465301692
+"ps": 7.401299276267728
 },
 {
 "sym": "TSM",
 "nome": "TSMC",
-"cap_usd": 1939484171875.2544,
+"cap_usd": 1922158680332.6145,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -518,15 +518,15 @@
 ],
 "diminuiti": [],
 "valuta": "TWD",
-"fx_bilancio": 0.03033704310655594,
-"peso": 1.62,
+"fx_bilancio": 0.03033796325325966,
+"peso": 1.6,
 "ordine_statico": 7,
-"ps": 12.928934349301118
+"ps": 12.813051019176958
 },
 {
 "sym": "TSLA",
 "nome": "Tesla",
-"cap_usd": 1677886398806.0823,
+"cap_usd": 1678301481816.708,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -605,14 +605,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 1.4,
+"peso": 1.39,
 "ordine_statico": 8,
-"ps": 16.2005059264853
+"ps": 16.204513679798282
 },
 {
 "sym": "META",
 "nome": "Meta",
-"cap_usd": 1649325268703.4521,
+"cap_usd": 1652098690609.7832,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -695,12 +695,12 @@
 "fx_bilancio": 1.0,
 "peso": 1.37,
 "ordine_statico": 5,
-"ps": 6.8265079042054095
+"ps": 6.83798701443583
 },
 {
 "sym": "AVGO",
 "nome": "Broadcom",
-"cap_usd": 1633297429173.8254,
+"cap_usd": 1624752590925.1812,
 "q": {
 "fine": "2026-07-31",
 "mesi": 3,
@@ -781,14 +781,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 1.36,
+"peso": 1.35,
 "ordine_statico": 6,
-"ps": 18.33023690489569
+"ps": 18.234339546206467
 },
 {
 "sym": "LLY",
 "nome": "Eli Lilly",
-"cap_usd": 1253554441768.7017,
+"cap_usd": 1256440446970.4597,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -870,12 +870,12 @@
 "fx_bilancio": 1.0,
 "peso": 1.04,
 "ordine_statico": 11,
-"ps": 14.498328072086021
+"ps": 14.53170695762832
 },
 {
 "sym": "BRK-B",
 "nome": "Berkshire Hathaway",
-"cap_usd": 1219197841868.081,
+"cap_usd": 1223638144120.0107,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -954,12 +954,12 @@
 "fx_bilancio": 1.0,
 "peso": 1.02,
 "ordine_statico": 9,
-"ps": 2.777279304467257
+"ps": 2.787394118590425
 },
 {
 "sym": "WMT",
 "nome": "Walmart",
-"cap_usd": 1012693110422.1696,
+"cap_usd": 1002795023049.6696,
 "q": {
 "fine": "2026-07-31",
 "mesi": 3,
@@ -1038,14 +1038,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.84,
+"peso": 0.83,
 "ordine_statico": 15,
-"ps": 1.3762409089233658
+"ps": 1.3627894964254044
 },
 {
 "sym": "005930.KS",
 "nome": "Samsung Electronics",
-"cap_usd": 960345310078.8284,
+"cap_usd": 993439359826.1428,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1123,15 +1123,15 @@
 ],
 "diminuiti": [],
 "valuta": "KRW",
-"fx_bilancio": 0.0007543468964286149,
-"peso": 0.8,
+"fx_bilancio": 0.0007580466335639358,
+"peso": 0.83,
 "ordine_statico": 22,
-"ps": 2.1415643179781196
+"ps": 2.2045515038010057
 },
 {
 "sym": "JPM",
 "nome": "JPMorgan Chase",
-"cap_usd": 868397600457.3883,
+"cap_usd": 863338667584.4541,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1209,12 +1209,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.72,
 "ordine_statico": 10,
-"ps": 4.371429580511688
+"ps": 4.345963401430907
 },
 {
 "sym": "MU",
 "nome": "Micron",
-"cap_usd": 829778641779.4456,
+"cap_usd": 816596598629.9729,
 "q": {
 "fine": "2026-08-31",
 "mesi": 3,
@@ -1295,14 +1295,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.69,
+"peso": 0.68,
 "ordine_statico": 12,
-"ps": 6.230130655760621
+"ps": 6.131157451346764
 },
 {
 "sym": "V",
 "nome": "Visa",
-"cap_usd": 804915469155.472,
+"cap_usd": 808096633190.6646,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1384,12 +1384,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.67,
 "ordine_statico": 13,
-"ps": 17.53513864356299
+"ps": 17.604440520024063
 },
 {
 "sym": "AMD",
 "nome": "AMD",
-"cap_usd": 767909059334.3936,
+"cap_usd": 757606266040.75,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1469,14 +1469,14 @@
 "diminuiti": [],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.64,
+"peso": 0.63,
 "ordine_statico": 29,
-"ps": 16.90089487046381
+"ps": 16.67414090238467
 },
 {
 "sym": "XOM",
 "nome": "Exxon Mobil",
-"cap_usd": 668829339305.5977,
+"cap_usd": 665158001759.6008,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1556,14 +1556,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.56,
+"peso": 0.55,
 "ordine_statico": 17,
-"ps": 1.7227568549362178
+"ps": 1.7133002992015105
 },
 {
 "sym": "JNJ",
 "nome": "Johnson & Johnson",
-"cap_usd": 644930453874.1189,
+"cap_usd": 644027712524.3689,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1645,12 +1645,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.54,
 "ordine_statico": 19,
-"ps": 6.492479527599727
+"ps": 6.483391679915124
 },
 {
 "sym": "MA",
 "nome": "Mastercard",
-"cap_usd": 586663043667.2567,
+"cap_usd": 585595874196.5548,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1732,12 +1732,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.49,
 "ordine_statico": 16,
-"ps": 16.166860771253766
+"ps": 16.137452441483543
 },
 {
 "sym": "ASML",
 "nome": "ASML",
-"cap_usd": 508261931379.9697,
+"cap_usd": 505456078926.6743,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1816,15 +1816,15 @@
 "debito"
 ],
 "valuta": "EUR",
-"fx_bilancio": 1.084481120109558,
+"fx_bilancio": 1.0821340084075928,
 "peso": 0.42,
 "ordine_statico": 21,
-"ps": 11.872985871000868
+"ps": 11.833051165328284
 },
 {
 "sym": "ABBV",
 "nome": "AbbVie",
-"cap_usd": 506133043099.4337,
+"cap_usd": 505891808354.5475,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1905,12 +1905,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.42,
 "ordine_statico": 26,
-"ps": 7.6670561259647005
+"ps": 7.663401829226338
 },
 {
 "sym": "COST",
 "nome": "Costco",
-"cap_usd": 483106248074.0123,
+"cap_usd": 483139515230.9502,
 "q": {
 "fine": "2026-08-31",
 "mesi": 3,
@@ -1990,12 +1990,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.4,
 "ordine_statico": 20,
-"ps": 1.5936001110788982
+"ps": 1.593709847902222
 },
 {
 "sym": "PLTR",
 "nome": "Palantir",
-"cap_usd": 439556187116.9956,
+"cap_usd": 442962006796.3167,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -2078,12 +2078,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.37,
 "ordine_statico": 28,
-"ps": 60.31016828666864
+"ps": 60.77747045197574
 },
 {
 "sym": "CVX",
 "nome": "Chevron",
-"cap_usd": 421802505729.7678,
+"cap_usd": 420826878886.7678,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -2166,12 +2166,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.35,
 "ordine_statico": 33,
-"ps": 1.8682096462902564
+"ps": 1.8638884877989885
 },
 {
 "sym": "PG",
 "nome": "Procter & Gamble",
-"cap_usd": 403386962646.4318,
+"cap_usd": 404035974463.71075,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -2251,12 +2251,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.34,
 "ordine_statico": 25,
-"ps": 4.58795721991324
+"ps": 4.595338813094535
 },
 {
 "sym": "KO",
 "nome": "Coca-Cola",
-"cap_usd": 410702621173.79565,
+"cap_usd": 406873930721.3184,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -2339,12 +2339,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.34,
 "ordine_statico": 31,
-"ps": 8.044474892737016
+"ps": 7.969481935231684
 },
 {
 "sym": "TCEHY",
 "nome": "Tencent",
-"cap_usd": 395842541895.99554,
+"cap_usd": 395662445621.9933,
 "q": {
 "fine": "2026-06-30",
 "mesi": 12,
@@ -2422,15 +2422,15 @@
 "margine operativo"
 ],
 "valuta": "CNY",
-"fx_bilancio": 0.15038497745990753,
+"fx_bilancio": 0.150360107421875,
 "peso": 0.33,
 "ordine_statico": 23,
-"ps": 3.5013484361105762
+"ps": 3.500334300079581
 },
 {
 "sym": "CSCO",
 "nome": "Cisco",
-"cap_usd": 401341237162.59705,
+"cap_usd": 399921953410.07764,
 "q": {
 "fine": "2026-10-31",
 "mesi": 3,
@@ -2512,12 +2512,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.33,
 "ordine_statico": 34,
-"ps": 5.9938355883838925
+"ps": 5.972639277917496
 },
 {
 "sym": "HD",
 "nome": "Home Depot",
-"cap_usd": 355554719959.52814,
+"cap_usd": 355564677774.6151,
 "q": {
 "fine": "2026-10-31",
 "mesi": 3,
@@ -2597,7 +2597,7 @@
 "fx_bilancio": 1.0,
 "peso": 0.3,
 "ordine_statico": 24,
-"ps": 2.076571468383316
+"ps": 2.076629625717578
 }
 ],
 "riepilogo": {
@@ -2605,9 +2605,9 @@
 "migliora": 18,
 "stabile": 10,
 "peggiora": 2,
-"peso_migliora": 20.31,
-"peso_stabile": 10.24,
-"peso_peggiora": 2.42,
-"peso_totale": 32.97
+"peso_migliora": 20.25,
+"peso_stabile": 10.21,
+"peso_peggiora": 2.41,
+"peso_totale": 32.87
 }
 }
