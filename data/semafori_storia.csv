@@ -1285,7 +1285,7 @@ date,key,light
 2026-12-03,ma200,ok
 2026-12-03,margin_sp,na
 2026-12-03,margin_yoy,ok
-2026-12-03,move,ok
+2026-12-03,move,wa
 2026-12-03,net_liq_13w,ok
 2026-12-03,nfci,ok
 2026-12-03,nfci_leverage,wa
@@ -1295,12 +1295,12 @@ date,key,light
 2026-12-03,ps_m,ba
 2026-12-03,real10y,ba
 2026-12-03,real_ff,ok
-2026-12-03,rel_banche,ok
-2026-12-03,rel_cicl,ok
+2026-12-03,rel_banche,wa
+2026-12-03,rel_cicl,wa
 2026-12-03,rel_credito,wa
 2026-12-03,rel_eqw,ok
 2026-12-03,rel_rame_oro,ok
-2026-12-03,rel_semi,ba
+2026-12-03,rel_semi,wa
 2026-12-03,rel_small,ok
 2026-12-03,rel_trasp,ok
 2026-12-03,rev_breadth,ok

@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-12",
- "giorni": 15,
+ "giorni": 16,
  "serie": {
   "eur": {
    "1s": {
@@ -20,10 +20,10 @@
       "q_media": 0.576
      },
      "non_ancora": {
-      "n": 10,
-      "maturi": 6,
-      "tenuto": 0.333,
-      "q_media": 0.555
+      "n": 11,
+      "maturi": 7,
+      "tenuto": 0.429,
+      "q_media": 0.551
      }
     },
     "ultimo": "non_ancora"
@@ -45,7 +45,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 14,
+      "n": 15,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
@@ -70,7 +70,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 11,
+      "n": 12,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
@@ -95,7 +95,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 14,
+      "n": 15,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
@@ -122,10 +122,10 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 14,
-      "maturi": 9,
-      "tenuto": 0.333,
-      "q_media": 0.484
+      "n": 15,
+      "maturi": 10,
+      "tenuto": 0.4,
+      "q_media": 0.483
      }
     },
     "ultimo": "non_ancora"
@@ -147,7 +147,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 14,
+      "n": 15,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
@@ -172,7 +172,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 14,
+      "n": 15,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
@@ -197,7 +197,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 14,
+      "n": 15,
       "maturi": 0,
       "tenuto": null,
       "q_media": null

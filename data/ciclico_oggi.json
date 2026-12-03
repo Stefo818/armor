@@ -28,13 +28,13 @@
 {
 "segnale": "Spread del credito +0,5 punti in 6 mesi",
 "colonna": "baa_d6",
-"valore": 0.01,
+"valore": 0.0,
 "acceso": false
 },
 {
 "segnale": "Sussidi +20% dal minimo dell'anno",
 "colonna": "claims_up",
-"valore": 3.7,
+"valore": 3.97,
 "acceso": false
 },
 {
@@ -107,8 +107,8 @@
 "eps_g3": 8.22,
 "cape_m": 40.6,
 "erp": -1.31,
-"credito": 1.56,
-"baa_d6": 0.01,
+"credito": 1.55,
+"baa_d6": 0.0,
 "curva": 0.74,
 "curva_min12": 0.3,
 "infl": 4.08,
@@ -149,7 +149,7 @@
 },
 {
 "mese": "2000-05",
-"distanza": 0.49,
+"distanza": 0.5,
 "ret_6": -7.4,
 "ret_12": -11.6,
 "calo_max_12": -22.3
@@ -211,18 +211,18 @@
 "calo_max_12": -3.7
 },
 {
-"mese": "2001-01",
-"distanza": 0.56,
-"ret_6": -11.3,
-"ret_12": -17.3,
-"calo_max_12": -29.3
-},
-{
 "mese": "1998-08",
 "distanza": 0.57,
 "ret_6": 29.4,
 "ret_12": 37.9,
 "calo_max_12": 0.2
+},
+{
+"mese": "2001-01",
+"distanza": 0.57,
+"ret_6": -11.3,
+"ret_12": -17.3,
+"calo_max_12": -29.3
 },
 {
 "mese": "2005-08",
@@ -308,14 +308,14 @@
 "modello": "Famiglie combinate (storia lunga)",
 "ob": "calo10",
 "h": 3,
-"p": 0.1967,
+"p": 0.1962,
 "base": 0.1485
 },
 {
 "modello": "Due stadi: recessione poi calo (storia lunga)",
 "ob": "calo10",
 "h": 3,
-"p": 0.2971,
+"p": 0.2967,
 "base": 0.1485
 }
 ]
