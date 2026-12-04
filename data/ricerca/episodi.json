@@ -55,10 +55,10 @@
     "minimo": "2009-03",
     "calo": -56.8,
     "mesi_valutati": 12,
-    "mesi_in_allarme_prima": 2
+    "mesi_in_allarme_prima": 1
    }
   ],
   "mesi_in_allarme": 187,
-  "falsi_allarmi": 108
+  "falsi_allarmi": 107
  }
 ]

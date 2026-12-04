@@ -1,5 +1,5 @@
 {
- "data": "2026-11-09",
+ "data": "2026-12-04",
  "versione": "Fase B",
  "fine_ricerca": "2018-12-31",
  "regole": "PIANO_MODELLO §6 (pre-registrate in ricerca.py)",
@@ -30,7 +30,7 @@
    "n": 645,
    "eventi": 77,
    "base": 0.119,
-   "auc": 0.68,
+   "auc": 0.681,
    "bss": -0.007,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.647,
@@ -41,7 +41,7 @@
       "riferimento": 0.633
      },
      "1990-2009": {
-      "modello": 0.782,
+      "modello": 0.784,
       "riferimento": 0.749
      },
      "2010-2018": {
@@ -80,8 +80,8 @@
    "n": 645,
    "eventi": 77,
    "base": 0.119,
-   "auc": 0.551,
-   "bss": -0.145,
+   "auc": 0.55,
+   "bss": -0.146,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.647,
    "confronto": {
@@ -91,11 +91,11 @@
       "riferimento": 0.633
      },
      "1990-2009": {
-      "modello": 0.742,
+      "modello": 0.74,
       "riferimento": 0.749
      },
      "2010-2018": {
-      "modello": 0.47,
+      "modello": 0.46,
       "riferimento": 0.395
      }
     },
@@ -191,11 +191,11 @@
       "riferimento": 0.633
      },
      "1990-2009": {
-      "modello": 0.775,
+      "modello": 0.776,
       "riferimento": 0.749
      },
      "2010-2018": {
-      "modello": 0.62,
+      "modello": 0.625,
       "riferimento": 0.395
      }
     },
@@ -372,15 +372,15 @@
      "n": 165,
      "eventi": 24,
      "base": 0.145,
-     "auc": 0.784,
-     "bss": 0.189
+     "auc": 0.805,
+     "bss": 0.15
     },
     "A1": {
      "n": 225,
      "eventi": 41,
      "base": 0.182,
-     "auc": 0.736,
-     "bss": 0.059
+     "auc": 0.707,
+     "bss": 0.038
     }
    }
   },
@@ -410,22 +410,22 @@
    "n": 642,
    "eventi": 130,
    "base": 0.202,
-   "auc": 0.628,
-   "bss": -0.057,
+   "auc": 0.63,
+   "bss": -0.055,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.644,
    "confronto": {
     "sotto": {
      "1960-1989": {
-      "modello": 0.595,
+      "modello": 0.596,
       "riferimento": 0.594
      },
      "1990-2009": {
-      "modello": 0.744,
+      "modello": 0.748,
       "riferimento": 0.78
      },
      "2010-2018": {
-      "modello": 0.259,
+      "modello": 0.26,
       "riferimento": 0.387
      }
     },
@@ -460,22 +460,22 @@
    "n": 642,
    "eventi": 130,
    "base": 0.202,
-   "auc": 0.522,
-   "bss": -0.164,
+   "auc": 0.523,
+   "bss": -0.163,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.644,
    "confronto": {
     "sotto": {
      "1960-1989": {
-      "modello": 0.45,
+      "modello": 0.449,
       "riferimento": 0.594
      },
      "1990-2009": {
-      "modello": 0.716,
+      "modello": 0.718,
       "riferimento": 0.78
      },
      "2010-2018": {
-      "modello": 0.321,
+      "modello": 0.32,
       "riferimento": 0.387
      }
     },
@@ -510,8 +510,8 @@
    "n": 642,
    "eventi": 130,
    "base": 0.202,
-   "auc": 0.614,
-   "bss": 0.058,
+   "auc": 0.612,
+   "bss": 0.057,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.644,
    "confronto": {
@@ -521,11 +521,11 @@
       "riferimento": 0.594
      },
      "1990-2009": {
-      "modello": 0.676,
+      "modello": 0.673,
       "riferimento": 0.78
      },
      "2010-2018": {
-      "modello": 0.19,
+      "modello": 0.182,
       "riferimento": 0.387
      }
     },
@@ -610,7 +610,7 @@
    "n": 630,
    "eventi": 130,
    "base": 0.206,
-   "auc": 0.643,
+   "auc": 0.642,
    "bss": 0.073,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.644,
@@ -621,11 +621,11 @@
       "riferimento": 0.576
      },
      "1990-2009": {
-      "modello": 0.813,
+      "modello": 0.812,
       "riferimento": 0.78
      },
      "2010-2018": {
-      "modello": 0.438,
+      "modello": 0.437,
       "riferimento": 0.387
      }
     },
@@ -752,15 +752,15 @@
      "n": 162,
      "eventi": 33,
      "base": 0.204,
-     "auc": 0.771,
-     "bss": 0.216
+     "auc": 0.798,
+     "bss": 0.208
     },
     "A1": {
      "n": 222,
      "eventi": 58,
      "base": 0.261,
-     "auc": 0.726,
-     "bss": 0.08
+     "auc": 0.708,
+     "bss": 0.069
     }
    }
   },
@@ -790,8 +790,8 @@
    "n": 636,
    "eventi": 198,
    "base": 0.311,
-   "auc": 0.591,
-   "bss": -0.107,
+   "auc": 0.593,
+   "bss": -0.105,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.607,
    "confronto": {
@@ -801,11 +801,11 @@
       "riferimento": 0.518
      },
      "1990-2009": {
-      "modello": 0.638,
+      "modello": 0.643,
       "riferimento": 0.71
      },
      "2010-2018": {
-      "modello": 0.205,
+      "modello": 0.204,
       "riferimento": 0.397
      }
     },
@@ -840,14 +840,14 @@
    "n": 636,
    "eventi": 198,
    "base": 0.311,
-   "auc": 0.491,
+   "auc": 0.49,
    "bss": -0.195,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.607,
    "confronto": {
     "sotto": {
      "1960-1989": {
-      "modello": 0.486,
+      "modello": 0.485,
       "riferimento": 0.518
      },
      "1990-2009": {
@@ -891,7 +891,7 @@
    "eventi": 198,
    "base": 0.311,
    "auc": 0.573,
-   "bss": -0.006,
+   "bss": -0.007,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.607,
    "confronto": {
@@ -901,7 +901,7 @@
       "riferimento": 0.518
      },
      "1990-2009": {
-      "modello": 0.569,
+      "modello": 0.566,
       "riferimento": 0.71
      },
      "2010-2018": {
@@ -1001,11 +1001,11 @@
       "riferimento": 0.526
      },
      "1990-2009": {
-      "modello": 0.705,
+      "modello": 0.704,
       "riferimento": 0.71
      },
      "2010-2018": {
-      "modello": 0.447,
+      "modello": 0.448,
       "riferimento": 0.397
      }
     },
@@ -1132,8 +1132,8 @@
      "n": 156,
      "eventi": 43,
      "base": 0.276,
-     "auc": 0.708,
-     "bss": 0.194
+     "auc": 0.765,
+     "bss": 0.261
     }
    }
   },
@@ -1163,18 +1163,18 @@
    "n": 636,
    "eventi": 82,
    "base": 0.129,
-   "auc": 0.437,
-   "bss": -0.522,
+   "auc": 0.441,
+   "bss": -0.518,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.66,
    "confronto": {
     "sotto": {
      "1960-1989": {
-      "modello": 0.304,
+      "modello": 0.305,
       "riferimento": 0.564
      },
      "1990-2009": {
-      "modello": 0.405,
+      "modello": 0.413,
       "riferimento": 0.742
      },
      "2010-2018": null
@@ -1257,8 +1257,8 @@
    "n": 636,
    "eventi": 82,
    "base": 0.129,
-   "auc": 0.526,
-   "bss": -0.042,
+   "auc": 0.525,
+   "bss": -0.043,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.66,
    "confronto": {
@@ -1268,7 +1268,7 @@
       "riferimento": 0.564
      },
      "1990-2009": {
-      "modello": 0.51,
+      "modello": 0.509,
       "riferimento": 0.742
      },
      "2010-2018": null
@@ -1484,8 +1484,8 @@
      "n": 156,
      "eventi": 16,
      "base": 0.103,
-     "auc": 0.922,
-     "bss": 0.474
+     "auc": 0.95,
+     "bss": 0.441
     }
    }
   },
@@ -1515,8 +1515,8 @@
    "n": 659,
    "eventi": 392,
    "base": 0.595,
-   "auc": 0.492,
-   "bss": -0.085,
+   "auc": 0.493,
+   "bss": -0.084,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.518,
    "confronto": {
@@ -1526,11 +1526,11 @@
       "riferimento": 0.523
      },
      "1990-2009": {
-      "modello": 0.425,
+      "modello": 0.426,
       "riferimento": 0.5
      },
      "2010-2018": {
-      "modello": 0.457,
+      "modello": 0.456,
       "riferimento": 0.451
      }
     },
@@ -1572,15 +1572,15 @@
    "confronto": {
     "sotto": {
      "1960-1989": {
-      "modello": 0.492,
+      "modello": 0.491,
       "riferimento": 0.523
      },
      "1990-2009": {
-      "modello": 0.434,
+      "modello": 0.436,
       "riferimento": 0.5
      },
      "2010-2018": {
-      "modello": 0.393,
+      "modello": 0.392,
       "riferimento": 0.451
      }
     },
@@ -1615,22 +1615,22 @@
    "n": 659,
    "eventi": 392,
    "base": 0.595,
-   "auc": 0.489,
+   "auc": 0.488,
    "bss": -0.035,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.518,
    "confronto": {
     "sotto": {
      "1960-1989": {
-      "modello": 0.487,
+      "modello": 0.488,
       "riferimento": 0.523
      },
      "1990-2009": {
-      "modello": 0.447,
+      "modello": 0.446,
       "riferimento": 0.5
      },
      "2010-2018": {
-      "modello": 0.435,
+      "modello": 0.433,
       "riferimento": 0.451
      }
     },
@@ -1680,7 +1680,7 @@
       "riferimento": 0.5
      },
      "2010-2018": {
-      "modello": 0.408,
+      "modello": 0.409,
       "riferimento": 0.451
      }
     },
@@ -1857,8 +1857,8 @@
      "n": 167,
      "eventi": 107,
      "base": 0.641,
-     "auc": 0.433,
-     "bss": 0.008
+     "auc": 0.411,
+     "bss": 0.021
     }
    }
   },
@@ -1888,8 +1888,8 @@
    "n": 645,
    "eventi": 414,
    "base": 0.642,
-   "auc": 0.515,
-   "bss": -0.107,
+   "auc": 0.516,
+   "bss": -0.106,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.521,
    "confronto": {
@@ -1899,7 +1899,7 @@
       "riferimento": 0.483
      },
      "1990-2009": {
-      "modello": 0.428,
+      "modello": 0.43,
       "riferimento": 0.534
      },
      "2010-2018": {
@@ -1938,22 +1938,22 @@
    "n": 645,
    "eventi": 414,
    "base": 0.642,
-   "auc": 0.477,
-   "bss": -0.093,
+   "auc": 0.476,
+   "bss": -0.094,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.521,
    "confronto": {
     "sotto": {
      "1960-1989": {
-      "modello": 0.504,
+      "modello": 0.505,
       "riferimento": 0.483
      },
      "1990-2009": {
-      "modello": 0.416,
+      "modello": 0.414,
       "riferimento": 0.534
      },
      "2010-2018": {
-      "modello": 0.347,
+      "modello": 0.329,
       "riferimento": 0.38
      }
     },
@@ -1988,8 +1988,8 @@
    "n": 645,
    "eventi": 414,
    "base": 0.642,
-   "auc": 0.503,
-   "bss": -0.048,
+   "auc": 0.504,
+   "bss": -0.047,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.521,
    "confronto": {
@@ -1999,11 +1999,11 @@
       "riferimento": 0.483
      },
      "1990-2009": {
-      "modello": 0.481,
+      "modello": 0.484,
       "riferimento": 0.534
      },
      "2010-2018": {
-      "modello": 0.435,
+      "modello": 0.437,
       "riferimento": 0.38
      }
     },
@@ -2053,7 +2053,7 @@
       "riferimento": 0.534
      },
      "2010-2018": {
-      "modello": 0.506,
+      "modello": 0.508,
       "riferimento": 0.38
      }
     },
@@ -2099,7 +2099,7 @@
       "riferimento": 0.485
      },
      "1990-2009": {
-      "modello": 0.505,
+      "modello": 0.504,
       "riferimento": 0.534
      },
      "2010-2018": {
@@ -2230,8 +2230,8 @@
      "n": 165,
      "eventi": 117,
      "base": 0.709,
-     "auc": 0.436,
-     "bss": 0.039
+     "auc": 0.382,
+     "bss": 0.033
     }
    }
   },
@@ -2261,8 +2261,8 @@
    "n": 642,
    "eventi": 437,
    "base": 0.681,
-   "auc": 0.531,
-   "bss": -0.212,
+   "auc": 0.533,
+   "bss": -0.211,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.561,
    "confronto": {
@@ -2272,11 +2272,11 @@
       "riferimento": 0.485
      },
      "1990-2009": {
-      "modello": 0.454,
+      "modello": 0.457,
       "riferimento": 0.583
      },
      "2010-2018": {
-      "modello": 0.165,
+      "modello": 0.168,
       "riferimento": 0.498
      }
     },
@@ -2311,7 +2311,7 @@
    "n": 642,
    "eventi": 437,
    "base": 0.681,
-   "auc": 0.454,
+   "auc": 0.455,
    "bss": -0.148,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.561,
@@ -2326,7 +2326,7 @@
       "riferimento": 0.583
      },
      "2010-2018": {
-      "modello": 0.348,
+      "modello": 0.349,
       "riferimento": 0.498
      }
     },
@@ -2361,18 +2361,18 @@
    "n": 642,
    "eventi": 437,
    "base": 0.681,
-   "auc": 0.539,
-   "bss": -0.04,
+   "auc": 0.537,
+   "bss": -0.041,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.561,
    "confronto": {
     "sotto": {
      "1960-1989": {
-      "modello": 0.522,
+      "modello": 0.521,
       "riferimento": 0.485
      },
      "1990-2009": {
-      "modello": 0.49,
+      "modello": 0.488,
       "riferimento": 0.583
      },
      "2010-2018": {
@@ -2426,7 +2426,7 @@
       "riferimento": 0.583
      },
      "2010-2018": {
-      "modello": 0.308,
+      "modello": 0.309,
       "riferimento": 0.498
      }
     },
@@ -2472,7 +2472,7 @@
       "riferimento": 0.498
      },
      "1990-2009": {
-      "modello": 0.46,
+      "modello": 0.459,
       "riferimento": 0.583
      },
      "2010-2018": {
@@ -2603,8 +2603,8 @@
      "n": 162,
      "eventi": 124,
      "base": 0.765,
-     "auc": 0.307,
-     "bss": 0.128
+     "auc": 0.247,
+     "bss": 0.196
     }
    }
   },
@@ -2634,22 +2634,22 @@
    "n": 636,
    "eventi": 466,
    "base": 0.733,
-   "auc": 0.508,
-   "bss": -0.391,
+   "auc": 0.51,
+   "bss": -0.387,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.494,
    "confronto": {
     "sotto": {
      "1960-1989": {
-      "modello": 0.583,
+      "modello": 0.584,
       "riferimento": 0.475
      },
      "1990-2009": {
-      "modello": 0.324,
+      "modello": 0.328,
       "riferimento": 0.397
      },
      "2010-2018": {
-      "modello": 0.354,
+      "modello": 0.357,
       "riferimento": 0.468
      }
     },
@@ -2734,14 +2734,14 @@
    "n": 636,
    "eventi": 466,
    "base": 0.733,
-   "auc": 0.506,
+   "auc": 0.505,
    "bss": -0.156,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.494,
    "confronto": {
     "sotto": {
      "1960-1989": {
-      "modello": 0.498,
+      "modello": 0.499,
       "riferimento": 0.475
      },
      "1990-2009": {
@@ -2749,7 +2749,7 @@
       "riferimento": 0.397
      },
      "2010-2018": {
-      "modello": 0.277,
+      "modello": 0.27,
       "riferimento": 0.468
      }
     },
@@ -2785,7 +2785,7 @@
    "eventi": 466,
    "base": 0.733,
    "auc": 0.519,
-   "bss": -0.248,
+   "bss": -0.247,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.494,
    "confronto": {
@@ -2799,7 +2799,7 @@
       "riferimento": 0.397
      },
      "2010-2018": {
-      "modello": 0.596,
+      "modello": 0.597,
       "riferimento": 0.468
      }
     },
@@ -2834,7 +2834,7 @@
    "n": 624,
    "eventi": 461,
    "base": 0.739,
-   "auc": 0.444,
+   "auc": 0.445,
    "bss": -0.19,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.494,
@@ -2845,11 +2845,11 @@
       "riferimento": 0.494
      },
      "1990-2009": {
-      "modello": 0.27,
+      "modello": 0.271,
       "riferimento": 0.397
      },
      "2010-2018": {
-      "modello": 0.54,
+      "modello": 0.539,
       "riferimento": 0.468
      }
     },
@@ -2976,8 +2976,8 @@
      "n": 156,
      "eventi": 123,
      "base": 0.788,
-     "auc": 0.381,
-     "bss": 0.086
+     "auc": 0.343,
+     "bss": 0.175
     }
    }
   },
@@ -3028,20 +3028,20 @@
    "n": 189,
    "eventi": 24,
    "base": 0.127,
-   "auc": 0.266,
-   "bss": -0.491,
+   "auc": 0.267,
+   "bss": -0.489,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.784,
+   "rif_auc": 0.805,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.3,
-      "riferimento": 0.7
+      "modello": 0.303,
+      "riferimento": 0.782
      },
      "2013-2018": {
-      "modello": 0.135,
-      "riferimento": 0.696
+      "modello": 0.138,
+      "riferimento": 0.751
      }
     },
     "meglio": 0,
@@ -3096,20 +3096,20 @@
    "n": 189,
    "eventi": 24,
    "base": 0.127,
-   "auc": 0.41,
-   "bss": -0.543,
+   "auc": 0.416,
+   "bss": -0.544,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.784,
+   "rif_auc": 0.805,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
       "modello": 0.3,
-      "riferimento": 0.7
+      "riferimento": 0.782
      },
      "2013-2018": {
-      "modello": 0.398,
-      "riferimento": 0.696
+      "modello": 0.406,
+      "riferimento": 0.751
      }
     },
     "meglio": 0,
@@ -3165,19 +3165,19 @@
    "eventi": 24,
    "base": 0.127,
    "auc": 0.672,
-   "bss": 0.045,
+   "bss": 0.043,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.784,
+   "rif_auc": 0.805,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
       "modello": 0.649,
-      "riferimento": 0.7
+      "riferimento": 0.782
      },
      "2013-2018": {
       "modello": 0.163,
-      "riferimento": 0.696
+      "riferimento": 0.751
      }
     },
     "meglio": 0,
@@ -3232,20 +3232,20 @@
    "n": 189,
    "eventi": 24,
    "base": 0.127,
-   "auc": 0.668,
-   "bss": -0.258,
+   "auc": 0.666,
+   "bss": -0.262,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.784,
+   "rif_auc": 0.805,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
       "modello": 0.571,
-      "riferimento": 0.7
+      "riferimento": 0.782
      },
      "2013-2018": {
-      "modello": 0.386,
-      "riferimento": 0.696
+      "modello": 0.362,
+      "riferimento": 0.751
      }
     },
     "meglio": 0,
@@ -3303,20 +3303,20 @@
    "auc": 0.663,
    "bss": -0.009,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.784,
+   "rif_auc": 0.805,
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.805,
-      "riferimento": 0.802
+      "modello": 0.807,
+      "riferimento": 0.813
      },
      "2007-2012": {
-      "modello": 0.599,
-      "riferimento": 0.7
+      "modello": 0.597,
+      "riferimento": 0.782
      },
      "2013-2018": {
       "modello": 0.542,
-      "riferimento": 0.696
+      "riferimento": 0.751
      }
     },
     "meglio": 0,
@@ -3374,20 +3374,20 @@
    "auc": 0.493,
    "bss": 0.034,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.784,
+   "rif_auc": 0.805,
    "confronto": {
     "sotto": {
      "2000-2006": {
       "modello": 0.496,
-      "riferimento": 0.802
+      "riferimento": 0.813
      },
      "2007-2012": {
       "modello": 0.497,
-      "riferimento": 0.7
+      "riferimento": 0.782
      },
      "2013-2018": {
       "modello": 0.508,
-      "riferimento": 0.696
+      "riferimento": 0.751
      }
     },
     "meglio": 0,
@@ -3445,20 +3445,20 @@
    "auc": 0.716,
    "bss": 0.066,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.784,
+   "rif_auc": 0.805,
    "confronto": {
     "sotto": {
      "2000-2006": {
       "modello": 0.767,
-      "riferimento": 0.802
+      "riferimento": 0.813
      },
      "2007-2012": {
       "modello": 0.64,
-      "riferimento": 0.7
+      "riferimento": 0.782
      },
      "2013-2018": {
       "modello": 0.562,
-      "riferimento": 0.696
+      "riferimento": 0.751
      }
     },
     "meglio": 0,
@@ -3484,15 +3484,15 @@
      "n": 165,
      "eventi": 24,
      "base": 0.145,
-     "auc": 0.784,
-     "bss": 0.189
+     "auc": 0.805,
+     "bss": 0.15
     },
     "A1": {
      "n": 225,
      "eventi": 41,
      "base": 0.182,
-     "auc": 0.736,
-     "bss": 0.059
+     "auc": 0.707,
+     "bss": 0.038
     }
    }
   },
@@ -3543,20 +3543,20 @@
    "n": 186,
    "eventi": 33,
    "base": 0.177,
-   "auc": 0.254,
+   "auc": 0.256,
    "bss": -0.504,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.771,
+   "rif_auc": 0.798,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
       "modello": 0.281,
-      "riferimento": 0.651
+      "riferimento": 0.81
      },
      "2013-2018": {
-      "modello": 0.142,
-      "riferimento": 0.726
+      "modello": 0.136,
+      "riferimento": 0.634
      }
     },
     "meglio": 0,
@@ -3611,20 +3611,20 @@
    "n": 186,
    "eventi": 33,
    "base": 0.177,
-   "auc": 0.376,
-   "bss": -0.46,
+   "auc": 0.383,
+   "bss": -0.451,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.771,
+   "rif_auc": 0.798,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.369,
-      "riferimento": 0.651
+      "modello": 0.38,
+      "riferimento": 0.81
      },
      "2013-2018": {
-      "modello": 0.476,
-      "riferimento": 0.726
+      "modello": 0.481,
+      "riferimento": 0.634
      }
     },
     "meglio": 0,
@@ -3680,19 +3680,19 @@
    "eventi": 33,
    "base": 0.177,
    "auc": 0.649,
-   "bss": 0.072,
+   "bss": 0.07,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.771,
+   "rif_auc": 0.798,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
       "modello": 0.594,
-      "riferimento": 0.651
+      "riferimento": 0.81
      },
      "2013-2018": {
       "modello": 0.111,
-      "riferimento": 0.726
+      "riferimento": 0.634
      }
     },
     "meglio": 0,
@@ -3747,20 +3747,20 @@
    "n": 186,
    "eventi": 33,
    "base": 0.177,
-   "auc": 0.631,
-   "bss": -0.209,
+   "auc": 0.628,
+   "bss": -0.215,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.771,
+   "rif_auc": 0.798,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.542,
-      "riferimento": 0.651
+      "modello": 0.54,
+      "riferimento": 0.81
      },
      "2013-2018": {
-      "modello": 0.319,
-      "riferimento": 0.726
+      "modello": 0.289,
+      "riferimento": 0.634
      }
     },
     "meglio": 0,
@@ -3815,23 +3815,23 @@
    "n": 222,
    "eventi": 58,
    "base": 0.261,
-   "auc": 0.646,
-   "bss": -0.012,
+   "auc": 0.645,
+   "bss": -0.013,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.771,
+   "rif_auc": 0.798,
    "confronto": {
     "sotto": {
      "2000-2006": {
       "modello": 0.888,
-      "riferimento": 0.852
+      "riferimento": 0.841
      },
      "2007-2012": {
-      "modello": 0.558,
-      "riferimento": 0.651
+      "modello": 0.561,
+      "riferimento": 0.81
      },
      "2013-2018": {
       "modello": 0.522,
-      "riferimento": 0.726
+      "riferimento": 0.634
      }
     },
     "meglio": 1,
@@ -3889,20 +3889,20 @@
    "auc": 0.414,
    "bss": 0.014,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.771,
+   "rif_auc": 0.798,
    "confronto": {
     "sotto": {
      "2000-2006": {
       "modello": 0.373,
-      "riferimento": 0.852
+      "riferimento": 0.841
      },
      "2007-2012": {
       "modello": 0.483,
-      "riferimento": 0.651
+      "riferimento": 0.81
      },
      "2013-2018": {
       "modello": 0.469,
-      "riferimento": 0.726
+      "riferimento": 0.634
      }
     },
     "meglio": 0,
@@ -3960,20 +3960,20 @@
    "auc": 0.644,
    "bss": 0.044,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.771,
+   "rif_auc": 0.798,
    "confronto": {
     "sotto": {
      "2000-2006": {
       "modello": 0.583,
-      "riferimento": 0.852
+      "riferimento": 0.841
      },
      "2007-2012": {
       "modello": 0.585,
-      "riferimento": 0.651
+      "riferimento": 0.81
      },
      "2013-2018": {
       "modello": 0.425,
-      "riferimento": 0.726
+      "riferimento": 0.634
      }
     },
     "meglio": 0,
@@ -3999,15 +3999,15 @@
      "n": 162,
      "eventi": 33,
      "base": 0.204,
-     "auc": 0.771,
-     "bss": 0.216
+     "auc": 0.798,
+     "bss": 0.208
     },
     "A1": {
      "n": 222,
      "eventi": 58,
      "base": 0.261,
-     "auc": 0.726,
-     "bss": 0.08
+     "auc": 0.708,
+     "bss": 0.069
     }
    }
   },
@@ -4058,24 +4058,24 @@
    "n": 168,
    "eventi": 43,
    "base": 0.256,
-   "auc": 0.514,
-   "bss": -0.339,
+   "auc": 0.519,
+   "bss": -0.332,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.708,
+   "rif_auc": 0.765,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.562,
-      "riferimento": 0.515
+      "modello": 0.561,
+      "riferimento": 0.776
      },
      "2013-2018": {
-      "modello": 0.216,
-      "riferimento": 0.698
+      "modello": 0.212,
+      "riferimento": 0.58
      }
     },
-    "meglio": 1,
-    "peggio": 1
+    "meglio": 0,
+    "peggio": 2
    },
    "promosso": false
   },
@@ -4126,24 +4126,24 @@
    "n": 168,
    "eventi": 43,
    "base": 0.256,
-   "auc": 0.441,
-   "bss": -0.688,
+   "auc": 0.446,
+   "bss": -0.671,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.708,
+   "rif_auc": 0.765,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.467,
-      "riferimento": 0.515
+      "modello": 0.474,
+      "riferimento": 0.776
      },
      "2013-2018": {
-      "modello": 0.612,
-      "riferimento": 0.698
+      "modello": 0.58,
+      "riferimento": 0.58
      }
     },
     "meglio": 0,
-    "peggio": 2
+    "peggio": 1
    },
    "promosso": false
   },
@@ -4194,24 +4194,24 @@
    "n": 168,
    "eventi": 43,
    "base": 0.256,
-   "auc": 0.597,
-   "bss": 0.04,
+   "auc": 0.596,
+   "bss": 0.039,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.708,
+   "rif_auc": 0.765,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.586,
-      "riferimento": 0.515
+      "modello": 0.58,
+      "riferimento": 0.776
      },
      "2013-2018": {
       "modello": 0.256,
-      "riferimento": 0.698
+      "riferimento": 0.58
      }
     },
-    "meglio": 1,
-    "peggio": 1
+    "meglio": 0,
+    "peggio": 2
    },
    "promosso": false
   },
@@ -4262,20 +4262,20 @@
    "n": 168,
    "eventi": 43,
    "base": 0.256,
-   "auc": 0.571,
-   "bss": -0.076,
+   "auc": 0.567,
+   "bss": -0.074,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.708,
+   "rif_auc": 0.765,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.49,
-      "riferimento": 0.515
+      "modello": 0.492,
+      "riferimento": 0.776
      },
      "2013-2018": {
-      "modello": 0.186,
-      "riferimento": 0.698
+      "modello": 0.164,
+      "riferimento": 0.58
      }
     },
     "meglio": 0,
@@ -4331,25 +4331,25 @@
    "eventi": 74,
    "base": 0.343,
    "auc": 0.68,
-   "bss": -0.018,
+   "bss": -0.02,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.708,
+   "rif_auc": 0.765,
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.926,
-      "riferimento": 0.909
+      "modello": 0.929,
+      "riferimento": 0.91
      },
      "2007-2012": {
-      "modello": 0.657,
-      "riferimento": 0.515
+      "modello": 0.653,
+      "riferimento": 0.776
      },
      "2013-2018": {
-      "modello": 0.564,
-      "riferimento": 0.698
+      "modello": 0.562,
+      "riferimento": 0.58
      }
     },
-    "meglio": 1,
+    "meglio": 0,
     "peggio": 1
    },
    "promosso": false
@@ -4404,24 +4404,24 @@
    "auc": 0.428,
    "bss": -0.003,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.708,
+   "rif_auc": 0.765,
    "confronto": {
     "sotto": {
      "2000-2006": {
       "modello": 0.456,
-      "riferimento": 0.909
+      "riferimento": 0.91
      },
      "2007-2012": {
       "modello": 0.503,
-      "riferimento": 0.515
+      "riferimento": 0.776
      },
      "2013-2018": {
       "modello": 0.534,
-      "riferimento": 0.698
+      "riferimento": 0.58
      }
     },
     "meglio": 0,
-    "peggio": 2
+    "peggio": 3
    },
    "promosso": false
   },
@@ -4475,24 +4475,24 @@
    "auc": 0.401,
    "bss": -0.008,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.708,
+   "rif_auc": 0.765,
    "confronto": {
     "sotto": {
      "2000-2006": {
       "modello": 0.096,
-      "riferimento": 0.909
+      "riferimento": 0.91
      },
      "2007-2012": {
       "modello": 0.526,
-      "riferimento": 0.515
+      "riferimento": 0.776
      },
      "2013-2018": {
       "modello": 0.403,
-      "riferimento": 0.698
+      "riferimento": 0.58
      }
     },
     "meglio": 0,
-    "peggio": 2
+    "peggio": 3
    },
    "promosso": false
   },
@@ -4514,8 +4514,8 @@
      "n": 156,
      "eventi": 43,
      "base": 0.276,
-     "auc": 0.708,
-     "bss": 0.194
+     "auc": 0.765,
+     "bss": 0.261
     }
    }
   },
@@ -4566,21 +4566,21 @@
    "n": 168,
    "eventi": 16,
    "base": 0.095,
-   "auc": 0.936,
-   "bss": 0.231,
+   "auc": 0.938,
+   "bss": 0.235,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.922,
+   "rif_auc": 0.95,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.827,
-      "riferimento": 0.83
+      "modello": 0.831,
+      "riferimento": 0.948
      },
      "2013-2018": null
     },
     "meglio": 0,
-    "peggio": 0
+    "peggio": 1
    },
    "promosso": false
   },
@@ -4631,16 +4631,16 @@
    "n": 168,
    "eventi": 16,
    "base": 0.095,
-   "auc": 0.296,
-   "bss": -0.372,
+   "auc": 0.312,
+   "bss": -0.367,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.922,
+   "rif_auc": 0.95,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.151,
-      "riferimento": 0.83
+      "modello": 0.154,
+      "riferimento": 0.948
      },
      "2013-2018": null
     },
@@ -4697,20 +4697,20 @@
    "eventi": 16,
    "base": 0.095,
    "auc": 0.951,
-   "bss": 0.5,
+   "bss": 0.499,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.922,
+   "rif_auc": 0.95,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
       "modello": 0.867,
-      "riferimento": 0.83
+      "riferimento": 0.948
      },
      "2013-2018": null
     },
-    "meglio": 1,
-    "peggio": 0
+    "meglio": 0,
+    "peggio": 1
    },
    "promosso": false
   },
@@ -4762,20 +4762,20 @@
    "eventi": 16,
    "base": 0.095,
    "auc": 0.931,
-   "bss": 0.135,
+   "bss": 0.137,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.922,
+   "rif_auc": 0.95,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
       "modello": 0.812,
-      "riferimento": 0.83
+      "riferimento": 0.948
      },
      "2013-2018": null
     },
     "meglio": 0,
-    "peggio": 0
+    "peggio": 1
    },
    "promosso": false
   },
@@ -4826,19 +4826,19 @@
    "n": 216,
    "eventi": 43,
    "base": 0.199,
-   "auc": 0.476,
-   "bss": 0.017,
+   "auc": 0.474,
+   "bss": 0.02,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.922,
+   "rif_auc": 0.95,
    "confronto": {
     "sotto": {
      "2000-2006": {
       "modello": 0.431,
-      "riferimento": 0.855
+      "riferimento": 0.876
      },
      "2007-2012": {
-      "modello": 0.775,
-      "riferimento": 0.83
+      "modello": 0.77,
+      "riferimento": 0.948
      },
      "2013-2018": null
     },
@@ -4897,16 +4897,16 @@
    "auc": 0.62,
    "bss": 0.038,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.922,
+   "rif_auc": 0.95,
    "confronto": {
     "sotto": {
      "2000-2006": {
       "modello": 0.658,
-      "riferimento": 0.855
+      "riferimento": 0.876
      },
      "2007-2012": {
       "modello": 0.588,
-      "riferimento": 0.83
+      "riferimento": 0.948
      },
      "2013-2018": null
     },
@@ -4965,16 +4965,16 @@
    "auc": 0.404,
    "bss": -0.021,
    "riferimento": "Indice Armor",
-   "rif_auc": 0.922,
+   "rif_auc": 0.95,
    "confronto": {
     "sotto": {
      "2000-2006": {
       "modello": 0.079,
-      "riferimento": 0.855
+      "riferimento": 0.876
      },
      "2007-2012": {
       "modello": 0.765,
-      "riferimento": 0.83
+      "riferimento": 0.948
      },
      "2013-2018": null
     },
@@ -5001,8 +5001,8 @@
      "n": 156,
      "eventi": 16,
      "base": 0.103,
-     "auc": 0.922,
-     "bss": 0.474
+     "auc": 0.95,
+     "bss": 0.441
     }
    }
   },
@@ -5054,21 +5054,21 @@
    "eventi": 125,
    "base": 0.654,
    "auc": 0.418,
-   "bss": -0.467,
+   "bss": -0.466,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.521,
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.402,
+      "modello": 0.404,
       "riferimento": 0.358
      },
      "2007-2012": {
-      "modello": 0.46,
+      "modello": 0.458,
       "riferimento": 0.485
      },
      "2013-2018": {
-      "modello": 0.38,
+      "modello": 0.379,
       "riferimento": 0.413
      }
     },
@@ -5124,22 +5124,22 @@
    "n": 191,
    "eventi": 125,
    "base": 0.654,
-   "auc": 0.462,
-   "bss": -0.074,
+   "auc": 0.46,
+   "bss": -0.076,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.521,
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.393,
+      "modello": 0.389,
       "riferimento": 0.358
      },
      "2007-2012": {
-      "modello": 0.519,
+      "modello": 0.515,
       "riferimento": 0.485
      },
      "2013-2018": {
-      "modello": 0.461,
+      "modello": 0.452,
       "riferimento": 0.413
      }
     },
@@ -5202,11 +5202,11 @@
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.345,
+      "modello": 0.343,
       "riferimento": 0.358
      },
      "2007-2012": {
-      "modello": 0.432,
+      "modello": 0.439,
       "riferimento": 0.485
      },
      "2013-2018": {
@@ -5344,15 +5344,15 @@
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.606,
+      "modello": 0.608,
       "riferimento": 0.538
      },
      "2007-2012": {
-      "modello": 0.445,
+      "modello": 0.446,
       "riferimento": 0.485
      },
      "2013-2018": {
-      "modello": 0.44,
+      "modello": 0.441,
       "riferimento": 0.413
      }
     },
@@ -5521,8 +5521,8 @@
      "n": 167,
      "eventi": 107,
      "base": 0.641,
-     "auc": 0.433,
-     "bss": 0.008
+     "auc": 0.411,
+     "bss": 0.021
     }
    }
   },
@@ -5573,14 +5573,14 @@
    "n": 189,
    "eventi": 135,
    "base": 0.714,
-   "auc": 0.375,
-   "bss": -0.457,
+   "auc": 0.379,
+   "bss": -0.446,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.545,
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.558,
+      "modello": 0.562,
       "riferimento": 0.294
      },
      "2007-2012": {
@@ -5588,7 +5588,7 @@
       "riferimento": 0.469
      },
      "2013-2018": {
-      "modello": 0.251,
+      "modello": 0.255,
       "riferimento": 0.408
      }
     },
@@ -5644,8 +5644,8 @@
    "n": 189,
    "eventi": 135,
    "base": 0.714,
-   "auc": 0.573,
-   "bss": -0.024,
+   "auc": 0.582,
+   "bss": -0.022,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.545,
    "confronto": {
@@ -5655,11 +5655,11 @@
       "riferimento": 0.294
      },
      "2007-2012": {
-      "modello": 0.545,
+      "modello": 0.563,
       "riferimento": 0.469
      },
      "2013-2018": {
-      "modello": 0.181,
+      "modello": 0.164,
       "riferimento": 0.408
      }
     },
@@ -5786,8 +5786,8 @@
    "n": 189,
    "eventi": 135,
    "base": 0.714,
-   "auc": 0.459,
-   "bss": -0.326,
+   "auc": 0.46,
+   "bss": -0.323,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.545,
    "confronto": {
@@ -5797,11 +5797,11 @@
       "riferimento": 0.294
      },
      "2007-2012": {
-      "modello": 0.415,
+      "modello": 0.417,
       "riferimento": 0.469
      },
      "2013-2018": {
-      "modello": 0.232,
+      "modello": 0.235,
       "riferimento": 0.408
      }
     },
@@ -5857,22 +5857,22 @@
    "n": 225,
    "eventi": 145,
    "base": 0.644,
-   "auc": 0.488,
+   "auc": 0.486,
    "bss": -0.052,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.545,
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.591,
+      "modello": 0.592,
       "riferimento": 0.534
      },
      "2007-2012": {
-      "modello": 0.473,
+      "modello": 0.472,
       "riferimento": 0.469
      },
      "2013-2018": {
-      "modello": 0.518,
+      "modello": 0.515,
       "riferimento": 0.408
      }
     },
@@ -6041,8 +6041,8 @@
      "n": 165,
      "eventi": 117,
      "base": 0.709,
-     "auc": 0.436,
-     "bss": 0.039
+     "auc": 0.382,
+     "bss": 0.033
     }
    }
   },
@@ -6094,21 +6094,21 @@
    "eventi": 144,
    "base": 0.774,
    "auc": 0.191,
-   "bss": -1.067,
+   "bss": -1.062,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.63,
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.377,
+      "modello": 0.363,
       "riferimento": 0.488
      },
      "2007-2012": {
-      "modello": 0.19,
+      "modello": 0.193,
       "riferimento": 0.515
      },
      "2013-2018": {
-      "modello": 0.135,
+      "modello": 0.14,
       "riferimento": 0.567
      }
     },
@@ -6164,8 +6164,8 @@
    "n": 186,
    "eventi": 144,
    "base": 0.774,
-   "auc": 0.547,
-   "bss": -0.346,
+   "auc": 0.543,
+   "bss": -0.36,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.63,
    "confronto": {
@@ -6175,11 +6175,11 @@
       "riferimento": 0.488
      },
      "2007-2012": {
-      "modello": 0.6,
+      "modello": 0.587,
       "riferimento": 0.515
      },
      "2013-2018": {
-      "modello": 0.127,
+      "modello": 0.119,
       "riferimento": 0.567
      }
     },
@@ -6235,8 +6235,8 @@
    "n": 186,
    "eventi": 144,
    "base": 0.774,
-   "auc": 0.555,
-   "bss": -0.011,
+   "auc": 0.554,
+   "bss": -0.013,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.63,
    "confronto": {
@@ -6306,22 +6306,22 @@
    "n": 186,
    "eventi": 144,
    "base": 0.774,
-   "auc": 0.432,
-   "bss": -0.628,
+   "auc": 0.427,
+   "bss": -0.618,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.63,
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.363,
+      "modello": 0.312,
       "riferimento": 0.488
      },
      "2007-2012": {
-      "modello": 0.265,
+      "modello": 0.263,
       "riferimento": 0.515
      },
      "2013-2018": {
-      "modello": 0.117,
+      "modello": 0.111,
       "riferimento": 0.567
      }
     },
@@ -6377,22 +6377,22 @@
    "n": 222,
    "eventi": 152,
    "base": 0.685,
-   "auc": 0.541,
+   "auc": 0.539,
    "bss": -0.07,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.63,
    "confronto": {
     "sotto": {
      "2000-2006": {
-      "modello": 0.668,
+      "modello": 0.666,
       "riferimento": 0.657
      },
      "2007-2012": {
-      "modello": 0.549,
+      "modello": 0.543,
       "riferimento": 0.515
      },
      "2013-2018": {
-      "modello": 0.464,
+      "modello": 0.462,
       "riferimento": 0.567
      }
     },
@@ -6561,8 +6561,8 @@
      "n": 162,
      "eventi": 124,
      "base": 0.765,
-     "auc": 0.307,
-     "bss": 0.128
+     "auc": 0.247,
+     "bss": 0.196
     }
    }
   },
@@ -6613,19 +6613,19 @@
    "n": 168,
    "eventi": 135,
    "base": 0.804,
-   "auc": 0.587,
-   "bss": -0.455,
+   "auc": 0.589,
+   "bss": -0.445,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.563,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.598,
+      "modello": 0.599,
       "riferimento": 0.333
      },
      "2013-2018": {
-      "modello": 0.279,
+      "modello": 0.281,
       "riferimento": 0.54
      }
     },
@@ -6681,19 +6681,19 @@
    "n": 168,
    "eventi": 135,
    "base": 0.804,
-   "auc": 0.369,
-   "bss": -0.698,
+   "auc": 0.368,
+   "bss": -0.694,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.563,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.319,
+      "modello": 0.317,
       "riferimento": 0.333
      },
      "2013-2018": {
-      "modello": 0.251,
+      "modello": 0.253,
       "riferimento": 0.54
      }
     },
@@ -6749,7 +6749,7 @@
    "n": 168,
    "eventi": 135,
    "base": 0.804,
-   "auc": 0.508,
+   "auc": 0.507,
    "bss": 0.075,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.563,
@@ -6757,7 +6757,7 @@
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.555,
+      "modello": 0.552,
       "riferimento": 0.333
      },
      "2013-2018": {
@@ -6817,19 +6817,19 @@
    "n": 168,
    "eventi": 135,
    "base": 0.804,
-   "auc": 0.621,
-   "bss": -0.317,
+   "auc": 0.62,
+   "bss": -0.313,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.563,
    "confronto": {
     "sotto": {
      "2000-2006": null,
      "2007-2012": {
-      "modello": 0.658,
+      "modello": 0.652,
       "riferimento": 0.333
      },
      "2013-2018": {
-      "modello": 0.207,
+      "modello": 0.211,
       "riferimento": 0.54
      }
     },
@@ -6885,8 +6885,8 @@
    "n": 216,
    "eventi": 153,
    "base": 0.708,
-   "auc": 0.427,
-   "bss": -0.136,
+   "auc": 0.426,
+   "bss": -0.134,
    "riferimento": "Solo prezzi",
    "rif_auc": 0.563,
    "confronto": {
@@ -6896,11 +6896,11 @@
       "riferimento": 0.653
      },
      "2007-2012": {
-      "modello": 0.678,
+      "modello": 0.672,
       "riferimento": 0.333
      },
      "2013-2018": {
-      "modello": 0.388,
+      "modello": 0.394,
       "riferimento": 0.54
      }
     },
@@ -7069,8 +7069,8 @@
      "n": 156,
      "eventi": 123,
      "base": 0.788,
-     "auc": 0.381,
-     "bss": 0.086
+     "auc": 0.343,
+     "bss": 0.175
     }
    }
   }
@@ -7426,9 +7426,9 @@
   }
  ],
  "mancanti": [],
- "secondi": 161.0,
+ "secondi": 98.1,
  "analoghi_oggi": {
-  "data": "2026-11-09",
+  "data": "2026-12-04",
   "colonne": [
    "eps_g12",
    "eps_g3",
@@ -7447,20 +7447,20 @@
   ],
   "k": 25,
   "oggi": {
-   "eps_g12": 32.76,
-   "eps_g3": 12.89,
-   "cape_m": 40.42,
-   "erp": -1.14,
-   "credito": 1.57,
+   "eps_g12": 30.45,
+   "eps_g3": 8.22,
+   "cape_m": 40.6,
+   "erp": -1.31,
+   "credito": 1.55,
    "baa_d6": 0.0,
-   "curva": 0.67,
+   "curva": 0.74,
    "curva_min12": 0.3,
-   "infl": 4.02,
-   "indpro_g12": 2.25,
+   "infl": 4.08,
+   "indpro_g12": 1.66,
    "sahm": 0.0,
-   "mom12": 7.71,
-   "sma10": 0.84,
-   "dd252": -5.65
+   "mom12": 7.39,
+   "sma10": 0.62,
+   "dd252": -5.28
   },
   "mesi": [
    {
@@ -7478,18 +7478,25 @@
     "calo_max_12": -5.3
    },
    {
-    "mese": "2000-05",
-    "distanza": 0.48,
-    "ret_6": -7.4,
-    "ret_12": -11.6,
-    "calo_max_12": -22.3
+    "mese": "2025-11",
+    "distanza": 0.47,
+    "ret_6": 10.7,
+    "ret_12": 7.2,
+    "calo_max_12": -7.4
    },
    {
     "mese": "2025-02",
-    "distanza": 0.49,
+    "distanza": 0.48,
     "ret_6": 9.2,
     "ret_12": 15.5,
     "calo_max_12": -16.3
+   },
+   {
+    "mese": "2000-05",
+    "distanza": 0.5,
+    "ret_6": -7.4,
+    "ret_12": -11.6,
+    "calo_max_12": -22.3
    },
    {
     "mese": "2018-03",
@@ -7499,11 +7506,11 @@
     "calo_max_12": -11.0
    },
    {
-    "mese": "2025-09",
+    "mese": "1999-07",
     "distanza": 0.51,
-    "ret_6": -5.2,
-    "ret_12": 14.4,
-    "calo_max_12": -5.2
+    "ret_6": 4.9,
+    "ret_12": 7.7,
+    "calo_max_12": -6.1
    },
    {
     "mese": "2000-09",
@@ -7520,29 +7527,29 @@
     "calo_max_12": -13.5
    },
    {
-    "mese": "1999-07",
-    "distanza": 0.53,
-    "ret_6": 4.9,
-    "ret_12": 7.7,
-    "calo_max_12": -6.1
-   },
-   {
-    "mese": "2018-10",
-    "distanza": 0.53,
-    "ret_6": 8.6,
-    "ret_12": 12.0,
-    "calo_max_12": -13.3
-   },
-   {
     "mese": "1999-02",
-    "distanza": 0.54,
+    "distanza": 0.53,
     "ret_6": 8.9,
     "ret_12": 8.9,
     "calo_max_12": -1.0
    },
    {
-    "mese": "2006-05",
+    "mese": "2025-08",
+    "distanza": 0.53,
+    "ret_6": 6.5,
+    "ret_12": 19.0,
+    "calo_max_12": -1.8
+   },
+   {
+    "mese": "2018-10",
     "distanza": 0.55,
+    "ret_6": 8.6,
+    "ret_12": 12.0,
+    "calo_max_12": -13.3
+   },
+   {
+    "mese": "2006-05",
+    "distanza": 0.56,
     "ret_6": 10.3,
     "ret_12": 20.5,
     "calo_max_12": -3.7
@@ -7555,18 +7562,18 @@
     "calo_max_12": 0.2
    },
    {
-    "mese": "2005-08",
-    "distanza": 0.57,
-    "ret_6": 4.9,
-    "ret_12": 6.8,
-    "calo_max_12": -3.6
-   },
-   {
     "mese": "2001-01",
-    "distanza": 0.58,
+    "distanza": 0.57,
     "ret_6": -11.3,
     "ret_12": -17.3,
     "calo_max_12": -29.3
+   },
+   {
+    "mese": "2005-08",
+    "distanza": 0.58,
+    "ret_6": 4.9,
+    "ret_12": 6.8,
+    "calo_max_12": -3.6
    },
    {
     "mese": "2025-05",
@@ -7577,14 +7584,14 @@
    },
    {
     "mese": "2005-12",
-    "distanza": 0.59,
+    "distanza": 0.6,
     "ret_6": 1.8,
     "ret_12": 13.6,
     "calo_max_12": -2.0
    },
    {
     "mese": "1996-07",
-    "distanza": 0.62,
+    "distanza": 0.61,
     "ret_6": 22.8,
     "ret_12": 49.1,
     "calo_max_12": 1.5
@@ -7612,7 +7619,7 @@
    },
    {
     "mese": "2005-04",
-    "distanza": 0.64,
+    "distanza": 0.63,
     "ret_6": 3.6,
     "ret_12": 13.3,
     "calo_max_12": -0.2
@@ -7625,13 +7632,6 @@
     "calo_max_12": -45.2
    },
    {
-    "mese": "2007-03",
-    "distanza": 0.65,
-    "ret_6": 7.5,
-    "ret_12": -6.9,
-    "calo_max_12": -10.4
-   },
-   {
     "mese": "1996-10",
     "distanza": 0.65,
     "ret_6": 13.6,
@@ -7639,12 +7639,12 @@
     "calo_max_12": -0.2
    }
   ],
-  "rialzo_12_su_k": 17,
+  "rialzo_12_su_k": 18,
   "mediana_12": 8.9,
   "p10_12": -16.3,
   "p90_12": 34.6,
-  "calo10_12_su_k": 10,
-  "rialzo_6_su_k": 18,
+  "calo10_12_su_k": 9,
+  "rialzo_6_su_k": 19,
   "nota": "Non ancora validato: si mostra nell'app solo se supera la verifica della Fase B."
  },
  "episodi": {
@@ -7710,5 +7710,5 @@
   "mesi_in_allarme": 159,
   "falsi_allarmi": 79
  },
- "prove_totali_registro": 369
+ "prove_totali_registro": 439
 }
