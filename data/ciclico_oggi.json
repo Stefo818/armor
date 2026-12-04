@@ -1,5 +1,5 @@
 {
-"date": "2026-12-03",
+"date": "2026-12-04",
 "segnali": [
 {
 "segnale": "Utili in calo (12 mesi)",
@@ -34,7 +34,7 @@
 {
 "segnale": "Sussidi +20% dal minimo dell'anno",
 "colonna": "claims_up",
-"valore": 3.97,
+"valore": 7.18,
 "acceso": false
 },
 {
@@ -46,13 +46,13 @@
 {
 "segnale": "Prezzo sotto la media a 10 mesi",
 "colonna": "sma10",
-"valore": 0.56,
+"valore": 0.62,
 "acceso": false
 },
 {
 "segnale": "VIX sopra 30",
 "colonna": "vix",
-"valore": 18.38,
+"valore": 18.46,
 "acceso": false
 },
 {
@@ -84,7 +84,7 @@
 "totale": 13,
 "percentile_accesi": 54,
 "analoghi": {
-"data": "2026-12-03",
+"data": "2026-12-04",
 "colonne": [
 "eps_g12",
 "eps_g3",
@@ -114,9 +114,9 @@
 "infl": 4.08,
 "indpro_g12": 1.66,
 "sahm": 0.0,
-"mom12": 7.32,
-"sma10": 0.56,
-"dd252": -5.34
+"mom12": 7.39,
+"sma10": 0.62,
+"dd252": -5.28
 },
 "mesi": [
 {
@@ -254,7 +254,7 @@
 },
 {
 "mese": "1997-10",
-"distanza": 0.63,
+"distanza": 0.62,
 "ret_6": 21.6,
 "ret_12": 20.1,
 "calo_max_12": -0.9
@@ -267,18 +267,18 @@
 "calo_max_12": -15.3
 },
 {
-"mese": "2005-04",
-"distanza": 0.63,
-"ret_6": 3.6,
-"ret_12": 13.3,
-"calo_max_12": -0.2
-},
-{
 "mese": "1997-03",
 "distanza": 0.63,
 "ret_6": 25.1,
 "ret_12": 45.5,
 "calo_max_12": -2.6
+},
+{
+"mese": "2005-04",
+"distanza": 0.63,
+"ret_6": 3.6,
+"ret_12": 13.3,
+"calo_max_12": -0.2
 },
 {
 "mese": "2007-10",
@@ -308,14 +308,14 @@
 "modello": "Famiglie combinate (storia lunga)",
 "ob": "calo10",
 "h": 3,
-"p": 0.1962,
+"p": 0.1955,
 "base": 0.1485
 },
 {
 "modello": "Due stadi: recessione poi calo (storia lunga)",
 "ob": "calo10",
 "h": 3,
-"p": 0.2967,
+"p": 0.2957,
 "base": 0.1485
 }
 ]
