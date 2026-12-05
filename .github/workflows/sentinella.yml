@@ -1,0 +1,32 @@
+name: Sentinella dell'accumulo (controlla che i dati continuino ad arrivare)
+on:
+  schedule:
+    - cron: '17 */6 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: armor-sentinella
+  cancel-in-progress: false
+jobs:
+  sentinella:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      GH_TOKEN: ${{ github.token }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      HEARTBEAT_URL: ${{ secrets.HEARTBEAT_URL }}
+      PYTHONPATH: src
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install pandas requests tzdata
+      - name: Controlla
+        run: python scripts/sentinella.py
+      - name: Salva lo stato
+        if: always()
+        run: |
+          bash scripts/salva.sh "Sentinella - stato dei controlli" data/sentinella_stato.json

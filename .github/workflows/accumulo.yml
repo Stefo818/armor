@@ -3,6 +3,7 @@ on:
   schedule:
     - cron: '50 22 * * 1-5'   # dopo la chiusura di Wall Street: chiusure, barre a 5 minuti, opzioni, componenti dell'S&P 500
     - cron: '50 6 * * 2-6'    # mattina: Asia, futures e criptovalute della notte
+    - cron: '20 11 * * *'     # recupero: se una delle altre due e' saltata (GitHub puo' ritardarle o ometterle), i dati con storia si rimettono in pari
   workflow_dispatch:
 permissions:
   contents: write
@@ -32,3 +33,8 @@ jobs:
       - name: Salva nel repository
         if: always()
         run: bash scripts/salva.sh "Accumulo dati per le ricerche future" data/series data/ohlc data/intraday data/componenti data/opzioni_ext data/cot data/aste data/finra_short data/vix_futures data/previsioni data/dealer data/ftd data/short_interest data/etf_quote data/sec_moduli data/testi data/retail data/trends data/accumulo_stato.json data/accumulo_fred_invalide.json data/bis_dsr_meta.json
+      - name: Segnale di vita per il controllo esterno
+        if: success()
+        env:
+          HEARTBEAT_URL: ${{ secrets.HEARTBEAT_URL }}
+        run: '[ -z "$HEARTBEAT_URL" ] || curl -fsS -m 15 "$HEARTBEAT_URL" >/dev/null || true'
