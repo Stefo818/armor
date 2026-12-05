@@ -105,3 +105,15 @@ def test_quadro_di_oggi():
     assert "non c'è un segnale affidabile" in h      # a un mese e tre mesi
     assert "0,7460" in h                              # la soglia del caso va dichiarata
     assert "molto probabile" not in h
+
+
+def test_concordanza_confronta_alla_pari():
+    import numpy as np
+    import pandas as pd
+    from armor import concordanza, store
+    sp = store.load("sp500").dropna()
+    sp = sp[sp.index >= "2003-01-01"]
+    base = pd.Series(np.linspace(10, 90, len(sp)), index=sp.index)
+    d = concordanza.calcola({"crollo": base, "crollo_v2b": base * 0.9})
+    assert d["episodi"] and set(d["riassunto"]) == {"crollo", "crollo_v2b"}
+    assert all(0 <= v["protezione_media"] <= 1 for v in d["riassunto"].values())

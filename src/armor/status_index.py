@@ -111,6 +111,11 @@ def aggiorna(log=print) -> dict:
     if "sea" in ser:   # Salute dell'economia (oggi): valore e tendenza
         y = ser["sea"].dropna()
         out["oggi"]["sea"] = {"valore": round(float(y.iloc[-1]), 1), "tendenza": round(float(y.iloc[-1] - y.iloc[-6]), 1), "zona": "", "data": str(y.index[-1].date())}
+    try:   # registro delle concordanze e discordanze fra indici e realta' (data/concordanza.json)
+        from . import concordanza
+        concordanza.scrivi(ser, log=log)
+    except Exception as e:  # noqa: BLE001
+        log("[concordanza] non calcolato: " + str(e)[:100])
     out["data"] = max(x["data"] for x in out["oggi"].values())
     FILE.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     log("[status_index] " + " · ".join(f"{k} {x['valore']:.0f}" for k, x in out["oggi"].items()))
