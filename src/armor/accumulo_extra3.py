@@ -180,13 +180,12 @@ def riepilogo_zip(contenuto: bytes, indici: bool) -> dict:
 
 # sezione -> (cartella, nome file, usa il riepilogo con gli indici). CANADA: indirizzi supposti, non verificati (l'esito dice se esistono)
 DTCC_SEZ = {"cftc_credits": ("cftc", "CFTC_CUMULATIVE_CREDITS", True), "cftc_commodities": ("cftc", "CFTC_CUMULATIVE_COMMODITIES", False),
-            "cftc_equities": ("cftc", "CFTC_CUMULATIVE_EQUITIES", False), "cftc_fx": ("cftc", "CFTC_CUMULATIVE_FOREIGN_EXCHANGE", False),
+            "cftc_equities": ("cftc", "CFTC_CUMULATIVE_EQUITIES", False),
             "cftc_rates": ("cftc", "CFTC_CUMULATIVE_RATES", False),
             "sec_credits": ("sec", "SEC_CUMULATIVE_CREDITS", False), "sec_equities": ("sec", "SEC_CUMULATIVE_EQUITIES", False),
             "sec_rates": ("sec", "SEC_CUMULATIVE_RATES", False),
-            "canada_credits": ("canada", "CANADA_CUMULATIVE_CREDITS", False), "canada_equities": ("canada", "CANADA_CUMULATIVE_EQUITIES", False),
-            "canada_rates": ("canada", "CANADA_CUMULATIVE_RATES", False), "canada_fx": ("canada", "CANADA_CUMULATIVE_FOREIGN_EXCHANGE", False),
-            "canada_commodities": ("canada", "CANADA_CUMULATIVE_COMMODITIES", False)}
+            }
+# tolte il 26/12/2026 perche' il sito risponde sempre 403 (vietato) per cambi CFTC e per tutto il Canada: CFTC_CUMULATIVE_FOREIGN_EXCHANGE e CANADA_CUMULATIVE_*
 DTCC_GIORNI = 400   # il sito conserva circa un anno di file giornalieri
 
 

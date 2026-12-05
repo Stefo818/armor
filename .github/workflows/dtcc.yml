@@ -11,7 +11,7 @@ concurrency:
 jobs:
   dtcc:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 340
     env:
       PYTHONUNBUFFERED: '1'
       GH_TOKEN: ${{ github.token }}
@@ -34,12 +34,16 @@ jobs:
           DTCC_GIA: /tmp/dtcc_gia.txt
           DTCC_RAW: data_raw/dtcc
           DTCC_SECONDI: '16000'
-        timeout-minutes: 300
+        timeout-minutes: 240
         run: python -m armor dtcc
+      - name: Salva i riepiloghi nel repository (subito, prima del caricamento)
+        if: always()
+        run: bash scripts/salva.sh "Archivio DTCC - riepiloghi giornalieri" data/series data/dtcc_stato.json
       - name: Carica i file interi nell'archivio grezzo
         if: always()
+        timeout-minutes: 75
         run: |
           bash scripts/dtcc_carica.sh
-      - name: Salva i riepiloghi nel repository
+      - name: Salva l'elenco dei file archiviati
         if: always()
-        run: bash scripts/salva.sh "Archivio DTCC - riepiloghi giornalieri" data/series data/dtcc_stato.json data/dtcc_archiviati.txt
+        run: bash scripts/salva.sh "Archivio DTCC - elenco file archiviati" data/dtcc_archiviati.txt
