@@ -23,6 +23,37 @@ def gh(path: str, *args) -> object:
     return json.loads(r.stdout) if r.returncode == 0 and r.stdout.strip() else None
 
 
+# dati che se un giorno salta NON si recuperano piu' (fotografie del momento): fonte -> (file, colonna con la data)
+IRRECUPERABILI = {"Opzioni (catena e posizionamento)": ("data/opzioni_ext/*.csv", "data"), "Titoli di giornali e comunicati": ("data/testi/*.csv", "data"),
+                  "Discussioni dei piccoli investitori": ("data/retail/*.csv", "data"), "Mercati di previsione": ("data/previsioni/*.csv", "data"),
+                  "Patrimonio e premi degli ETF": ("data/etf_quote/*.csv", "data"), "Barre a 5 minuti": ("data/intraday/*/*.csv.gz", None)}
+
+
+def copertura() -> tuple[dict, list]:
+    """Per ogni fonte non recuperabile: prima/ultima data, giorni feriali mancanti nel mezzo (alcuni sono festivita' di Borsa) e se e' ferma da troppo."""
+    out, ferme = {}, []
+    oggi = pd.Timestamp(dt.date.today())
+    for nome, (patt, col) in IRRECUPERABILI.items():
+        giorni = set()
+        for f in Path(".").glob(patt):
+            try:
+                if col is None:
+                    giorni.add(pd.Timestamp(f.name.split(".")[0]).normalize())
+                else:
+                    giorni |= set(pd.to_datetime(pd.read_csv(f, usecols=[col])[col], errors="coerce").dropna().dt.normalize())
+            except Exception:  # noqa: BLE001
+                continue
+        if not giorni:
+            continue
+        a, b = min(giorni), max(giorni)
+        attesi = pd.bdate_range(a, b)
+        buchi = [str(d.date()) for d in attesi if d not in giorni]
+        out[nome] = {"da": str(a.date()), "a": str(b.date()), "giorni_presenti": len(giorni), "feriali_mancanti": buchi[-15:], "n_mancanti": len(buchi)}
+        if (oggi - b).days > 4:
+            ferme.append(f"{nome}: ultimo dato del {b.date()}")
+    return out, ferme
+
+
 def main() -> int:
     ora = dt.datetime.now(dt.timezone.utc)
     st = json.loads(STATO.read_text()) if STATO.exists() else {"morte_nota": [], "avvisi": {}, "ultimo": {}}
@@ -85,6 +116,12 @@ def main() -> int:
     for r in rel:
         if r["tag_name"].startswith("dtcc-raw-") and len(r["assets"]) > 950:   # il vecchio dtcc-raw e' pieno per scelta: i nuovi file vanno nei successivi
             avvisi.append(("rel:" + r["tag_name"], f"Archivio {r['tag_name']} quasi pieno ({len(r['assets'])} file su 1000)"))
+
+    # 5) dati che non si recuperano: fermi da piu' di 4 giorni = perdita in corso
+    cop, ferme_irr = copertura()
+    Path("data/copertura.json").write_text(json.dumps({"controllo": ora.isoformat(), "fonti": cop}, ensure_ascii=False, indent=1))
+    for m in ferme_irr:
+        avvisi.append(("irr:" + m.split(":")[0], "DATI CHE NON SI RECUPERANO, fermi: " + m))
 
     # invio: una volta ogni 24 ore per lo stesso problema
     da_inviare = []

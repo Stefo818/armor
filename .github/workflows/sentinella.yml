@@ -29,4 +29,4 @@ jobs:
       - name: Salva lo stato
         if: always()
         run: |
-          bash scripts/salva.sh "Sentinella - stato dei controlli" data/sentinella_stato.json
+          bash scripts/salva.sh "Sentinella - stato dei controlli" data/sentinella_stato.json data/copertura.json
