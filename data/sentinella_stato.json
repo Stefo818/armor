@@ -10,8 +10,6 @@
   "credit_ratio",
   "dexuseu",
   "div_shiller",
-  "dtcc_sec_equities_importo_totale",
-  "dtcc_sec_equities_n_operazioni",
   "earn_shiller",
   "f_cscicp03usm665s",
   "f_currcir",
@@ -122,10 +120,10 @@
   "wf:dtcc.yml": "2026-12-05T05:25:17.447251+00:00"
  },
  "ultimo": {
-  "controllo": "2026-12-05T05:34:33.248161+00:00",
+  "controllo": "2026-12-05T15:38:33.693968+00:00",
   "problemi": [
    "Archivio DTCC: ultima esecuzione riuscita 9999 ore fa"
   ],
-  "serie_ferme_note": 117
+  "serie_ferme_note": 115
  }
 }
