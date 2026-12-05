@@ -15,7 +15,7 @@ from .config import DATA
 FILE = DATA / "concordanza.json"
 SOGLIA = 60
 NOMI = {"crollo": "Crollo (attuale)", "crollo_v2b": "Formula di Gemini", "crollo_k3": "Gemini + attuale", "crollo_k4": "Gemini + attuale + allarme veloce",
-        "crollo_rapido": "Allarme veloce", "crollo_g1": "Indice unificato di Gemini"}
+        "crollo_rapido": "Allarme veloce", "crollo_t1": "Doppia conferma", "crollo_t2": "Avviso presto", "crollo_g1": "Indice unificato di Gemini"}
 
 
 def picchi(sp: pd.Series) -> list[int]:

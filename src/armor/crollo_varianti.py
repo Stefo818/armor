@@ -19,6 +19,10 @@ VARIANTI = {   # chiave: (nome, colore, spiegazione)
                   "Media fra la formula di Gemini, l'indice attuale e l'allarme veloce (paura a breve e instabilità della paura). È la variante vincente fra le quattro mescolanze, ma manca di poco i traguardi (protezione 0,69 contro 0,60 dell'attuale: ne serviva 0,70; distacco prima dei picchi +0,8 contro −2,3: ne servivano +5)."),
     "crollo_rapido": ("Allarme veloce", "#ef4444",
                       "Misura quanto in fretta cresce la paura: salto del VIX, differenza fra paura a 9 giorni e a 1 mese, instabilità della paura, ribassi recenti. Reagisce in pochi giorni dall'inizio di un calo, ma non anticipa. Dal 2011 per alcune parti."),
+    "crollo_t1": ("Doppia conferma: attuale e allarme veloce", "#84cc16",
+                  "Si alza solo quando l'indice attuale E l'allarme veloce sono alti insieme (prende il più basso dei due). Nella prova dal 2015 dà un po' meno falsi allarmi dell'attuale (14,0% contro 16,2%) e protegge di più (0,68 contro 0,60), ma non anticipa i picchi (−1,7 contro −2,3). Non ha passato tutti i traguardi, resta in prova."),
+    "crollo_t2": ("Avviso presto: Gemini oppure allarme veloce", "#ec4899",
+                  "Si alza quando la formula di Gemini O l'allarme veloce sono alti (prende il più alto dei due). Nella prova dal 2015 avvisa davvero prima dei picchi (+4,7 contro −2,3) con pochi falsi allarmi (6,4% contro 16,2%), ma una volta scattato protegge poco (0,38 contro 0,60). Resta in prova."),
     "crollo_g1": ("Indice unificato di Gemini", "#14b8a6",
                   "Somma tre parti: terreno (mercato caro, tassi, credito), anticipo e innesco. Si alza bene prima dei crolli recenti e reagisce in circa 3 sedute, ma i suoi colori non separano i giorni rischiosi da quelli tranquilli (anzi, al contrario). Resta in prova."),
 }
@@ -50,7 +54,8 @@ def calcola(X: pd.DataFrame | None = None) -> dict[str, pd.Series]:
     ter = ((ic._pr_mobile(g("cape_m", 31)) + ic._pr_mobile(g("dgs10")) + ic._pr_mobile(g("baa10y"))) / 3).reindex(cal).fillna(50)
     v2b = (0.60 * base + 0.40 * ant) * (0.65 + 0.70 * ter / 100.0)
     pV, pO, pR = _pc(v2b, cal), _pc(base, cal), _pc(ic.punteggio_rapido(), cal)
-    out = {"crollo_v2b": pV, "crollo_k3": (pV + pO) / 2, "crollo_k4": (pV + pO + pR) / 3, "crollo_rapido": pR}
+    out = {"crollo_v2b": pV, "crollo_k3": (pV + pO) / 2, "crollo_k4": (pV + pO + pR) / 3, "crollo_rapido": pR,
+           "crollo_t1": pd.concat([pO, pR], axis=1).min(axis=1), "crollo_t2": pd.concat([pV, pR], axis=1).max(axis=1)}
     try:
         out["crollo_g1"] = _pc(ic.punteggio_unificato(30000), cal)
     except Exception:  # noqa: BLE001
