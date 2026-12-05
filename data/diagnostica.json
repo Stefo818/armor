@@ -1,5 +1,5 @@
 {
- "data_utc": "2026-12-05T04:42:39Z",
+ "data_utc": "2026-12-05T13:47:33Z",
  "oggi": "2026-12-05",
  "ultima_previsione": "2026-12-04",
  "giorni_da_ultima": 1,
@@ -43,8 +43,8 @@
   {
    "nome": "armor_index",
    "chiave": false,
-   "ultima_data": "2026-12-03",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -421,8 +421,8 @@
   {
    "nome": "btc",
    "chiave": false,
-   "ultima_data": "2026-12-03",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -4257,113 +4257,113 @@
   {
    "nome": "dtcc_cftc_commodities_importo_totale",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_cftc_commodities_n_operazioni",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_cftc_credits_importo_indici",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_cftc_credits_importo_totale",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_cftc_credits_n_indici",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_cftc_credits_n_operazioni",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_cftc_equities_importo_totale",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_cftc_equities_n_operazioni",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_cftc_rates_importo_totale",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_cftc_rates_n_operazioni",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_sec_credits_importo_totale",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_sec_credits_n_operazioni",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_sec_equities_importo_totale",
    "chiave": false,
-   "ultima_data": "2026-11-21",
-   "giorni_ritardo": 14,
-   "stato": "warning"
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
+   "stato": "ok"
   },
   {
    "nome": "dtcc_sec_equities_n_operazioni",
    "chiave": false,
-   "ultima_data": "2026-11-21",
-   "giorni_ritardo": 14,
-   "stato": "warning"
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
+   "stato": "ok"
   },
   {
    "nome": "dtcc_sec_rates_importo_totale",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "dtcc_sec_rates_n_operazioni",
    "chiave": false,
-   "ultima_data": "2026-11-25",
-   "giorni_ritardo": 10,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -4530,8 +4530,8 @@
   {
    "nome": "eth",
    "chiave": false,
-   "ultima_data": "2026-12-03",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7344,8 +7344,8 @@
   {
    "nome": "mweq",
    "chiave": false,
-   "ultima_data": "2026-12-03",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -8751,8 +8751,8 @@
   {
    "nome": "vwce_de",
    "chiave": false,
-   "ultima_data": "2026-12-03",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-04",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
