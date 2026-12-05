@@ -1,8 +1,8 @@
 {
  "levels": {
   "10g": "Elevato",
-  "1m": "Normale",
-  "3m": "Normale",
+  "1m": "Elevato",
+  "3m": "Elevato",
   "6m": "Normale"
  },
  "regime": "Calma",
@@ -17,8 +17,8 @@
   "1a": "non_ancora"
  },
  "fase": "Rischio di contrazione lunga",
- "t1": true,
+ "t1": false,
  "crescita": "verde",
- "sent_day": "2026-12-04",
+ "sent_day": "2026-12-05",
  "move_day": "2026-11-22"
 }

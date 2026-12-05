@@ -1,10 +1,10 @@
 {
- "asof": "2026-12-03",
+ "asof": "2026-12-04",
  "segnali": [
   {
    "id": "disaccordo",
    "acceso": true,
-   "dettaglio": "3 mesi: calo ≥10% → A1 9%, sfidante 18%"
+   "dettaglio": "3 mesi: calo ≥10% → A1 10%, sfidante 20%"
   },
   {
    "id": "dati",
@@ -14,9 +14,9 @@
   {
    "id": "mai_visto",
    "acceso": false,
-   "dettaglio": "distanza dalla norma 4.2, limite 8.9 (superato solo dall'1% dei 9298 giorni di storia)",
-   "valore": 4.152241593982479,
-   "soglia": 8.931674424997768
+   "dettaglio": "distanza dalla norma 3.7, limite 8.9 (superato solo dall'1% dei 9299 giorni di storia)",
+   "valore": 3.664385800266712,
+   "soglia": 8.929879050003695
   },
   {
    "id": "errori",
@@ -27,54 +27,54 @@
   {
    "id": "instabilita",
    "acceso": true,
-   "dettaglio": "a 3 mesi la probabilità va da 18% a 24% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
+   "dettaglio": "a 3 mesi la probabilità va da 19% a 26% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
    "per_finestra": {
     "dal 1950": {
-     "1m": 0.10933333333333334,
-     "3m": 0.23866666666666667
+     "1m": 0.10033333333333333,
+     "3m": 0.23366666666666666
     },
     "dal 1990": {
-     "1m": 0.10533333333333333,
-     "3m": 0.22666666666666666
+     "1m": 0.11166666666666666,
+     "3m": 0.258
     },
     "ultimi 15 anni": {
-     "1m": 0.086,
-     "3m": 0.17633333333333334
+     "1m": 0.084,
+     "3m": 0.18533333333333332
     }
    }
   }
  ],
  "livello": "bassa",
  "n_accesi": 2,
- "avviso": "Stima poco affidabile: disaccordo tra i modelli (3 mesi: calo ≥10% → A1 9%, sfidante 18%); stima instabile (a 3 mesi la probabilità va da 18% a 24% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)).",
+ "avviso": "Stima poco affidabile: disaccordo tra i modelli (3 mesi: calo ≥10% → A1 10%, sfidante 20%); stima instabile (a 3 mesi la probabilità va da 19% a 26% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)).",
  "orizzonti": [
   {
    "hz": "10g",
    "soglia": 5,
-   "a1": 0.0713734248814197,
-   "sfidante": 0.0856,
-   "normale": 0.06228949397394798
+   "a1": 0.07937380435870539,
+   "sfidante": 0.1094,
+   "normale": 0.06228696640155819
   },
   {
    "hz": "1m",
    "soglia": 10,
-   "a1": 0.03916990395234868,
-   "sfidante": 0.0644,
-   "normale": 0.051890048317024644
+   "a1": 0.04511721882306096,
+   "sfidante": 0.081,
+   "normale": 0.05192854242793341
   },
   {
    "hz": "3m",
    "soglia": 10,
-   "a1": 0.08923660423879806,
-   "sfidante": 0.1796,
-   "normale": 0.15219424899337047
+   "a1": 0.09820193386361005,
+   "sfidante": 0.203,
+   "normale": 0.15222872946152594
   },
   {
    "hz": "6m",
    "soglia": 10,
-   "a1": 0.167741459445066,
-   "sfidante": 0.2582,
-   "normale": 0.2540776382319361
+   "a1": 0.18370983771495103,
+   "sfidante": 0.2806,
+   "normale": 0.2540672782874618
   }
  ]
 }
