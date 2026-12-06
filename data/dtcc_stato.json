@@ -17,8 +17,8 @@
   },
   "esempi_errori": [
    "sec_equities|2026-12-03: Error tokenizing data. C error: Expected",
-   "sec_equities|2026-12-02: Error tokenizing data. C error: Expected",
    "cftc_commodities|2026-12-01: Error tokenizing data. C error: Expected",
+   "sec_equities|2026-12-02: Error tokenizing data. C error: Expected",
    "sec_equities|2026-12-01: Error tokenizing data. C error: Expected"
   ]
  }
