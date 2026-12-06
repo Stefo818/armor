@@ -1,9 +1,9 @@
 {
- "data": "2026-12-05 19:18 UTC",
+ "data": "2026-12-06 19:18 UTC",
  "yahoo": {
   "richieste": 335,
   "riuscite": 330,
-  "nuove_righe": 0,
+  "nuove_righe": 7,
   "fallite": {
    "sml": "simbolo inesistente",
    "tyvix": "simbolo inesistente",
@@ -20,7 +20,7 @@
  "fred": {
   "richieste": 258,
   "riuscite": 258,
-  "nuove_righe": 0,
+  "nuove_righe": 3,
   "fallite": {},
   "codici_inesistenti_saltati": [
    "ACMTP02",
@@ -49,7 +49,7 @@
  "intraday_5m": {
   "richieste": 52,
   "riuscite": 52,
-  "barre_nuove": 82,
+  "barre_nuove": 578,
   "fallite": {}
  },
  "opzioni": {
@@ -91,9 +91,9 @@
   "mercati": 96
  },
  "cripto": {
-  "stablecoin": 0,
-  "tvl": 0,
-  "paura_cripto": 0
+  "stablecoin": 1,
+  "tvl": 1,
+  "paura_cripto": 1
  },
  "nyfed_tassi_overnight": {
   "righe_nuove": 0,
@@ -103,35 +103,34 @@
   "righe_nuove": 0
  },
  "finra_vendite_scoperto": {
-  "giorni_richiesti": 25,
+  "giorni_richiesti": 24,
   "righe_nuove": 0,
   "senza_file": 0,
   "fallite": {
-   "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260703": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260403": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260119": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260101": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20251127": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20251127": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250901": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20240704": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20240619": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20240902": "403 Client Error: Forbidden for url: https://cdn.f"
+   "20240902": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20240704": "403 Client Error: Forbidden for url: https://cdn.f"
   }
  },
  "vix_future_curva": {
@@ -143,7 +142,7 @@
   "righe_nuove": 6156
  },
  "mercati_previsione": {
-  "righe_oggi": 142
+  "righe_oggi": 144
  },
  "nyfed_dealer": {
   "serie_richieste": 260,
@@ -172,7 +171,7 @@
   "problemi": {}
  },
  "cripto_leva": {
-  "righe_nuove": 0,
+  "righe_nuove": 16,
   "problemi": {}
  },
  "giappone_curva_titoli_di_stato": {
@@ -180,13 +179,13 @@
   "righe_nuove": 0
  },
  "testi_e_giornali": {
-  "titoli_oggi": 671,
-  "righe_conteggi_nuove": 0,
+  "titoli_oggi": 693,
+  "righe_conteggi_nuove": 8,
   "problemi": {}
  },
  "retail_forum": {
   "titoli": 200,
-  "righe_nuove": 0
+  "righe_nuove": 1
  },
  "french": {
   "richieste": 4,
@@ -208,8 +207,8 @@
  },
  "derivati_intraday": {
   "strumenti": 51,
-  "giorni": 20,
-  "righe_nuove": 0
+  "giorni": 21,
+  "righe_nuove": 16
  },
  "tesoro_curve": {
   "righe_nuove": 0,
