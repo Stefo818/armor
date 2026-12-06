@@ -120,9 +120,9 @@
   "wf:dtcc.yml": "2026-12-06T07:33:46.704567+00:00"
  },
  "ultimo": {
-  "controllo": "2026-12-06T07:33:46.704567+00:00",
+  "controllo": "2026-12-06T20:32:07.861224+00:00",
   "problemi": [
-   "Archivio DTCC: ultima esecuzione riuscita 9999 ore fa (fatto ripartire da solo)"
+   "Archivio DTCC: ultima esecuzione riuscita 9999 ore fa"
   ],
   "serie_ferme_note": 115
  }
