@@ -1,25 +1,29 @@
 {
  "dtcc_cds": {
-  "da_fare": 1841,
+  "da_fare": 1844,
   "scaricati_per_sezione": {
    "cftc_credits": 9,
    "cftc_commodities": 8,
-   "sec_credits": 399,
-   "cftc_rates": 399,
-   "sec_rates": 399,
+   "sec_credits": 398,
+   "cftc_rates": 398,
+   "sec_rates": 398,
    "cftc_equities": 199,
-   "sec_equities": 319
+   "sec_equities": 318
   },
   "errori_per_sezione": {
-   "sec_equities": 80,
-   "cftc_commodities": 18,
-   "cftc_equities": 11
+   "cftc_equities": 12,
+   "cftc_credits": 1,
+   "cftc_commodities": 19,
+   "sec_equities": 81,
+   "cftc_rates": 1,
+   "sec_credits": 1,
+   "sec_rates": 1
   },
   "esempi_errori": [
-   "sec_equities|2026-12-03: Error tokenizing data. C error: Expected",
-   "cftc_commodities|2026-12-01: Error tokenizing data. C error: Expected",
-   "sec_equities|2026-12-02: Error tokenizing data. C error: Expected",
-   "sec_equities|2026-12-01: Error tokenizing data. C error: Expected"
+   "cftc_equities|2026-12-05: 403 Client Error: Forbidden for url: htt",
+   "cftc_credits|2026-12-05: 403 Client Error: Forbidden for url: htt",
+   "cftc_commodities|2026-12-05: 403 Client Error: Forbidden for url: htt",
+   "sec_equities|2026-12-05: 403 Client Error: Forbidden for url: htt"
   ]
  }
 }
