@@ -10,6 +10,7 @@ scegli() {
   for i in $(seq 2 60); do
     t="dtcc-raw-$i"
     n=$(gh api "repos/$GITHUB_REPOSITORY/releases/tags/$t" --jq '.assets|length' 2>/dev/null)
+    case "$n" in ''|*[!0-9]*) n="" ;; esac
     if [ -z "$n" ]; then
       gh release create "$t" --title "Archivio grezzo DTCC (parte $i)" --notes "File giornalieri interi scaricati da pddata.dtcc.com (uso personale di ricerca)" >/dev/null 2>&1 && { echo "$t"; return; }
       continue
@@ -33,4 +34,5 @@ for l in /tmp/lotto_*.txt; do
   if [ $ok = 1 ]; then cat "$l" >> data/dtcc_archiviati.txt; echo "Caricato $pacco su $tag ($(wc -l < "$l") file)"; else echo "ERRORE: $pacco non caricato"; fi
   rm -f "$pacco"
 done
+touch data/dtcc_archiviati.txt
 sort -u data/dtcc_archiviati.txt -o data/dtcc_archiviati.txt
