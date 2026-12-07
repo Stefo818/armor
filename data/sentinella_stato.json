@@ -117,10 +117,10 @@
   "secmod_sc_13g"
  ],
  "avvisi": {
-  "wf:dtcc.yml": "2026-12-06T07:33:46.704567+00:00"
+  "wf:dtcc.yml": "2026-12-07T08:12:10.166925+00:00"
  },
  "ultimo": {
-  "controllo": "2026-12-06T20:32:07.861224+00:00",
+  "controllo": "2026-12-07T08:12:10.166925+00:00",
   "problemi": [
    "Archivio DTCC: ultima esecuzione riuscita 9999 ore fa"
   ],
