@@ -54,5 +54,33 @@
   "n4": 4,
   "media_sorpresa4": 0.03590000125,
   "_ora": "2026-11-19T21:58Z"
+ },
+ "AVGO": {
+  "eps": 3.82818,
+  "eps_basso": 3.53,
+  "eps_alto": 3.91,
+  "eps_anno_fa": 1.95,
+  "eps_cresc": 0.9632,
+  "n": 40,
+  "ricavi": 34893761030.0,
+  "ricavi_cresc": 0.9369,
+  "ricavi_prox": 36975595170.0,
+  "ricavi_prox_cresc": 0.91470003,
+  "rev30": -0.0005221686709240281,
+  "su30": 2,
+  "giu30": 0,
+  "obiettivo": 516.62103,
+  "prezzo": 307.4994,
+  "compra": 0.94,
+  "ultimo": {
+   "trim": "2026-07-31",
+   "reale": 3.32,
+   "stima": 3.238,
+   "sorpresa": 0.0253
+  },
+  "battuti4": 4,
+  "n4": 4,
+  "media_sorpresa4": 0.02492500025,
+  "_ora": "2026-12-08T16:57Z"
  }
 }
