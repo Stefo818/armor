@@ -7,7 +7,6 @@
   "cboe_pc_totale",
   "cboe_pc_vix",
   "cpi_shiller",
-  "credit_ratio",
   "dexuseu",
   "div_shiller",
   "earn_shiller",
@@ -116,17 +115,12 @@
   "putcall_cboe",
   "secmod_15_12b",
   "secmod_sc_13d",
-  "secmod_sc_13g",
-  "usd_broad"
+  "secmod_sc_13g"
  ],
- "avvisi": {
-  "serie": "2026-12-08T02:00:28.535142+00:00"
- },
+ "avvisi": {},
  "ultimo": {
-  "controllo": "2026-12-08T02:00:28.535142+00:00",
-  "problemi": [
-   "3 dati hanno smesso di aggiornarsi: f_threeff1, f_threefytp10, usd_broad"
-  ],
-  "serie_ferme_note": 118
+  "controllo": "2026-12-08T18:27:03.966139+00:00",
+  "problemi": [],
+  "serie_ferme_note": 116
  }
 }
