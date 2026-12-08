@@ -1,1 +1,25 @@
-{}
+{
+ "dtcc_cds": {
+  "da_fare": 115,
+  "scaricati_per_sezione": {
+   "sec_equities": 80,
+   "cftc_commodities": 17,
+   "cftc_equities": 11
+  },
+  "errori_per_sezione": {
+   "cftc_equities": 1,
+   "cftc_commodities": 1,
+   "cftc_credits": 1,
+   "cftc_rates": 1,
+   "sec_credits": 1,
+   "sec_equities": 1,
+   "sec_rates": 1
+  },
+  "esempi_errori": [
+   "cftc_equities|2026-12-07: 403 Client Error: Forbidden for url: htt",
+   "cftc_commodities|2026-12-07: 403 Client Error: Forbidden for url: htt",
+   "cftc_credits|2026-12-07: 403 Client Error: Forbidden for url: htt",
+   "cftc_rates|2026-12-07: 403 Client Error: Forbidden for url: htt"
+  ]
+ }
+}
