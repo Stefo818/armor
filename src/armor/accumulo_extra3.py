@@ -173,7 +173,8 @@ def riepilogo_zip(contenuto: bytes, indici: bool) -> dict:
     nome = next(n for n in z.namelist() if n.lower().endswith(".csv"))
     st = _nuovo_acc()
     with z.open(nome) as f:
-        for blocco in pd.read_csv(f, dtype=str, chunksize=100_000, encoding="latin-1", low_memory=False):
+        # on_bad_lines="skip": righe con un numero di campi diverso dall'intestazione (succede in alcuni file) si saltano, non fanno fallire il file
+        for blocco in pd.read_csv(f, dtype=str, chunksize=100_000, encoding="latin-1", low_memory=False, on_bad_lines="skip"):
             _acc(blocco, indici, st)
     return _fine_acc(st, indici)
 
@@ -251,7 +252,9 @@ def aggiorna_dtcc_cds(stato: dict) -> None:
             store.upsert(sid, pd.Series(d).sort_index())
         print(f"DTCC blocco {i // 60 + 1}/{-(-len(da_fare) // 60)}: scaricati {sum(fatti.values())}, errori {len(err)}" + (f" (ultimo: {err[-1]})" if err else ""), flush=True)
     if not fatti and da_fare:
-        raise RuntimeError("DTCC: nessun file scaricato: " + "; ".join(err[:2]))
+        # non far fallire tutto il workflow: l'avviso resta nello stato (sentinella lo legge) e il resto dei passaggi (salvataggi, caricamento) prosegue
+        stato["dtcc_cds_avviso"] = "nessun file scaricato: " + "; ".join(err[:2])
+        print("ATTENZIONE DTCC: " + stato["dtcc_cds_avviso"], flush=True)
     per_sez_err: dict = {}
     for e in err:
         per_sez_err[e.split("|")[0]] = per_sez_err.get(e.split("|")[0], 0) + 1
