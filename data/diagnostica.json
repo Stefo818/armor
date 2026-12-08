@@ -1,5 +1,5 @@
 {
- "data_utc": "2026-12-08T08:30:41Z",
+ "data_utc": "2026-12-08T15:57:17Z",
  "oggi": "2026-12-08",
  "ultima_previsione": "2026-12-07",
  "giorni_da_ultima": 1,
@@ -43,8 +43,8 @@
   {
    "nome": "armor_index",
    "chiave": false,
-   "ultima_data": "2026-12-04",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-12-07",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -407,15 +407,15 @@
   {
    "nome": "breadth200",
    "chiave": false,
-   "ultima_data": "2026-12-07",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-08",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "breadth50",
    "chiave": false,
-   "ultima_data": "2026-12-07",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-08",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -4509,8 +4509,8 @@
   {
    "nome": "epu",
    "chiave": false,
-   "ultima_data": "2026-12-06",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-07",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7344,8 +7344,8 @@
   {
    "nome": "mweq",
    "chiave": false,
-   "ultima_data": "2026-12-04",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-12-07",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7414,8 +7414,8 @@
   {
    "nome": "nh_nl",
    "chiave": false,
-   "ultima_data": "2026-12-07",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-08",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8751,8 +8751,8 @@
   {
    "nome": "vwce_de",
    "chiave": false,
-   "ultima_data": "2026-12-04",
-   "giorni_ritardo": 4,
+   "ultima_data": "2026-12-07",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
