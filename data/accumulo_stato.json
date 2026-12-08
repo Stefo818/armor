@@ -1,5 +1,5 @@
 {
- "data": "2026-12-08 19:09 UTC",
+ "data": "2026-12-08 22:26 UTC",
  "yahoo": {
   "richieste": 335,
   "riuscite": 330,
@@ -20,7 +20,7 @@
  "fred": {
   "richieste": 258,
   "riuscite": 258,
-  "nuove_righe": 37,
+  "nuove_righe": 166,
   "fallite": {},
   "codici_inesistenti_saltati": [
    "ACMTP02",
@@ -49,7 +49,7 @@
  "intraday_5m": {
   "richieste": 52,
   "riuscite": 52,
-  "barre_nuove": 4236,
+  "barre_nuove": 1323,
   "fallite": {}
  },
  "opzioni": {
@@ -70,20 +70,22 @@
  },
  "bce": {
   "richieste": 46,
-  "riuscite": 46,
-  "fallite": {}
+  "riuscite": 45,
+  "fallite": {
+   "ciss_contr_obbligazioni": "503 Server Error: Service Temporarily Unavailable for url: h"
+  }
  },
  "ofr_stress": {
   "colonne": 9,
-  "righe_nuove": 9
+  "righe_nuove": 0
  },
  "mmf_ofr": {
   "ultima": "2026-10-31",
   "righe_nuove": 0
  },
  "tesoro_cassa_aste": {
-  "tga_nuove": 0,
-  "debito_nuove": 0,
+  "tga_nuove": 1,
+  "debito_nuove": 1,
   "aste_righe": 9525
  },
  "cot_cftc": {
@@ -96,11 +98,11 @@
   "paura_cripto": 0
  },
  "nyfed_tassi_overnight": {
-  "righe_nuove": 18,
+  "righe_nuove": 0,
   "fallite": {}
  },
  "tsa": {
-  "righe_nuove": 1
+  "righe_nuove": 0
  },
  "finra_vendite_scoperto": {
   "giorni_richiesti": 24,
@@ -108,27 +110,27 @@
   "senza_file": 0,
   "fallite": {
    "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260703": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
    "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260403": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260119": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260703": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20251127": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260101": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20251127": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250901": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20240902": "403 Client Error: Forbidden for url: https://cdn.f",
    "20240704": "403 Client Error: Forbidden for url: https://cdn.f"
   }
@@ -168,11 +170,7 @@
  "sec_parole_di_stress": {
   "richieste": 12,
   "righe_nuove": 0,
-  "problemi": {
-   "svalutazione_avviamento": "500 Server Error: Internal Server Error for url: h",
-   "ristrutturazione_debito": "500 Server Error: Internal Server Error for url: h",
-   "default_cross": "500 Server Error: Internal Server Error for url: h"
-  }
+  "problemi": {}
  },
  "cripto_leva": {
   "righe_nuove": 0,
@@ -183,7 +181,7 @@
   "righe_nuove": 0
  },
  "testi_e_giornali": {
-  "titoli_oggi": 679,
+  "titoli_oggi": 674,
   "righe_conteggi_nuove": 0,
   "problemi": {}
  },
@@ -212,10 +210,10 @@
  "derivati_intraday": {
   "strumenti": 51,
   "giorni": 23,
-  "righe_nuove": 288
+  "righe_nuove": 0
  },
  "tesoro_curve": {
-  "righe_nuove": 0,
+  "righe_nuove": 34,
   "fallite": {}
  },
  "finra_short_interest": {
@@ -238,13 +236,7 @@
  "gdelt": {
   "errore": "gdelt bloccata oltre 120 secondi: saltata"
  },
- "google_trends": {
-  "righe_giornaliere": 330,
-  "righe_settimanali": 0,
-  "problemi": {
-   "US:buy bitcoin": "The request failed: Google returned a response wit",
-   "IT:crollo borsa": "The request failed: Google returned a response wit",
-   "mondo:stock market crash": "The request failed: Google returned a response wit"
-  }
+ "trends": {
+  "errore": "trends bloccata oltre 120 secondi: saltata"
  }
 }
