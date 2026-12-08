@@ -154,3 +154,11 @@ data,segnale,valore,percentile,stato,peso
 2026-12-04,f13_indicizzati,2.099,32.5,normale,0
 2026-12-04,insider,0.153,54.8,normale,0
 2026-12-04,d13,564.0,60.4,normale,0
+2026-12-07,mmf,0.947,17.9,basso,0
+2026-12-07,cot_lev,-11.865,81.0,alto,0
+2026-12-07,cot_am,44.493,62.9,normale,0
+2026-12-07,cot_dealer,-38.987,7.9,basso,0
+2026-12-07,f13_protezione,1.185,47.5,normale,0
+2026-12-07,f13_indicizzati,2.099,32.5,normale,0
+2026-12-07,insider,0.153,54.8,normale,0
+2026-12-07,d13,564.0,60.4,normale,0

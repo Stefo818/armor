@@ -1,5 +1,5 @@
 {
- "generato": "2026-12-07T07:46Z",
+ "generato": "2026-12-08T08:27Z",
  "ok": true,
  "n_controlli": 15,
  "n_falliti": 0,
@@ -49,7 +49,7 @@
   {
    "controllo": "Date allineate",
    "ok": true,
-   "dettaglio": "VIX 04/12, S&P 500 04/12, VWCE (L&S) 04/12",
+   "dettaglio": "VIX 07/12, S&P 500 07/12, VWCE (L&S) 07/12",
    "grave": true
   },
   {
@@ -61,7 +61,7 @@
   {
    "controllo": "VIX: valori validi",
    "ok": true,
-   "dettaglio": "9303 righe",
+   "dettaglio": "9304 righe",
    "grave": true
   },
   {
@@ -73,7 +73,7 @@
   {
    "controllo": "S&P 500: valori validi",
    "ok": true,
-   "dettaglio": "24850 righe",
+   "dettaglio": "24851 righe",
    "grave": true
   },
   {
@@ -85,7 +85,7 @@
   {
    "controllo": "VWCE (L&S): valori validi",
    "ok": true,
-   "dettaglio": "1723 righe",
+   "dettaglio": "1724 righe",
    "grave": true
   },
   {

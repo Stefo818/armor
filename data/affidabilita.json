@@ -1,10 +1,10 @@
 {
- "asof": "2026-12-04",
+ "asof": "2026-12-07",
  "segnali": [
   {
    "id": "disaccordo",
-   "acceso": true,
-   "dettaglio": "3 mesi: calo ≥10% → A1 10%, sfidante 20%"
+   "acceso": false,
+   "dettaglio": "i due modelli sono d'accordo"
   },
   {
    "id": "dati",
@@ -14,9 +14,9 @@
   {
    "id": "mai_visto",
    "acceso": false,
-   "dettaglio": "distanza dalla norma 3.7, limite 8.9 (superato solo dall'1% dei 9299 giorni di storia)",
-   "valore": 3.664385800266712,
-   "soglia": 8.929879050003695
+   "dettaglio": "distanza dalla norma 2.9, limite 8.9 (superato solo dall'1% dei 9300 giorni di storia)",
+   "valore": 2.8898551936464294,
+   "soglia": 8.928689167084295
   },
   {
    "id": "errori",
@@ -27,54 +27,54 @@
   {
    "id": "instabilita",
    "acceso": true,
-   "dettaglio": "a 3 mesi la probabilità va da 19% a 26% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
+   "dettaglio": "a 3 mesi la probabilità va da 19% a 24% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
    "per_finestra": {
     "dal 1950": {
-     "1m": 0.10033333333333333,
-     "3m": 0.23366666666666666
+     "1m": 0.10066666666666667,
+     "3m": 0.23
     },
     "dal 1990": {
-     "1m": 0.11166666666666666,
-     "3m": 0.258
+     "1m": 0.11533333333333333,
+     "3m": 0.245
     },
     "ultimi 15 anni": {
-     "1m": 0.084,
-     "3m": 0.18533333333333332
+     "1m": 0.09233333333333334,
+     "3m": 0.188
     }
    }
   }
  ],
- "livello": "bassa",
- "n_accesi": 2,
- "avviso": "Stima poco affidabile: disaccordo tra i modelli (3 mesi: calo ≥10% → A1 10%, sfidante 20%); stima instabile (a 3 mesi la probabilità va da 19% a 26% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)).",
+ "livello": "media",
+ "n_accesi": 1,
+ "avviso": "",
  "orizzonti": [
   {
    "hz": "10g",
    "soglia": 5,
-   "a1": 0.07937380435870539,
-   "sfidante": 0.1094,
-   "normale": 0.06228696640155819
+   "a1": 0.07611590519393541,
+   "sfidante": 0.1084,
+   "normale": 0.062284439034286876
   },
   {
    "hz": "1m",
    "soglia": 10,
-   "a1": 0.04511721882306096,
-   "sfidante": 0.081,
-   "normale": 0.05192854242793341
+   "a1": 0.04677532676127743,
+   "sfidante": 0.0876,
+   "normale": 0.051926434168324466
   },
   {
    "hz": "3m",
    "soglia": 10,
-   "a1": 0.09820193386361005,
-   "sfidante": 0.203,
-   "normale": 0.15222872946152594
+   "a1": 0.11154702608254376,
+   "sfidante": 0.218,
+   "normale": 0.15222253853349058
   },
   {
    "hz": "6m",
    "soglia": 10,
-   "a1": 0.18370983771495103,
-   "sfidante": 0.2806,
-   "normale": 0.2540672782874618
+   "a1": 0.21497662396407904,
+   "sfidante": 0.2896,
+   "normale": 0.2540569191878007
   }
  ]
 }
