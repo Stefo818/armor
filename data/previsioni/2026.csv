@@ -1717,17 +1717,17 @@ data,tema,evento,mercato,prob_si,volume,fine
 2026-12-06,default,"France defaults on debt by December 31, 2027?","France defaults on debt by December 31, 2027?",0.062,30750.982641,2028-01-01
 2026-12-06,default,US defaults on debt in 2025?,US defaults on debt in 2025?,0.0,138353.934783,2025-12-31
 2026-12-06,default,US defaults on debt by 2027?,US defaults on debt by 2027?,0.005,20882.746544,2027-01-01
-2026-12-08,recession,Japan recession in 2026?,Japan recession in 2026?,0.185,4448.482762,2027-05-01
+2026-12-08,recession,Japan recession in 2026?,Japan recession in 2026?,0.225,4456.482762000001,2027-05-01
 2026-12-08,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be greater than 2% in Q1 2025?,0.0,99755.99141,2025-04-30
 2026-12-08,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be between 2% and 1% in Q1 2025?,0.0,92949.409877,2025-04-30
 2026-12-08,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be between 1% and 0% in Q1 2025?,0.0,80448.13308,2025-04-30
 2026-12-08,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be between 0% and -1% in Q1 2025?,1.0,74108.127123,2025-04-30
 2026-12-08,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be between -1% and -2% in Q1 2025?,0.0,80917.712504,2025-04-30
 2026-12-08,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be less than -2% in Q1 2025?,0.0,162013.207461,2025-04-30
-2026-12-08,recession,US recession by end of 2026?,US recession by end of 2026?,0.0195,2617923.6330380007,2027-01-31
+2026-12-08,recession,US recession by end of 2026?,US recession by end of 2026?,0.0195,2617932.743038001,2027-01-31
 2026-12-08,recession,US recession by end of 2027?,US recession by end of 2027?,0.325,68217.852234,2027-12-31
-2026-12-08,recession,Dem sweep & US recession by end of 2027?,Will the Democrats sweep the House and Senate and the US enter a recession by the end of 2027?,0.2935,4095.168448,2028-02-01
-2026-12-08,recession,Dem sweep & US recession by end of 2027?,Will the Democrats sweep the House and Senate and the US not enter a recession by the end of 2027?,0.7,2920.3844560000002,2028-02-01
+2026-12-08,recession,Dem sweep & US recession by end of 2027?,Will the Democrats sweep the House and Senate and the US enter a recession by the end of 2027?,0.2815,4095.1684480000004,2028-02-01
+2026-12-08,recession,Dem sweep & US recession by end of 2027?,Will the Democrats sweep the House and Senate and the US not enter a recession by the end of 2027?,0.7195,2920.3844560000002,2028-02-01
 2026-12-08,recession,Dem sweep & US recession by end of 2027?,Will the Democrats fail to sweep the House and Senate and the US enter a recession by the end of 202,0.0,16916.503835,2028-02-01
 2026-12-08,recession,Dem sweep & US recession by end of 2027?,Will the Democrats fail to sweep the House and Senate and the US not enter a recession by the end of,0.0,11202.933880999999,2028-02-01
 2026-12-08,recession,When will the next recession happen in the US?,Will the next recession in the US happen in Q4 2021?,2.642985862270381e-07,1648.395942,2022-01-27
@@ -1737,11 +1737,11 @@ data,tema,evento,mercato,prob_si,volume,fine
 2026-12-08,recession,When will the next recession happen in the US?,Will the next recession in the US happen by Q4 2022?,0.9999995909264291,27035.205181,2023-01-27
 2026-12-08,recession,Will there be a recession in Q2 of 2022?,Will there be a recession in Q2 of 2022?,0.9999992103229602,104780.227449,2022-07-28
 2026-12-08,recession,"Will Biden say ""recession"" in his Tuesday remarks on inflation?","Will Biden say ""recession"" in his Tuesday remarks on inflation?",6.194094419512708e-07,1984.032159,2022-05-10
-2026-12-08,fed rate,Another Fed rate hike in 2026?,Another Fed rate hike in 2026?,0.984,3982740.3411820005,2026-12-10
-2026-12-08,fed rate,How many Fed rate cuts in 2026?,Will no Fed rate cuts happen in 2026?,0.99,10105908.541949999,2027-01-01
-2026-12-08,fed rate,How many Fed rate cuts in 2026?,Will 1 Fed rate cut happen in 2026?,0.0045,4130407.9159279997,2027-01-01
-2026-12-08,fed rate,How many Fed rate cuts in 2026?,Will 2 Fed rate cuts happen in 2026?,0.0015,3777563.5218260004,2027-01-01
-2026-12-08,fed rate,How many Fed rate cuts in 2026?,Will 3 Fed rate cuts happen in 2026?,0.0015,3134178.6881890004,2027-01-01
+2026-12-08,fed rate,Another Fed rate hike in 2026?,Another Fed rate hike in 2026?,0.9855,3997747.2192359995,2026-12-10
+2026-12-08,fed rate,How many Fed rate cuts in 2026?,Will no Fed rate cuts happen in 2026?,0.99,10106010.571041001,2027-01-01
+2026-12-08,fed rate,How many Fed rate cuts in 2026?,Will 1 Fed rate cut happen in 2026?,0.0035,4137225.029678,2027-01-01
+2026-12-08,fed rate,How many Fed rate cuts in 2026?,Will 2 Fed rate cuts happen in 2026?,0.0015,3779417.103826,2027-01-01
+2026-12-08,fed rate,How many Fed rate cuts in 2026?,Will 3 Fed rate cuts happen in 2026?,0.0015,3138937.7751890006,2027-01-01
 2026-12-08,fed rate,How many Fed rate cuts in 2026?,Will 4 Fed rate cuts happen in 2026?,0.0005,2869220.1129900003,2027-01-01
 2026-12-08,fed rate,How many Fed rate cuts in 2026?,Will 5 Fed rate cuts happen in 2026?,0.0005,3084058.710133999,2027-01-01
 2026-12-08,fed rate,Fed rate cut by...?,Fed rate cut by January 2026 meeting?,0.0,588114.763678,2026-01-28
@@ -1749,22 +1749,22 @@ data,tema,evento,mercato,prob_si,volume,fine
 2026-12-08,fed rate,Fed rate cut by...?,Fed rate cut by April 2026 meeting?,0.0,542979.3072430016,2026-04-29
 2026-12-08,fed rate,Fed rate cut by...?,Fed rate cut by June 2026 meeting?,0.0,784968.3769240015,2026-06-17
 2026-12-08,fed rate,Fed rate cut by...?,Fed rate cut by January 2027 meeting?,0.0305,11099.131234999999,2027-02-08
-2026-12-08,fed rate,Fed rate cut by...?,Fed rate cut by March 2027 meeting?,0.095,9251.474487000001,2027-04-08
+2026-12-08,fed rate,Fed rate cut by...?,Fed rate cut by March 2027 meeting?,0.11,9251.474487,2027-04-08
 2026-12-08,fed rate,How many Fed rate hikes in 2026?,Will no Fed rate hikes happen in 2026?,0.0,140419.60613400003,2026-12-31
-2026-12-08,fed rate,How many Fed rate hikes in 2026?,Will 1 Fed rate hike happen in 2026?,0.0145,1193711.0059200004,2026-12-31
-2026-12-08,fed rate,How many Fed rate hikes in 2026?,Will 2 Fed rate hikes happen in 2026?,0.976,361987.35619,2026-12-31
-2026-12-08,fed rate,How many Fed rate hikes in 2026?,Will 3 Fed rate hikes happen in 2026?,0.01,256618.956669,2026-12-31
+2026-12-08,fed rate,How many Fed rate hikes in 2026?,Will 1 Fed rate hike happen in 2026?,0.0125,1195201.157571,2026-12-31
+2026-12-08,fed rate,How many Fed rate hikes in 2026?,Will 2 Fed rate hikes happen in 2026?,0.9785,364571.73619,2026-12-31
+2026-12-08,fed rate,How many Fed rate hikes in 2026?,Will 3 Fed rate hikes happen in 2026?,0.0085,257463.30666899998,2026-12-31
 2026-12-08,fed rate,How many Fed rate hikes in 2026?,Will 4 Fed rate hikes happen in 2026?,0.0005,104181.44647800003,2026-12-31
 2026-12-08,fed rate,How many Fed rate hikes in 2026?,Will 5 or more Fed rate hikes happen in 2026?,0.0005,91798.534993,2026-12-31
 2026-12-08,fed rate,What will the Fed rate be at the end of 2026?,Will the upper bound of the target federal funds rate be 2.25% at the end of 2026?,0.0005,107821.61085999999,2027-01-01
-2026-12-08,fed rate,What will the Fed rate be at the end of 2026?,Will the upper bound of the target federal funds rate be 2.5% at the end of 2026?,0.0005,195610.31201499997,2027-01-01
+2026-12-08,fed rate,What will the Fed rate be at the end of 2026?,Will the upper bound of the target federal funds rate be 2.5% at the end of 2026?,0.0005,195615.61201499993,2027-01-01
 2026-12-08,fed rate,What will the Fed rate be at the end of 2026?,Will the upper bound of the target federal funds rate be 2.75% at the end of 2026?,0.0005,75207.520549,2027-01-01
 2026-12-08,fed rate,What will the Fed rate be at the end of 2026?,Will the upper bound of the target federal funds rate be 3.0% at the end of 2026?,0.0005,511894.700233,2027-01-01
 2026-12-08,fed rate,What will the Fed rate be at the end of 2026?,Will the upper bound of the target federal funds rate be 3.25% at the end of 2026?,0.0005,100438.49201399996,2027-01-01
 2026-12-08,fed rate,What will the Fed rate be at the end of 2026?,Will the upper bound of the target federal funds rate be 3.5% at the end of 2026?,0.0005,231461.52897999997,2027-01-01
 2026-12-08,fed rate,What will the Fed rate be at the end of 2027?,Will the upper bound of the target federal funds rate be ≤2.5% at the end of 2027?,0.1245,1199.9727070000001,2028-01-01
-2026-12-08,fed rate,What will the Fed rate be at the end of 2027?,Will the upper bound of the target federal funds rate be 2.75% at the end of 2027?,0.0315,1014.1351380000001,2028-01-01
-2026-12-08,fed rate,What will the Fed rate be at the end of 2027?,Will the upper bound of the target federal funds rate be 3.0% at the end of 2027?,0.041,848.8655589999998,2028-01-01
+2026-12-08,fed rate,What will the Fed rate be at the end of 2027?,Will the upper bound of the target federal funds rate be 2.75% at the end of 2027?,0.0305,1014.1351380000001,2028-01-01
+2026-12-08,fed rate,What will the Fed rate be at the end of 2027?,Will the upper bound of the target federal funds rate be 3.0% at the end of 2027?,0.044,848.8655589999998,2028-01-01
 2026-12-08,fed rate,What will the Fed rate be at the end of 2027?,Will the upper bound of the target federal funds rate be 3.25% at the end of 2027?,0.0475,1058.5669970000001,2028-01-01
 2026-12-08,fed rate,What will the Fed rate be at the end of 2027?,Will the upper bound of the target federal funds rate be 3.5% at the end of 2027?,0.1015,1252.5685129999997,2028-01-01
 2026-12-08,fed rate,What will the Fed rate be at the end of 2027?,Will the upper bound of the target federal funds rate be 3.75% at the end of 2027?,0.111,891.750032,2028-01-01
@@ -1801,28 +1801,28 @@ data,tema,evento,mercato,prob_si,volume,fine
 2026-12-08,stock market crash,Which day will Farcaster's daily user growth stop?,Will Farcaster's growth peak on Tuesday?,0.0,400,2024-02-07
 2026-12-08,stock market crash,Which day will Farcaster's daily user growth stop?,Will Farcaster's growth peak on Wednesday?,1.0,0,2024-02-07
 2026-12-08,stock market crash,Which day will Farcaster's daily user growth stop?,Will Farcaster's growth peak on Monday?,0.0,1200,2024-02-07
-2026-12-08,S&P 500,What will S&P 500 (SPX) hit by end of December?,"Will S&P 500 (SPX) hit $9,000 (HIGH) in December?",0.0245,431.168532,2026-12-31
+2026-12-08,S&P 500,What will S&P 500 (SPX) hit by end of December?,"Will S&P 500 (SPX) hit $9,000 (HIGH) in December?",0.018,431.168532,2026-12-31
 2026-12-08,S&P 500,What will S&P 500 (SPX) hit by end of December?,"Will S&P 500 (SPX) hit $7,400 (LOW) in December?",1.0,1784.378577,2026-12-31
 2026-12-08,S&P 500,What will S&P 500 (SPX) hit by end of December?,"Will S&P 500 (SPX) hit $10,000 (HIGH) in December?",0.015,1391.598755,2026-12-31
 2026-12-08,S&P 500,What will S&P 500 (SPX) hit by end of December?,"Will S&P 500 (SPX) hit $7,200 (LOW) in December?",1.0,8004.802776,2026-12-31
-2026-12-08,S&P 500,What will S&P 500 (SPX) hit by end of December?,"Will S&P 500 (SPX) hit $6,000 (LOW) in December?",0.041,23072.339331,2026-12-31
+2026-12-08,S&P 500,What will S&P 500 (SPX) hit by end of December?,"Will S&P 500 (SPX) hit $6,000 (LOW) in December?",0.055,23072.339331000003,2026-12-31
 2026-12-08,S&P 500,What will S&P 500 (SPX) hit by end of December?,"Will S&P 500 (SPX) hit $8,000 (HIGH) in December?",0.042,14795.150442999999,2026-12-31
-2026-12-08,S&P 500,Bitcoin vs. Gold vs. S&P 500 in 2026,Will Bitcoin have the best performance in 2026?,0.003,504980.492028,2027-01-01
-2026-12-08,S&P 500,Bitcoin vs. Gold vs. S&P 500 in 2026,Will Gold have the best performance in 2026?,0.033,340592.36572700005,2027-01-01
-2026-12-08,S&P 500,Bitcoin vs. Gold vs. S&P 500 in 2026,Will the S&P 500 have the best performance in 2026?,0.9675,242029.56486699998,2027-01-01
+2026-12-08,S&P 500,Bitcoin vs. Gold vs. S&P 500 in 2026,Will Bitcoin have the best performance in 2026?,0.003,505092.992028,2027-01-01
+2026-12-08,S&P 500,Bitcoin vs. Gold vs. S&P 500 in 2026,Will Gold have the best performance in 2026?,0.0335,340592.365727,2027-01-01
+2026-12-08,S&P 500,Bitcoin vs. Gold vs. S&P 500 in 2026,Will the S&P 500 have the best performance in 2026?,0.9665,242344.21297599998,2027-01-01
 2026-12-08,S&P 500,SpaceX IPO: Officially added to S&P 500 by...?,SpaceX IPO: Officially added to S&P 500 in 2026?,0.0205,30910.096424000003,2027-01-01
-2026-12-08,S&P 500,SpaceX IPO: Officially added to S&P 500 by...?,"SpaceX IPO: Officially added to S&P 500 by March 31, 2027?",0.395,366.437683,2027-04-01
-2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at <$6,000 in December?",0.0445,45923.25087,2026-12-31
-2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at $6,000-$6,500 in December?",0.0805,5445.146433,2026-12-31
-2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at $6,500-$7,000 in December?",0.14,7320.313787999999,2026-12-31
+2026-12-08,S&P 500,SpaceX IPO: Officially added to S&P 500 by...?,"SpaceX IPO: Officially added to S&P 500 by March 31, 2027?",0.415,366.437683,2027-04-01
+2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at <$6,000 in December?",0.0445,45923.25086999999,2026-12-31
+2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at $6,000-$6,500 in December?",0.0915,5445.146433,2026-12-31
+2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at $6,500-$7,000 in December?",0.14,7326.483788,2026-12-31
 2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at >$8,000 in December?",0.0095,10466.164606,2026-12-31
-2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at $7,000-$7,500 in December?",0.5,5141.764378000001,2026-12-31
-2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at $7,500-$8,000 in December?",0.155,6467.790786,2026-12-31
+2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at $7,000-$7,500 in December?",0.545,5147.918223,2026-12-31
+2026-12-08,S&P 500,What will S&P 500 (SPX) close at end of 2026?,"Will S&P 500 (SPX) close at $7,500-$8,000 in December?",0.18,6467.790786,2026-12-31
 2026-12-08,S&P 500,Which companies added to S&P 500 in Q4 2026?,"Will Cheniere Energy (LNG) be added to the S&P 500 by December 31, 2026?",1.0,9353.598854,2027-01-01
-2026-12-08,S&P 500,Which companies added to S&P 500 in Q4 2026?,"Will Astera Labs (ALAB) be added to the S&P 500 by December 31, 2026?",0.011,5377.3124849999995,2027-01-01
+2026-12-08,S&P 500,Which companies added to S&P 500 in Q4 2026?,"Will Astera Labs (ALAB) be added to the S&P 500 by December 31, 2026?",0.0375,5377.3124849999995,2027-01-01
 2026-12-08,S&P 500,Which companies added to S&P 500 in Q4 2026?,"Will Okta (OKTA) be added to the S&P 500 by December 31, 2026?",1.0,2690.277499,2027-01-01
-2026-12-08,S&P 500,Which companies added to S&P 500 in Q4 2026?,"Will HEICO (HEI) be added to the S&P 500 by December 31, 2026?",0.0265,4514.538775,2027-01-01
-2026-12-08,S&P 500,Which companies added to S&P 500 in Q4 2026?,"Will Credo Technology (CRDO) be added to the S&P 500 by December 31, 2026?",0.085,3854.3222739999997,2027-01-01
+2026-12-08,S&P 500,Which companies added to S&P 500 in Q4 2026?,"Will HEICO (HEI) be added to the S&P 500 by December 31, 2026?",0.026,4514.538775,2027-01-01
+2026-12-08,S&P 500,Which companies added to S&P 500 in Q4 2026?,"Will Credo Technology (CRDO) be added to the S&P 500 by December 31, 2026?",0.0215,3854.3222739999997,2027-01-01
 2026-12-08,S&P 500,Which companies added to S&P 500 in Q4 2026?,"Will Rocket Companies (RKT) be added to the S&P 500 by December 31, 2026?",1.0,8438.295381,2027-01-01
 2026-12-08,S&P 500,S&P 500 (SPX) Opens Up or Down on February 2?,S&P 500 (SPX) Opens Up or Down on February 2?,0.0,1059512.569103,2026-02-02
 2026-12-08,S&P 500,Which companies added to S&P 500 in Q1 2026?,"Will Vertiv Holdings (VRT) be added to the S&P 500 by March 31, 2026?",1.0,,2026-03-31
@@ -1835,8 +1835,8 @@ data,tema,evento,mercato,prob_si,volume,fine
 2026-12-08,bank failure,US bank failure by June 30?,US bank failure by June 30?,0.0,60338.289459,2024-06-30
 2026-12-08,bank failure,US bank failure in April?,US bank failure in April?,1.0,56886.521219,2024-04-30
 2026-12-08,bank failure,US bank failure in February?,US bank failure in February?,0.0,117045.907372,2024-02-29
-2026-12-08,bank failure,US bank failure by...?,"US bank failure by December 31, 2026?",0.335,1539.589445,2027-01-01
-2026-12-08,bank failure,US bank failure by...?,"US bank failure by January 31, 2027?",0.395,586.693996,2027-02-01
+2026-12-08,bank failure,US bank failure by...?,"US bank failure by December 31, 2026?",0.385,1539.589445,2027-01-01
+2026-12-08,bank failure,US bank failure by...?,"US bank failure by January 31, 2027?",0.39,586.693996,2027-02-01
 2026-12-08,bank failure,US bank failure by January 31?,US bank failure by January 31?,1.0,693336.673599,2026-01-31
 2026-12-08,bank failure,US bank failure by October 31?,US bank failure by October 31?,1.0,204194.479453,2024-10-31
 2026-12-08,bank failure,US bank failure before December?,US bank failure before December?,0.0,145735.134524,2024-11-30
@@ -1844,11 +1844,11 @@ data,tema,evento,mercato,prob_si,volume,fine
 2026-12-08,default,Which AI companies default before 2028?,Will OpenAI default before 2028?,0.075,2988.0314419999999,2028-01-31
 2026-12-08,default,Which AI companies default before 2028?,Will Anthropic default before 2028?,0.075,8636.920003999999,2028-01-31
 2026-12-08,default,Which AI companies default before 2028?,Will Oracle default before 2028?,0.075,6627.1712070000003,2028-01-31
-2026-12-08,default,Which AI companies default before 2028?,Will CoreWeave default before 2028?,0.285,12745.001752,2028-01-31
+2026-12-08,default,Which AI companies default before 2028?,Will CoreWeave default before 2028?,0.285,12779.484511000001,2028-01-31
 2026-12-08,default,Which AI companies default before 2028?,Will Nebius default before 2028?,0.135,2663.9889679999997,2028-01-31
-2026-12-08,default,Which AI companies default before 2028?,Will Lambda default before 2028?,0.52,14709.013316999999,2028-01-31
+2026-12-08,default,Which AI companies default before 2028?,Will Lambda default before 2028?,0.545,14709.013317,2028-01-31
 2026-12-08,default,Will Vanke default on debt by December 31?,Will Vanke default on debt by December 31?,0.0,5917.177614,2025-12-31
-2026-12-08,default,Tennessee makes electric chair execution default in 2026?,Tennessee makes electric chair execution default in 2026?,0.0525,2676.534751,2027-07-01
+2026-12-08,default,Tennessee makes electric chair execution default in 2026?,Tennessee makes electric chair execution default in 2026?,0.0545,2676.534751,2027-07-01
 2026-12-08,default,What will the announcers say during Germany vs Paraguay World Cup Match?,"Will the announcers say ""Goal"" 60+ times during the Germany vs Paraguay FIFA World Cup Match?",1.0,2775.620391,2026-06-29
 2026-12-08,default,What will the announcers say during Germany vs Paraguay World Cup Match?,"Will the announcers say ""Corner"" 10+ times during the Germany vs Paraguay FIFA World Cup Match?",1.0,858.7916150000001,2026-06-29
 2026-12-08,default,What will the announcers say during Germany vs Paraguay World Cup Match?,"Will the announcers say ""Foul"" 10+ times during the Germany vs Paraguay FIFA World Cup Match?",1.0,658.7898710000001,2026-06-29
