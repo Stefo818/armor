@@ -1,14 +1,14 @@
 {
  "dtcc_cds": {
-  "da_fare": 115,
+  "da_fare": 7,
   "scaricati_per_sezione": {
    "cftc_credits": 1,
-   "cftc_commodities": 18,
+   "cftc_commodities": 1,
    "sec_credits": 1,
    "cftc_rates": 1,
    "sec_rates": 1,
-   "sec_equities": 81,
-   "cftc_equities": 12
+   "cftc_equities": 1,
+   "sec_equities": 1
   },
   "errori_per_sezione": {},
   "esempi_errori": []
