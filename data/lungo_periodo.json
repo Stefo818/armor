@@ -31,7 +31,7 @@
   },
   "superata": true
  },
- "tasso_reale_oggi": 0.0105,
+ "tasso_reale_oggi": 0.0124,
  "orizzonti": {
   "2": {
    "h": 2,
@@ -116,13 +116,13 @@
     "delta_prima": -0.0227,
     "delta_dopo": 0.0133,
     "adottata": false,
-    "atteso": -0.0049,
-    "p10": -0.0946,
-    "p50": -0.0055,
-    "p90": 0.0832,
-    "p_perdita": 0.5313,
+    "atteso": -0.0044,
+    "p10": -0.0941,
+    "p50": -0.0051,
+    "p90": 0.0836,
+    "p_perdita": 0.5279,
     "coef_tasso": 0.233,
-    "tasso_reale_oggi": 0.0105
+    "tasso_reale_oggi": 0.0124
    },
    "modello": "A"
   },
@@ -159,13 +159,13 @@
     "delta_prima": -0.0724,
     "delta_dopo": 0.0008,
     "adottata": false,
-    "atteso": 0.0016,
-    "p10": -0.0701,
-    "p50": 0.0051,
-    "p90": 0.0716,
-    "p_perdita": 0.4506,
+    "atteso": 0.0018,
+    "p10": -0.07,
+    "p50": 0.0052,
+    "p90": 0.0717,
+    "p_perdita": 0.4501,
     "coef_tasso": 0.0723,
-    "tasso_reale_oggi": 0.0105
+    "tasso_reale_oggi": 0.0124
    },
    "modello": "A"
   },
@@ -202,13 +202,13 @@
     "delta_prima": 0.0011,
     "delta_dopo": -0.0166,
     "adottata": false,
-    "atteso": 0.0056,
-    "p10": -0.0561,
-    "p50": 0.0092,
-    "p90": 0.0571,
-    "p_perdita": 0.3969,
+    "atteso": 0.0054,
+    "p10": -0.0562,
+    "p50": 0.0091,
+    "p90": 0.0569,
+    "p_perdita": 0.3993,
     "coef_tasso": -0.0835,
-    "tasso_reale_oggi": 0.0105
+    "tasso_reale_oggi": 0.0124
    },
    "modello": "A"
   },
@@ -245,13 +245,13 @@
     "delta_prima": -0.0655,
     "delta_dopo": -0.0054,
     "adottata": false,
-    "atteso": 0.0075,
+    "atteso": 0.0076,
     "p10": -0.034,
     "p50": 0.0086,
     "p90": 0.0471,
-    "p_perdita": 0.3565,
+    "p_perdita": 0.3553,
     "coef_tasso": 0.0333,
-    "tasso_reale_oggi": 0.0105
+    "tasso_reale_oggi": 0.0124
    },
    "modello": "A"
   }

@@ -1,5 +1,5 @@
 {
- "data_utc": "2026-12-10T11:30:11Z",
+ "data_utc": "2026-12-10T20:11:30Z",
  "oggi": "2026-12-10",
  "ultima_previsione": "2026-12-09",
  "giorni_da_ultima": 1,
@@ -7,8 +7,8 @@
   {
    "nome": "aaa_d",
    "chiave": false,
-   "ultima_data": "2026-12-08",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-09",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -43,8 +43,8 @@
   {
    "nome": "armor_index",
    "chiave": false,
-   "ultima_data": "2026-12-08",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-09",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -57,8 +57,8 @@
   {
    "nome": "baa_d",
    "chiave": false,
-   "ultima_data": "2026-12-08",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-09",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -407,15 +407,15 @@
   {
    "nome": "breadth200",
    "chiave": false,
-   "ultima_data": "2026-12-09",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "breadth50",
    "chiave": false,
-   "ultima_data": "2026-12-09",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -855,15 +855,15 @@
   {
    "nome": "ciss",
    "chiave": true,
-   "ultima_data": "2026-12-08",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-09",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "claims_up",
    "chiave": false,
-   "ultima_data": "2026-11-28",
-   "giorni_ritardo": 12,
+   "ultima_data": "2026-12-05",
+   "giorni_ritardo": 5,
    "stato": "ok"
   },
   {
@@ -1016,8 +1016,8 @@
   {
    "nome": "cpi",
    "chiave": false,
-   "ultima_data": "2026-10-01",
-   "giorni_ritardo": 70,
+   "ultima_data": "2026-11-01",
+   "giorni_ritardo": 39,
    "stato": "ok"
   },
   {
@@ -1037,8 +1037,8 @@
   {
    "nome": "cpi_yoy",
    "chiave": false,
-   "ultima_data": "2026-10-01",
-   "giorni_ritardo": 70,
+   "ultima_data": "2026-11-01",
+   "giorni_ritardo": 39,
    "stato": "ok"
   },
   {
@@ -1408,8 +1408,8 @@
   {
    "nome": "dax",
    "chiave": false,
-   "ultima_data": "2026-12-09",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -4509,15 +4509,15 @@
   {
    "nome": "epu",
    "chiave": false,
-   "ultima_data": "2026-12-08",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-09",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "equity_value",
    "chiave": false,
-   "ultima_data": "2026-04-01",
-   "giorni_ritardo": 253,
+   "ultima_data": "2026-07-01",
+   "giorni_ritardo": 162,
    "stato": "ok"
   },
   {
@@ -6798,8 +6798,8 @@
   {
    "nome": "ftsemib",
    "chiave": false,
-   "ultima_data": "2026-12-09",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7036,8 +7036,8 @@
   {
    "nome": "hy_oas",
    "chiave": true,
-   "ultima_data": "2026-12-08",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-09",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7050,8 +7050,8 @@
   {
    "nome": "icsa",
    "chiave": true,
-   "ultima_data": "2026-11-28",
-   "giorni_ritardo": 12,
+   "ultima_data": "2026-12-05",
+   "giorni_ritardo": 5,
    "stato": "ok"
   },
   {
@@ -7071,8 +7071,8 @@
   {
    "nome": "ig_oas",
    "chiave": false,
-   "ultima_data": "2026-12-08",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-09",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7099,8 +7099,8 @@
   {
    "nome": "infl_acc",
    "chiave": false,
-   "ultima_data": "2026-10-01",
-   "giorni_ritardo": 70,
+   "ultima_data": "2026-11-01",
+   "giorni_ritardo": 39,
    "stato": "ok"
   },
   {
@@ -7330,8 +7330,8 @@
   {
    "nome": "mortgage30",
    "chiave": false,
-   "ultima_data": "2026-12-03",
-   "giorni_ritardo": 7,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7344,8 +7344,8 @@
   {
    "nome": "mweq",
    "chiave": false,
-   "ultima_data": "2026-12-09",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7414,8 +7414,8 @@
   {
    "nome": "nh_nl",
    "chiave": false,
-   "ultima_data": "2026-12-09",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7820,8 +7820,8 @@
   {
    "nome": "rrp",
    "chiave": false,
-   "ultima_data": "2026-12-09",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8289,15 +8289,15 @@
   {
    "nome": "stoxx50",
    "chiave": false,
-   "ultima_data": "2026-12-09",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "stoxx600",
    "chiave": false,
-   "ultima_data": "2026-12-09",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -8751,8 +8751,8 @@
   {
    "nome": "vwce_de",
    "chiave": false,
-   "ultima_data": "2026-12-09",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-10",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
