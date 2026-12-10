@@ -935,3 +935,5 @@ Prima: 63 sedute prima di qualunque calo ≥15% (compreso il Covid, esterno) = f
 (70) 10/12/2026 — Prova 'T2 attivato solo con Crollo teso' (ESITO_CROLLO_ATTIVAZIONE.md): dimezza i falsi allarmi (8,1% contro 16,2%) con stessa AUC e protezione, ma toglie l'anticipo (-4,9 contro -2,3); non passa nessuna serie di criteri; nulla cambia nell'app.
 
 (71) 10/12/2026 — Prova 'T2 con persistenza' (ESITO_CROLLO_PERSISTENZA.md): taglia i falsi allarmi (81->30 con P5) ma perde anticipo (9->4 episodi prima del picco); nessun candidato passa; T2 resta com'e' in prova.
+
+(72) 10/12/2026 — «Allerta precoce» nel riquadro Status index (in prova): riga con Avviso presto (T2) a due livelli. Attenzione = T2 ≥ 60; Confermato = T2 ≥ 60 da 5 sedute di fila OPPURE Crollo ≥ 50 (combinazione NON pre-registrata). Nuova serie crollo_conf (crollo_varianti.py), blocco out["oggi"]["allerta"] in status_index.py, riga in quadro.py, sw.js armor-v122. Numeri descrittivi del registro (16 cali): Avviso presto 9 prima del picco / 81 falsi tratti; Confermato 4 prima / 45 falsi; Crollo attuale 3 / 35. Da verificare in avanti.

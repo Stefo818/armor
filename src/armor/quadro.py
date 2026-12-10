@@ -152,6 +152,17 @@ def _tessera_status(d: dict) -> tuple[str, int]:
             sh = BREVE_ZONA[k][_si.livello(k, v)]
         celle.append(f"<div class='sk' data-gi='{k}'><div class='qd-n' style='color:{_col5(v)}'>{v:.0f}{_freccia(tr)}</div><div class='qd-l'>{nome}</div>"
                      f"<div class='qd-u'>{_h.escape(sotto)}</div><div class='qd-s'><span class='lg'>{_h.escape(lg)}</span><span class='sh'>{_h.escape(sh)}</span></div></div>")
+    al = st.get("allerta")
+    if al:   # Allerta precoce (in prova): Avviso presto con due livelli
+        col = ("#22c55e", "#f59e0b", "#ef4444")[al["livello"]]
+        tip = _h.escape("Allerta precoce, in prova. Scatta prima del Crollo e dal 2002 ha avvisato prima del picco in 9 cali importanti su 16 (il Crollo in 3), ma dà anche più falsi allarmi. "
+                        "«Attenzione» = il segnale è alto ma può essere un falso allarme. «Confermato» = il segnale dura da almeno 5 sedute di fila oppure il Crollo è già a 50 o più: sbaglia meno, ma arriva un po' dopo.", quote=True)
+        extra = f" · alto da {al['sedute_alto']} sedute" if al["sedute_alto"] else ""
+        celle.append(f"<div class='sk' data-gi='crollo_t2' title='{tip}' style='grid-column:1/-1;border-top:1px solid var(--bd,#2a2f3a);margin-top:6px;padding-top:8px;text-align:left'>"
+                     f"<span class='qd-n' style='color:{col};font-size:22px'>{al['valore']:.0f}{_freccia(al['tendenza'])}</span> "
+                     f"<span class='qd-l' style='display:inline'>Allerta precoce <span class='lg'>(in prova)</span></span>"
+                     f"<div class='qd-s' style='margin-top:2px'><span class='lg' style='color:{col};font-weight:700'>{_h.escape(al['zona'])}{extra}</span>"
+                     f"<span class='sh' style='color:{col};font-weight:700'>{('Nessun avviso', 'Attenzione', 'Confermato')[al['livello']]}</span></div></div>")
     return ("<div class='qd-c qd-sick qd-status' style='grid-column:span 3;grid-template-columns:repeat(3,1fr)'>"
             "<div class='sk-t'>Status index<span class='lg'> · come sta il mercato</span></div>" + "".join(celle) + "</div>"), 3
 

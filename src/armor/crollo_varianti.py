@@ -23,6 +23,8 @@ VARIANTI = {   # chiave: (nome, colore, spiegazione)
                   "Si alza solo quando l'indice attuale E l'allarme veloce sono alti insieme (prende il più basso dei due). Nella prova dal 2015 dà un po' meno falsi allarmi dell'attuale (14,0% contro 16,2%) e protegge di più (0,68 contro 0,60), ma non anticipa i picchi (−1,7 contro −2,3). Non ha passato tutti i traguardi, resta in prova."),
     "crollo_t2": ("Avviso presto: Gemini oppure allarme veloce", "#ec4899",
                   "Si alza quando la formula di Gemini O l'allarme veloce sono alti (prende il più alto dei due). Nella prova dal 2015 avvisa davvero prima dei picchi (+4,7 contro −2,3) con pochi falsi allarmi (6,4% contro 16,2%), ma una volta scattato protegge poco (0,38 contro 0,60). Resta in prova."),
+    "crollo_conf": ("Allerta precoce: livello confermato", "#dc2626",
+                    "È l'Avviso presto, ma conta come allarme solo quando il segnale dura da almeno 5 sedute di fila oppure il Crollo attuale è già a 50 o più. Serve a capire quanto fidarsi dell'avviso: scatta un po' dopo, ma sbaglia meno. Resta in prova."),
     "crollo_g1": ("Indice unificato di Gemini", "#14b8a6",
                   "Somma tre parti: terreno (mercato caro, tassi, credito), anticipo e innesco. Si alza bene prima dei crolli recenti e reagisce in circa 3 sedute, ma i suoi colori non separano i giorni rischiosi da quelli tranquilli (anzi, al contrario). Resta in prova."),
 }
@@ -60,4 +62,10 @@ def calcola(X: pd.DataFrame | None = None) -> dict[str, pd.Series]:
         out["crollo_g1"] = _pc(ic.punteggio_unificato(30000), cal)
     except Exception:  # noqa: BLE001
         pass
-    return {k: _scala(q).dropna() for k, q in out.items()}
+    res = {k: _scala(q).dropna() for k, q in out.items()}
+    # Allerta precoce, livello «confermato» (10/12/2026): l'Avviso presto vale solo se il segnale dura da 5 sedute o il Crollo e' gia' da 50 in su; altrimenti resta sotto la soglia (59)
+    pT2 = pd.concat([pV, pR], axis=1).max(axis=1)
+    tsc, p5sc, osc = _scala(pT2), _scala(pT2.rolling(5, min_periods=5).min()), _scala(pO)
+    conferma = ((p5sc >= 60) | (osc >= 50)).fillna(False)
+    res["crollo_conf"] = tsc.where(conferma, tsc.clip(upper=59)).dropna()
+    return res

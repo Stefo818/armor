@@ -111,6 +111,17 @@ def aggiorna(log=print) -> dict:
     if "sea" in ser:   # Salute dell'economia (oggi): valore e tendenza
         y = ser["sea"].dropna()
         out["oggi"]["sea"] = {"valore": round(float(y.iloc[-1]), 1), "tendenza": round(float(y.iloc[-1] - y.iloc[-6]), 1), "zona": "", "data": str(y.index[-1].date())}
+    if "crollo_t2" in ser and "crollo_conf" in ser:   # Allerta precoce: Avviso presto con due livelli (attenzione / confermato), in prova
+        t2, cf = ser["crollo_t2"].dropna(), ser["crollo_conf"].dropna()
+        v = float(t2.iloc[-1]); lv = 0 if v < 60 else (2 if float(cf.iloc[-1]) >= 60 else 1)
+        gg = 0
+        for x in t2.to_numpy()[::-1]:
+            if x < 60:
+                break
+            gg += 1
+        out["oggi"]["allerta"] = {"valore": round(v, 1), "tendenza": round(float(t2.iloc[-1] - t2.iloc[-6]), 1) if len(t2) > 5 else 0.0, "livello": lv,
+                                  "zona": ("Nessun avviso", "Attenzione: segnale presto, non ancora confermato", "Confermato: il segnale dura o il Crollo è già alto")[lv],
+                                  "sedute_alto": gg, "data": str(t2.index[-1].date())}
     try:   # registro delle concordanze e discordanze fra indici e realta' (data/concordanza.json)
         from . import concordanza
         concordanza.scrivi(ser, log=log)
