@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-08",
+ "asof": "2026-12-09",
  "segnali": [
   {
    "id": "disaccordo",
@@ -14,9 +14,9 @@
   {
    "id": "mai_visto",
    "acceso": false,
-   "dettaglio": "distanza dalla norma 3.0, limite 8.9 (superato solo dall'1% dei 9301 giorni di storia)",
-   "valore": 3.002772756352062,
-   "soglia": 8.928212392362584
+   "dettaglio": "distanza dalla norma 3.0, limite 8.9 (superato solo dall'1% dei 9302 giorni di storia)",
+   "valore": 3.0343498587635116,
+   "soglia": 8.928259593806526
   },
   {
    "id": "errori",
@@ -27,19 +27,19 @@
   {
    "id": "instabilita",
    "acceso": true,
-   "dettaglio": "a 3 mesi la probabilità va da 17% a 23% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
+   "dettaglio": "a 3 mesi la probabilità va da 16% a 21% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
    "per_finestra": {
     "dal 1950": {
-     "1m": 0.089,
-     "3m": 0.21
+     "1m": 0.07066666666666667,
+     "3m": 0.19533333333333333
     },
     "dal 1990": {
-     "1m": 0.099,
-     "3m": 0.22666666666666666
+     "1m": 0.086,
+     "3m": 0.21066666666666667
     },
     "ultimi 15 anni": {
-     "1m": 0.07866666666666666,
-     "3m": 0.173
+     "1m": 0.07233333333333333,
+     "3m": 0.16433333333333333
     }
    }
   }
@@ -51,30 +51,30 @@
   {
    "hz": "10g",
    "soglia": 5,
-   "a1": 0.07308897473081195,
-   "sfidante": 0.091,
-   "normale": 0.06228191187210907
+   "a1": 0.06930738723242041,
+   "sfidante": 0.0806,
+   "normale": 0.0622793849149998
   },
   {
    "hz": "1m",
    "soglia": 10,
-   "a1": 0.044880190668689694,
-   "sfidante": 0.0808,
-   "normale": 0.05192432607989607
+   "a1": 0.043531366633783534,
+   "sfidante": 0.061,
+   "normale": 0.05192221816262737
   },
   {
    "hz": "3m",
    "soglia": 10,
-   "a1": 0.10922533964340242,
-   "sfidante": 0.193,
-   "normale": 0.1522163481089874
+   "a1": 0.10937667098405011,
+   "sfidante": 0.1816,
+   "normale": 0.15221015818795494
   },
   {
    "hz": "6m",
    "soglia": 10,
-   "a1": 0.21119178227115157,
-   "sfidante": 0.2634,
-   "normale": 0.2540465609328495
+   "a1": 0.21279769072064586,
+   "sfidante": 0.2528,
+   "normale": 0.2540362035225049
   }
  ]
 }

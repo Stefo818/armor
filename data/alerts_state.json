@@ -1,7 +1,7 @@
 {
  "levels": {
-  "10g": "Elevato",
-  "1m": "Elevato",
+  "10g": "Normale",
+  "1m": "Normale",
   "3m": "Normale",
   "6m": "Normale"
  },
@@ -9,7 +9,7 @@
  "vix": "attenzione",
  "aix_band": "moderato",
  "divergence": false,
- "event": "2026-12-09",
+ "event": "2026-12-10",
  "minimi": {
   "1s": "non_ancora",
   "1m": "non_ancora",
@@ -19,6 +19,6 @@
  "fase": "Rischio di contrazione lunga",
  "t1": false,
  "crescita": "verde",
- "sent_day": "2026-12-08",
+ "sent_day": "2026-12-10",
  "move_day": "2026-11-22"
 }
