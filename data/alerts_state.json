@@ -1,11 +1,11 @@
 {
  "levels": {
-  "10g": "Normale",
-  "1m": "Normale",
-  "3m": "Normale",
+  "10g": "Alto",
+  "1m": "Alto",
+  "3m": "Elevato",
   "6m": "Normale"
  },
- "regime": "Calma",
+ "regime": "Tensione",
  "vix": "stress",
  "aix_band": "moderato",
  "divergence": false,

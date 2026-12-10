@@ -1648,10 +1648,10 @@ date,key,light
 2026-12-10,credit_gap,ba
 2026-12-10,dd252,wa
 2026-12-10,delinq_biz,ok
-2026-12-10,dgs10,ba
+2026-12-10,dgs10,wa
 2026-12-10,eps_g12,ok
 2026-12-10,eps_g3,ok
-2026-12-10,fear_greed,ok
+2026-12-10,fear_greed,wa
 2026-12-10,fwd_growth,ok
 2026-12-10,gold,na
 2026-12-10,hy_oas,ok
@@ -1692,6 +1692,6 @@ date,key,light
 2026-12-10,t10y3m,ok
 2026-12-10,usd_broad,ba
 2026-12-10,vix,wa
-2026-12-10,vterm,ok
-2026-12-10,vvix,ok
+2026-12-10,vterm,wa
+2026-12-10,vvix,wa
 2026-12-10,wti,ok
