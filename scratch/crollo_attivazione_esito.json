@@ -1,0 +1,223 @@
+{
+ "vincitore": "H1_50",
+ "barra": 0.5591810043765364,
+ "criteri": {
+  "i_auc": false,
+  "ii_tabella": true,
+  "iii_stacco": false,
+  "iv_falsi": true,
+  "v_protezione": false
+ },
+ "criteri_B": {
+  "b1_falsi": true,
+  "b2_stacco": false,
+  "b3_protezione": true,
+  "b4_auc": true
+ },
+ "passa_B": false,
+ "passa": false,
+ "oggi": {
+  "H1_35": 83.0,
+  "H2_35": 83.0,
+  "H1_40": 83.0,
+  "H2_40": 83.0,
+  "H1_50": 83.0,
+  "H2_50": 83.0,
+  "RIF_vecchio": 58.2,
+  "T2": 83.0
+ },
+ "risultati": {
+  "H1_35": {
+   "auc_a_sel": 0.7226965947438388,
+   "auc_b_sel": 0.7464933554817276,
+   "auc_a_ver": 0.7017426848622244,
+   "auc_b_ver": 0.7836104873937966,
+   "punteggio_scelta": 0.7345949751127832,
+   "stacco_ver": -6.603502365975125,
+   "media_calmi_ver": 25.665794226584246,
+   "falsi_ver_%": 6.434668417596848,
+   "protezione_ver": 0.3789991680991055,
+   "tabella_ver": {
+    "vicino_verde": 6.951871657754011,
+    "vicino_giallo": 18.552036199095024,
+    "mid_verde": 11.409395973154362,
+    "mid_giallo": 27.714285714285715,
+    "tutti_verde": 11.40285071267817,
+    "tutti_giallo": 42.270531400966185
+   },
+   "rapporti_ver": {
+    "tutti": 3.7070143656242056,
+    "mid": 2.429075630252101,
+    "vicino": 2.668639053254438
+   }
+  },
+  "H2_35": {
+   "auc_a_sel": 0.7179603050955529,
+   "auc_b_sel": 0.7409321013289036,
+   "auc_a_ver": 0.7026051742847801,
+   "auc_b_ver": 0.7846785556587039,
+   "punteggio_scelta": 0.7294462032122282,
+   "stacco_ver": -6.422458738578694,
+   "media_calmi_ver": 25.484750599187816,
+   "falsi_ver_%": 6.434668417596848,
+   "protezione_ver": 0.3789991680991055,
+   "tabella_ver": {
+    "vicino_verde": 6.951871657754011,
+    "vicino_giallo": 18.552036199095024,
+    "mid_verde": 11.409395973154362,
+    "mid_giallo": 27.714285714285715,
+    "tutti_verde": 11.40285071267817,
+    "tutti_giallo": 42.270531400966185
+   },
+   "rapporti_ver": {
+    "tutti": 3.7070143656242056,
+    "mid": 2.429075630252101,
+    "vicino": 2.668639053254438
+   }
+  },
+  "H1_40": {
+   "auc_a_sel": 0.7304856445083402,
+   "auc_b_sel": 0.7685751661129568,
+   "auc_a_ver": 0.6987098505199377,
+   "auc_b_ver": 0.7872084851977019,
+   "punteggio_scelta": 0.7495304053106485,
+   "stacco_ver": -6.483221366313458,
+   "media_calmi_ver": 23.916053539347455,
+   "falsi_ver_%": 7.550886408404465,
+   "protezione_ver": 0.5542320369806172,
+   "tabella_ver": {
+    "vicino_verde": 8.075040783034257,
+    "vicino_giallo": 17.094017094017094,
+    "mid_verde": 14.43850267379679,
+    "mid_giallo": 27.884615384615387,
+    "tutti_verde": 12.525389302640487,
+    "tutti_giallo": 46.345029239766085
+   },
+   "rapporti_ver": {
+    "tutti": 3.7000869290342977,
+    "mid": 1.9312678062678066,
+    "vicino": 2.1168954502287836
+   }
+  },
+  "H2_40": {
+   "auc_a_sel": 0.7267057861082873,
+   "auc_b_sel": 0.7636509551495017,
+   "auc_a_ver": 0.6994224362393289,
+   "auc_b_ver": 0.7887115041927523,
+   "punteggio_scelta": 0.7451783706288945,
+   "stacco_ver": -6.368914864949751,
+   "media_calmi_ver": 23.61920078378765,
+   "falsi_ver_%": 7.550886408404465,
+   "protezione_ver": 0.5542320369806172,
+   "tabella_ver": {
+    "vicino_verde": 8.075040783034257,
+    "vicino_giallo": 17.094017094017094,
+    "mid_verde": 14.43850267379679,
+    "mid_giallo": 27.884615384615387,
+    "tutti_verde": 12.525389302640487,
+    "tutti_giallo": 46.345029239766085
+   },
+   "rapporti_ver": {
+    "tutti": 3.7000869290342977,
+    "mid": 1.9312678062678066,
+    "vicino": 2.1168954502287836
+   }
+  },
+  "H1_50": {
+   "auc_a_sel": 0.7353223143230091,
+   "auc_b_sel": 0.7933230897009966,
+   "auc_a_ver": 0.7037870237705995,
+   "auc_b_ver": 0.7971183497887999,
+   "punteggio_scelta": 0.7643227020120029,
+   "stacco_ver": -4.887731493632966,
+   "media_calmi_ver": 22.278491491378187,
+   "falsi_ver_%": 8.141825344714379,
+   "protezione_ver": 0.6135793322210115,
+   "tabella_ver": {
+    "vicino_verde": 8.672294704528012,
+    "vicino_giallo": 15.0,
+    "mid_verde": 16.153846153846153,
+    "mid_giallo": 30.125523012552303,
+    "tutti_verde": 13.475609756097562,
+    "tutti_giallo": 53.93474088291747
+   },
+   "rapporti_ver": {
+    "tutti": 4.00239706099478,
+    "mid": 1.864913329348476,
+    "vicino": 1.729646017699115
+   }
+  },
+  "H2_50": {
+   "auc_a_sel": 0.7329556733215835,
+   "auc_b_sel": 0.7855089285714286,
+   "auc_a_ver": 0.7023336096051341,
+   "auc_b_ver": 0.7959827015623167,
+   "punteggio_scelta": 0.7592323009465061,
+   "stacco_ver": -5.220375663625791,
+   "media_calmi_ver": 21.958752866473127,
+   "falsi_ver_%": 8.141825344714379,
+   "protezione_ver": 0.6135793322210115,
+   "tabella_ver": {
+    "vicino_verde": 8.672294704528012,
+    "vicino_giallo": 15.0,
+    "mid_verde": 16.153846153846153,
+    "mid_giallo": 30.125523012552303,
+    "tutti_verde": 13.686131386861314,
+    "tutti_giallo": 53.578336557059956
+   },
+   "rapporti_ver": {
+    "tutti": 3.9147904577691808,
+    "mid": 1.864913329348476,
+    "vicino": 1.729646017699115
+   }
+  },
+  "RIF_vecchio": {
+   "auc_a_sel": 0.7530463688696667,
+   "auc_b_sel": 0.8381449335548172,
+   "auc_a_ver": 0.7029082404672651,
+   "auc_b_ver": 0.8184583740464493,
+   "punteggio_scelta": 0.795595651212242,
+   "stacco_ver": -2.308639232656784,
+   "media_calmi_ver": 19.699399230402005,
+   "falsi_ver_%": 16.217990807616548,
+   "protezione_ver": 0.602614069368981,
+   "tabella_ver": {
+    "vicino_verde": 8.758568164508757,
+    "vicino_giallo": 13.333333333333334,
+    "mid_verde": 15.636363636363637,
+    "mid_giallo": 31.69642857142857,
+    "tutti_verde": 12.294583079732197,
+    "tutti_giallo": 57.91505791505791
+   },
+   "rapporti_ver": {
+    "tutti": 4.71061584922971,
+    "mid": 2.027097176079734,
+    "vicino": 1.5223188405797103
+   }
+  },
+  "T2": {
+   "auc_a_sel": 0.6985436980805206,
+   "auc_b_sel": 0.701155938538206,
+   "auc_a_ver": 0.7045609831075906,
+   "auc_b_ver": 0.7642615314025789,
+   "punteggio_scelta": 0.6998498183093633,
+   "stacco_ver": 4.686659592732589,
+   "media_calmi_ver": 35.98432824372364,
+   "falsi_ver_%": 6.434668417596848,
+   "protezione_ver": 0.3789991680991055,
+   "tabella_ver": {
+    "vicino_verde": 6.659836065573771,
+    "vicino_giallo": 14.713896457765669,
+    "mid_verde": 12.121212121212121,
+    "mid_giallo": 26.70299727520436,
+    "tutti_verde": 11.794871794871794,
+    "tutti_giallo": 36.730575176589305
+   },
+   "rapporti_ver": {
+    "tutti": 3.1141139823630066,
+    "mid": 2.2029972752043596,
+    "vicino": 2.209348145042968
+   }
+  }
+ }
+}

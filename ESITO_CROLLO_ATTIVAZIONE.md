@@ -1,0 +1,5 @@
+# Esito: T2 attivato solo con Crollo gia' teso (10/12/2026)
+Protocollo: PROTOCOLLO_CROLLO_ATTIVAZIONE.md (commit prima dei calcoli). Script: scratch/crollo_attivazione.py. Vincitore in scelta (2001-2014): H1(50) = T2 se il Crollo e' almeno 50, altrimenti il Crollo.
+Verifica dal 2015, H1(50) contro Crollo attuale: AUC calo 10 sedute 0,704 / 0,703; AUC calo profondo 0,797 / 0,818; distacco prima dei picchi -4,9 / -2,3 (peggio); falsi allarmi sui giorni calmi 8,1% / 16,2% (meta'); protezione 0,61 / 0,60; tabella per zone 4,0 - 1,9 - 1,7 (superata).
+Serie A (sostituzione): superati ii e iv; non superati i, iii, v. Serie B (seconda riga): superati falsi, protezione, AUC; non superato il distacco (serve +5, e' peggiore di 2,6). Non passa nessuna delle due: non si cambia nulla.
+Lettura: l'attivazione dimezza i falsi allarmi senza perdere affidabilita' ne' protezione, ma toglie l'anticipo: il Crollo e' lento e, finche' non sale, T2 resta spento proprio quando dovrebbe avvisare (distacco peggiore di T2 da solo: -4,9 contro +4,7). Soglie piu' basse (35, 40) peggiorano ancora il distacco e abbassano la protezione. Anticipo e pochi falsi allarmi restano in compromesso.
