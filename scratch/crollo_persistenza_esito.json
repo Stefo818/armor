@@ -1,0 +1,195 @@
+{
+ "vincitore": "P8",
+ "barra": 0.5714367998383647,
+ "criteri": {
+  "i_auc": false,
+  "ii_tabella": false,
+  "iii_stacco": true,
+  "iv_falsi": true,
+  "v_protezione": false
+ },
+ "criteri_C": {
+  "P3": {
+   "c1_stacco": true,
+   "c2_falsi": false,
+   "c3_auc": true,
+   "c4_registro": false,
+   "registro": {
+    "nome": "P3",
+    "episodi": 16,
+    "prima_del_picco": 5,
+    "dopo_con_discesa_da_fare": 8,
+    "tardi": 2,
+    "nessun_avviso": 1,
+    "protezione_media": 0.66,
+    "tratti_utili": 42,
+    "falsi_allarmi": 48
+   }
+  },
+  "P5": {
+   "c1_stacco": true,
+   "c2_falsi": true,
+   "c3_auc": true,
+   "c4_registro": false,
+   "registro": {
+    "nome": "P5",
+    "episodi": 16,
+    "prima_del_picco": 4,
+    "dopo_con_discesa_da_fare": 6,
+    "tardi": 5,
+    "nessun_avviso": 1,
+    "protezione_media": 0.51,
+    "tratti_utili": 30,
+    "falsi_allarmi": 30
+   }
+  },
+  "P8": {
+   "c1_stacco": true,
+   "c2_falsi": false,
+   "c3_auc": true,
+   "c4_registro": false,
+   "registro": {
+    "nome": "P8",
+    "episodi": 16,
+    "prima_del_picco": 3,
+    "dopo_con_discesa_da_fare": 4,
+    "tardi": 6,
+    "nessun_avviso": 3,
+    "protezione_media": 0.42,
+    "tratti_utili": 20,
+    "falsi_allarmi": 17
+   }
+  }
+ },
+ "passano_C": [],
+ "passa": false,
+ "oggi": {
+  "P3": 79.4,
+  "P5": 67.4,
+  "P8": 67.4,
+  "RIF_vecchio": 58.2,
+  "T2": 83.0
+ },
+ "risultati": {
+  "P3": {
+   "auc_a_sel": 0.6994553014615589,
+   "auc_b_sel": 0.6975974539251987,
+   "auc_a_ver": 0.7011316643330209,
+   "auc_b_ver": 0.7665031028348523,
+   "punteggio_scelta": 0.6985263776933788,
+   "stacco_ver": 4.275710632011354,
+   "media_calmi_ver": 30.190379518080583,
+   "falsi_ver_%": 6.369008535784635,
+   "protezione_ver": 0.5043899464877742,
+   "tabella_ver": {
+    "vicino_verde": 7.155963302752294,
+    "vicino_giallo": 16.205533596837945,
+    "mid_verde": 16.113744075829384,
+    "mid_giallo": 27.77777777777778,
+    "tutti_verde": 13.976945244956774,
+    "tutti_giallo": 39.84476067270375
+   },
+   "rapporti_ver": {
+    "tutti": 2.8507488563769483,
+    "mid": 1.723856209150327,
+    "vicino": 2.264619438532482
+   }
+  },
+  "P5": {
+   "auc_a_sel": 0.7079745338995813,
+   "auc_b_sel": 0.7009739934983746,
+   "auc_a_ver": 0.6981498841505077,
+   "auc_b_ver": 0.7681171460524918,
+   "punteggio_scelta": 0.704474263698978,
+   "stacco_ver": 4.10825817283008,
+   "media_calmi_ver": 26.437907042783458,
+   "falsi_ver_%": 4.9244911359159556,
+   "protezione_ver": 0.45701346201381304,
+   "tabella_ver": {
+    "vicino_verde": 7.705479452054795,
+    "vicino_giallo": 16.57142857142857,
+    "mid_verde": 17.537313432835823,
+    "mid_giallo": 29.004329004329005,
+    "tutti_verde": 15.314730694354314,
+    "tutti_giallo": 42.90322580645161
+   },
+   "rapporti_ver": {
+    "tutti": 2.8014352104975395,
+    "mid": 1.653863866629824,
+    "vicino": 2.1506031746031744
+   }
+  },
+  "P8": {
+   "auc_a_sel": 0.714474164262045,
+   "auc_b_sel": 0.7057067636181282,
+   "auc_a_ver": 0.6995033625138634,
+   "auc_b_ver": 0.7622082184346957,
+   "punteggio_scelta": 0.7100904639400867,
+   "stacco_ver": 3.9435185456250075,
+   "media_calmi_ver": 23.02998314497104,
+   "falsi_ver_%": 5.712409717662508,
+   "protezione_ver": 0.5203650715037711,
+   "tabella_ver": {
+    "vicino_verde": 7.920792079207921,
+    "vicino_giallo": 17.557251908396946,
+    "mid_verde": 20.72072072072072,
+    "mid_giallo": 27.10843373493976,
+    "tutti_verde": 16.925837320574164,
+    "tutti_giallo": 44.785276073619634
+   },
+   "rapporti_ver": {
+    "tutti": 2.645971081098658,
+    "mid": 1.3082765845992665,
+    "vicino": 2.2166030534351147
+   }
+  },
+  "RIF_vecchio": {
+   "auc_a_sel": 0.7530463688696667,
+   "auc_b_sel": 0.8381449335548172,
+   "auc_a_ver": 0.7029082404672651,
+   "auc_b_ver": 0.8184583740464493,
+   "punteggio_scelta": 0.795595651212242,
+   "stacco_ver": -2.308639232656784,
+   "media_calmi_ver": 19.699399230402005,
+   "falsi_ver_%": 16.217990807616548,
+   "protezione_ver": 0.602614069368981,
+   "tabella_ver": {
+    "vicino_verde": 8.758568164508757,
+    "vicino_giallo": 13.333333333333334,
+    "mid_verde": 15.636363636363637,
+    "mid_giallo": 31.69642857142857,
+    "tutti_verde": 12.294583079732197,
+    "tutti_giallo": 57.91505791505791
+   },
+   "rapporti_ver": {
+    "tutti": 4.71061584922971,
+    "mid": 2.027097176079734,
+    "vicino": 1.5223188405797103
+   }
+  },
+  "T2": {
+   "auc_a_sel": 0.6985436980805206,
+   "auc_b_sel": 0.701155938538206,
+   "auc_a_ver": 0.7045609831075906,
+   "auc_b_ver": 0.7642615314025789,
+   "punteggio_scelta": 0.6998498183093633,
+   "stacco_ver": 4.686659592732589,
+   "media_calmi_ver": 35.98432824372364,
+   "falsi_ver_%": 6.434668417596848,
+   "protezione_ver": 0.3789991680991055,
+   "tabella_ver": {
+    "vicino_verde": 6.659836065573771,
+    "vicino_giallo": 14.713896457765669,
+    "mid_verde": 12.121212121212121,
+    "mid_giallo": 26.70299727520436,
+    "tutti_verde": 11.794871794871794,
+    "tutti_giallo": 36.730575176589305
+   },
+   "rapporti_ver": {
+    "tutti": 3.1141139823630066,
+    "mid": 2.2029972752043596,
+    "vicino": 2.209348145042968
+   }
+  }
+ }
+}

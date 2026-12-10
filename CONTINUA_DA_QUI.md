@@ -933,3 +933,5 @@ Prima: 63 sedute prima di qualunque calo ≥15% (compreso il Covid, esterno) = f
 (69) 10/12/2026 — Classifica 1-10 di tutti gli indici (scratch/classifica_indici.py, esito in scratch/classifica_indici_esito.json): anticipo, affidabilita' (AUC dal 2015), falsi allarmi, protezione, robustezza (giudizio). Voto = 25% anticipo + 30% affidabilita' + 20% falsi + 15% protezione + 10% robustezza. Primi: Avviso presto 7,3; Crollo attuale 6,6; Formula di Gemini 6,6; Allarme veloce 6,5. Nessuno oltre 7,3: tetto dell'AUC a ~0,70. Non ancora nell'app.
 
 (70) 10/12/2026 — Prova 'T2 attivato solo con Crollo teso' (ESITO_CROLLO_ATTIVAZIONE.md): dimezza i falsi allarmi (8,1% contro 16,2%) con stessa AUC e protezione, ma toglie l'anticipo (-4,9 contro -2,3); non passa nessuna serie di criteri; nulla cambia nell'app.
+
+(71) 10/12/2026 — Prova 'T2 con persistenza' (ESITO_CROLLO_PERSISTENZA.md): taglia i falsi allarmi (81->30 con P5) ma perde anticipo (9->4 episodi prima del picco); nessun candidato passa; T2 resta com'e' in prova.
