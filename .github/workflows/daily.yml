@@ -1,7 +1,8 @@
 name: Aggiornamento giornaliero Armor
 on:
   schedule:
-    - cron: '30 23 * * 1-5'   # dopo la chiusura di Wall Street (ora UTC)
+    - cron: '50 21 * * 1-5'   # subito dopo la chiusura di Wall Street (alle 21:00 UTC d'inverno; d'estate alle 20:00): i dati del giorno arrivano prima di mezzanotte
+    - cron: '30 23 * * 1-5'   # secondo giro, dopo la chiusura di Wall Street (ora UTC)
     - cron: '40 4 * * 2-6'    # di riserva al mattino (se il giro della sera è saltato o FRED ha pubblicato dati nella notte)
   workflow_dispatch:
 permissions:

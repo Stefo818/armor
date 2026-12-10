@@ -53,12 +53,11 @@ def _freschezza(data: str) -> str:
     import datetime as _dt
     d = pd.Timestamp(data).normalize()
     oggi = pd.Timestamp.now(tz="Europe/Rome").tz_localize(None)
-    # l'ultima seduta americana completa: ieri se e' un giorno feriale, altrimenti il venerdi'
-    att = oggi.normalize() - pd.Timedelta(days=1)
+    # l'ultima seduta americana che dovrebbe essere gia' nei dati: la chiusura e' alle 22 (ora italiana) e il giro serale parte
+    # poco dopo; si lascia un margine fino alle 23:45, poi se i dati mancano compare l'avviso
+    att = (oggi - pd.Timedelta(hours=23, minutes=45)).normalize()
     while att.weekday() > 4:
         att -= pd.Timedelta(days=1)
-    if oggi.weekday() <= 4 and oggi.hour >= 23:   # dopo la chiusura americana anche oggi e' completo
-        att = oggi.normalize()
     mesi = ["gen", "feb", "mar", "apr", "mag", "giu", "lug", "ago", "set", "ott", "nov", "dic"]
     et = f"{d.day} {mesi[d.month - 1]}"
     if d >= att:
@@ -152,19 +151,28 @@ def _tessera_status(d: dict) -> tuple[str, int]:
             sh = BREVE_ZONA[k][_si.livello(k, v)]
         celle.append(f"<div class='sk' data-gi='{k}'><div class='qd-n' style='color:{_col5(v)}'>{v:.0f}{_freccia(tr)}</div><div class='qd-l'>{nome}</div>"
                      f"<div class='qd-u'>{_h.escape(sotto)}</div><div class='qd-s'><span class='lg'>{_h.escape(lg)}</span><span class='sh'>{_h.escape(sh)}</span></div></div>")
-    al = st.get("allerta")
-    if al:   # Allerta precoce (in prova): Avviso presto con due livelli
-        col = ("#22c55e", "#f59e0b", "#ef4444")[al["livello"]]
-        tip = _h.escape("Allerta precoce, in prova. Scatta prima del Crollo e dal 2002 ha avvisato prima del picco in 9 cali importanti su 16 (il Crollo in 3), ma dà anche più falsi allarmi. "
-                        "«Attenzione» = il segnale è alto ma può essere un falso allarme. «Confermato» = il segnale dura da almeno 5 sedute di fila oppure il Crollo è già a 50 o più: sbaglia meno, ma arriva un po' dopo.", quote=True)
-        extra = f" · alto da {al['sedute_alto']} sedute" if al["sedute_alto"] else ""
-        celle.append(f"<div class='sk' data-gi='crollo_t2' title='{tip}' style='grid-column:1/-1;border-top:1px solid var(--bd,#2a2f3a);margin-top:6px;padding-top:8px;text-align:left'>"
-                     f"<span class='qd-n' style='color:{col};font-size:22px'>{al['valore']:.0f}{_freccia(al['tendenza'])}</span> "
-                     f"<span class='qd-l' style='display:inline'>Allerta precoce <span class='lg'>(in prova)</span></span>"
-                     f"<div class='qd-s' style='margin-top:2px'><span class='lg' style='color:{col};font-weight:700'>{_h.escape(al['zona'])}{extra}</span>"
-                     f"<span class='sh' style='color:{col};font-weight:700'>{('Nessun avviso', 'Attenzione', 'Confermato')[al['livello']]}</span></div></div>")
     return ("<div class='qd-c qd-sick qd-status' style='grid-column:span 3;grid-template-columns:repeat(3,1fr)'>"
             "<div class='sk-t'>Status index<span class='lg'> · come sta il mercato</span></div>" + "".join(celle) + "</div>"), 3
+
+
+def _riga_allerta(d: dict) -> str:
+    """Riga «Allerta precoce» (in prova), sotto il quadro: numero grande, livello a parole, si tocca per spiegazione e grafico."""
+    import html as _h
+    al = (d.get("status") or {}).get("allerta")
+    if not al:
+        return ""
+    lv = al["livello"]
+    col = ("#22c55e", "#f59e0b", "#ef4444")[lv]
+    nome = ("Nessun avviso", "Attenzione", "Confermato")[lv]
+    frase = ("Il segnale veloce è basso: nessun avviso.",
+             "Il segnale veloce è alto, ma può essere un falso allarme.",
+             "Il segnale veloce è alto da giorni, oppure il Crollo è già a 50 o più: è più affidabile.")[lv]
+    gg = f" Alto da {al['sedute_alto']} sedute." if al["sedute_alto"] else ""
+    return (f"<div class='al-r' data-gi='crollo_t2' role='button' tabindex='0' style='--c:{col}'>"
+            f"<div class='al-n'>{al['valore']:.0f}{_freccia(al['tendenza'])}</div>"
+            f"<div class='al-m'><div class='al-t'>Allerta precoce <span class='al-p'>in prova</span> <span class='al-lv'>{_h.escape(nome)}</span></div>"
+            f"<div class='al-d'>{_h.escape(frase)}{_h.escape(gg)}</div>"
+            f"<div class='al-g'>Tocca per spiegazione e grafico ›</div></div></div>")
 
 
 def _striscia_territori() -> str:
@@ -229,6 +237,12 @@ def html() -> str:
 .qd .qd-n{font-size:18px}.qd .qd-a{font-size:7.5px;margin-left:1px}.qd .qd-l{font-size:9.5px;white-space:normal;line-height:1.12;margin-top:3px}.qd-u{display:none}
 .qd .qd-s{font-size:8px;line-height:1.15}.qd-s .lg{display:none}.qd-s .sh{display:inline}.qd-sick .sk-t .lg{display:none}
 .qd-c,.sk{padding:13px 1px 3px}.qd-sick{grid-column:span 2;margin:0;padding:13px 2px 3px;column-gap:2px;border-radius:9px}.qd-sick>.sk{padding:0}.sk-t{font-size:8.5px;top:3px}}
+.al-r{display:flex;align-items:center;gap:12px;margin-top:8px;padding:10px 12px;border-radius:11px;background:rgba(127,127,127,.09);border-left:5px solid var(--c);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.al-n{font-size:30px;font-weight:800;line-height:1;color:var(--c);min-width:52px;text-align:center}
+.al-m{min-width:0;flex:1}.al-t{font-size:14px;font-weight:700}
+.al-p{font-size:10px;font-weight:600;color:var(--mu);border:1px solid var(--bd);border-radius:6px;padding:1px 5px;margin:0 4px}
+.al-lv{color:var(--c);font-weight:800}.al-d{font-size:12.5px;color:var(--mu);line-height:1.35;margin-top:2px}
+.al-g{font-size:11.5px;color:var(--c);font-weight:600;margin-top:3px}
 .qd-n{font-size:28px;font-weight:800;line-height:1}
 .qd-a{font-size:15px;margin-left:5px;vertical-align:middle}
 .qd-l{font-size:11.5px;font-weight:600;margin-top:2px}
@@ -249,7 +263,7 @@ details.qdd[open]>summary::after{transform:rotate(225deg)}
         f"<div class='qd'><div class='qd-h'>Quadro di oggi · {_freschezza(d['data'])} · tocca un numero per il grafico · freccia = andamento in una settimana</div>"
         f"<div class='qd-g' style='--nc:{ncol}'>{tre}</div>"
         f"<div class='qd-b {cls}'><div class='qd-t'>{tit}</div><div class='qd-d'>{det}</div></div>"
-        f"{_terreno()}{_striscia_territori()}"
+        f"{_riga_allerta(d)}{_terreno()}{_striscia_territori()}"
         "<details class='qdd'><summary>Cosa è stato provato, e cosa non funziona</summary><div class='qd-x'>"
         "<p><b>A un mese e a tre mesi non c'è un segnale affidabile.</b> Sono stati messi in gara 81 candidati "
         "(i tre indici per nove modi di misurarli per tre orizzonti), scegliendo sui dati fino al 2014 e verificando "

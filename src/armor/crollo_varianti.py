@@ -21,10 +21,12 @@ VARIANTI = {   # chiave: (nome, colore, spiegazione)
                       "Misura quanto in fretta cresce la paura: salto del VIX, differenza fra paura a 9 giorni e a 1 mese, instabilità della paura, ribassi recenti. Reagisce in pochi giorni dall'inizio di un calo, ma non anticipa. Dal 2011 per alcune parti."),
     "crollo_t1": ("Doppia conferma: attuale e allarme veloce", "#84cc16",
                   "Si alza solo quando l'indice attuale E l'allarme veloce sono alti insieme (prende il più basso dei due). Nella prova dal 2015 dà un po' meno falsi allarmi dell'attuale (14,0% contro 16,2%) e protegge di più (0,68 contro 0,60), ma non anticipa i picchi (−1,7 contro −2,3). Non ha passato tutti i traguardi, resta in prova."),
-    "crollo_t2": ("Avviso presto: Gemini oppure allarme veloce", "#ec4899",
-                  "Si alza quando la formula di Gemini O l'allarme veloce sono alti (prende il più alto dei due). Nella prova dal 2015 avvisa davvero prima dei picchi (+4,7 contro −2,3) con pochi falsi allarmi (6,4% contro 16,2%), ma una volta scattato protegge poco (0,38 contro 0,60). Resta in prova."),
+    "crollo_t2": ("Allerta precoce", "#ec4899",
+                  "Scatta prima del Crollo. Come leggerla: sotto 60 nessun avviso; da 60 «Attenzione» (segnale presto, ma può essere un falso allarme); «Confermato» quando resta sopra 60 da 5 sedute di fila oppure il Crollo è già a 50 o più (più affidabile, ma arriva un po' dopo). "
+                  "È la più alta fra la formula di Gemini e l'allarme veloce. Dal 2002, nei 16 cali importanti, ha avvisato prima del picco in 9 casi (il Crollo attuale in 3), ma con più falsi allarmi (81 tratti contro 35); il livello Confermato avvisa prima in 4 casi con 45 falsi tratti. "
+                  "Nella prova dal 2015 ha meno falsi allarmi del Crollo (6,4% contro 16,2%) ma, una volta scattata, protegge meno (0,38 contro 0,60). Resta in prova."),
     "crollo_conf": ("Allerta precoce: livello confermato", "#dc2626",
-                    "È l'Avviso presto, ma conta come allarme solo quando il segnale dura da almeno 5 sedute di fila oppure il Crollo attuale è già a 50 o più. Serve a capire quanto fidarsi dell'avviso: scatta un po' dopo, ma sbaglia meno. Resta in prova."),
+                    "È l'Allerta precoce, ma conta come allarme solo quando il segnale dura da almeno 5 sedute di fila oppure il Crollo attuale è già a 50 o più. Serve a capire quanto fidarsi dell'avviso: scatta un po' dopo, ma sbaglia meno. Resta in prova."),
     "crollo_g1": ("Indice unificato di Gemini", "#14b8a6",
                   "Somma tre parti: terreno (mercato caro, tassi, credito), anticipo e innesco. Si alza bene prima dei crolli recenti e reagisce in circa 3 sedute, ma i suoi colori non separano i giorni rischiosi da quelli tranquilli (anzi, al contrario). Resta in prova."),
 }

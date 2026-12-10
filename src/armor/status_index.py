@@ -111,7 +111,7 @@ def aggiorna(log=print) -> dict:
     if "sea" in ser:   # Salute dell'economia (oggi): valore e tendenza
         y = ser["sea"].dropna()
         out["oggi"]["sea"] = {"valore": round(float(y.iloc[-1]), 1), "tendenza": round(float(y.iloc[-1] - y.iloc[-6]), 1), "zona": "", "data": str(y.index[-1].date())}
-    if "crollo_t2" in ser and "crollo_conf" in ser:   # Allerta precoce: Avviso presto con due livelli (attenzione / confermato), in prova
+    if "crollo_t2" in ser and "crollo_conf" in ser:   # Allerta precoce: Allerta precoce con due livelli (attenzione / confermato), in prova
         t2, cf = ser["crollo_t2"].dropna(), ser["crollo_conf"].dropna()
         v = float(t2.iloc[-1]); lv = 0 if v < 60 else (2 if float(cf.iloc[-1]) >= 60 else 1)
         gg = 0
