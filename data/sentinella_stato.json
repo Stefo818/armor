@@ -25,8 +25,6 @@
   "f_sloas",
   "f_stlfsi3",
   "f_tedrate",
-  "f_threeff1",
-  "f_threefytp10",
   "f_usslind",
   "f_wshofdsl",
   "ff_fattori3_hml",
@@ -100,8 +98,8 @@
  ],
  "avvisi": {},
  "ultimo": {
-  "controllo": "2026-12-09T11:23:04.759017+00:00",
+  "controllo": "2026-12-10T03:02:31.447722+00:00",
   "problemi": [],
-  "serie_ferme_note": 97
+  "serie_ferme_note": 95
  }
 }
