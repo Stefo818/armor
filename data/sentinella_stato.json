@@ -9,19 +9,25 @@
   "cpi_shiller",
   "div_shiller",
   "earn_shiller",
+  "f_businv",
+  "f_cmrmtspl",
   "f_cscicp03usm665s",
+  "f_csushpinsa",
   "f_currcir",
   "f_drtspm",
   "f_fodsp",
-  "f_gepucurrent",
   "f_ihlidxus",
   "f_ihlidxustpsoftdeve",
   "f_ir3tib01ezm156n",
   "f_irstci01ezm156n",
+  "f_isratio",
   "f_lrhuttttezm156s",
+  "f_lrhuttttjpm156s",
   "f_mdoah",
   "f_mortgage5us",
+  "f_mrtssm44x72uss",
   "f_resbalns",
+  "f_retailsmsa",
   "f_sloas",
   "f_stlfsi3",
   "f_tedrate",
@@ -88,6 +94,22 @@
   "ff_settori49_util",
   "ff_settori49_whlsl",
   "gs10_shiller",
+  "isratio",
+  "jgb_10y",
+  "jgb_15y",
+  "jgb_1y",
+  "jgb_20y",
+  "jgb_25y",
+  "jgb_2y",
+  "jgb_30y",
+  "jgb_3y",
+  "jgb_40y",
+  "jgb_4y",
+  "jgb_5y",
+  "jgb_6y",
+  "jgb_7y",
+  "jgb_8y",
+  "jgb_9y",
   "mmf_assets",
   "pe_trailing",
   "price_shiller",
@@ -96,10 +118,14 @@
   "secmod_sc_13d",
   "secmod_sc_13g"
  ],
- "avvisi": {},
+ "avvisi": {
+  "serie": "2026-12-11T15:07:00.936419+00:00"
+ },
  "ultimo": {
-  "controllo": "2026-12-10T22:46:05.459508+00:00",
-  "problemi": [],
-  "serie_ferme_note": 95
+  "controllo": "2026-12-11T15:07:00.936419+00:00",
+  "problemi": [
+   "23 dati hanno smesso di aggiornarsi: f_businv, f_cmrmtspl, f_csushpinsa, f_isratio, f_lrhuttttjpm156s, f_mrtssm44x72uss, f_retailsmsa, isratio…"
+  ],
+  "serie_ferme_note": 117
  }
 }
