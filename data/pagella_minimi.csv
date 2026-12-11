@@ -155,3 +155,7 @@ date,serie,scala,verdetto,q,candidato
 2026-12-10,usd,1m,non_ancora,0.3907,1
 2026-12-10,usd,3m,non_ancora,0.4587,1
 2026-12-10,usd,1a,non_ancora,0.5487,0
+2026-12-11,eur,1s,possibile,0.5831,1
+2026-12-11,eur,1m,non_ancora,0.463,0
+2026-12-11,eur,3m,non_ancora,0.5277,1
+2026-12-11,eur,1a,non_ancora,0.5657,0
