@@ -1,12 +1,12 @@
 {
-"date": "2026-12-10",
+"date": "2026-12-11",
 "fonte": "Yahoo Finance (bilanci trimestrali e annuali); contratti già firmati (RPO): SEC EDGAR",
 "pesi": "stimati dalla capitalizzazione",
 "aziende": [
 {
 "sym": "AAPL",
 "nome": "Apple",
-"cap_usd": 5119251593484.68,
+"cap_usd": 4961722793823.12,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -86,14 +86,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 4.32,
+"peso": 4.31,
 "ordine_statico": 1,
-"ps": 10.69107789648329
+"ps": 10.362093739841198
 },
 {
 "sym": "GOOGL",
 "nome": "Alphabet (Google)",
-"cap_usd": 3473546865051.2695,
+"cap_usd": 3343722255065.918,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -173,14 +173,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 2.93,
+"peso": 2.9,
 "ordine_statico": 4,
-"ps": 7.373299961051139
+"ps": 7.097721185540839
 },
 {
 "sym": "MSFT",
 "nome": "Microsoft",
-"cap_usd": 3400380332197.427,
+"cap_usd": 3279407559489.0947,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -259,14 +259,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 2.87,
+"peso": 2.85,
 "ordine_statico": 2,
-"ps": 9.815065399117975
+"ps": 9.465882202049661
 },
 {
 "sym": "NVDA",
 "nome": "NVIDIA",
-"cap_usd": 3207204716857.91,
+"cap_usd": 3013679992675.7812,
 "q": {
 "fine": "2026-07-31",
 "mesi": 3,
@@ -345,14 +345,14 @@
 "diminuiti": [],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 2.71,
+"peso": 2.62,
 "ordine_statico": 0,
-"ps": 10.585917096659758
+"ps": 9.947156285546644
 },
 {
 "sym": "AMZN",
 "nome": "Amazon",
-"cap_usd": 2784923638713.983,
+"cap_usd": 2702095124686.524,
 "q": {
 "fine": "2026-09-30",
 "mesi": 6,
@@ -434,12 +434,12 @@
 "fx_bilancio": 1.0,
 "peso": 2.35,
 "ordine_statico": 3,
-"ps": 7.26256154756517
+"ps": 7.046560227939916
 },
 {
 "sym": "TSM",
 "nome": "TSMC",
-"cap_usd": 1770817436354.5571,
+"cap_usd": 1681765783683.5903,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -518,15 +518,15 @@
 ],
 "diminuiti": [],
 "valuta": "TWD",
-"fx_bilancio": 0.030268177390098572,
-"peso": 1.49,
+"fx_bilancio": 0.030265428125858307,
+"peso": 1.46,
 "ordine_statico": 7,
-"ps": 11.831430535745413
+"ps": 11.237467010470025
 },
 {
 "sym": "META",
 "nome": "Meta",
-"cap_usd": 1664547573030.2463,
+"cap_usd": 1659869763872.0771,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -607,14 +607,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 1.4,
+"peso": 1.44,
 "ordine_statico": 5,
-"ps": 6.999279164358504
+"ps": 6.979609379783939
 },
 {
 "sym": "AVGO",
 "nome": "Broadcom",
-"cap_usd": 1510233257081.3105,
+"cap_usd": 1540259429722.4546,
 "q": {
 "fine": "2026-07-31",
 "mesi": 3,
@@ -695,14 +695,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 1.27,
+"peso": 1.34,
 "ordine_statico": 6,
-"ps": 16.94910730249271
+"ps": 17.286086255638967
 },
 {
 "sym": "TSLA",
 "nome": "Tesla",
-"cap_usd": 1379591534886.6243,
+"cap_usd": 1375045887374.444,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -781,14 +781,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 1.16,
+"peso": 1.19,
 "ordine_statico": 8,
-"ps": 13.320377859289604
+"ps": 13.276488243453162
 },
 {
 "sym": "LLY",
 "nome": "Eli Lilly",
-"cap_usd": 1253892820496.2983,
+"cap_usd": 1220302860172.016,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -870,12 +870,12 @@
 "fx_bilancio": 1.0,
 "peso": 1.06,
 "ordine_statico": 11,
-"ps": 14.502241684165279
+"ps": 14.113747775577897
 },
 {
 "sym": "BRK-B",
 "nome": "Berkshire Hathaway",
-"cap_usd": 1214141475719.9119,
+"cap_usd": 1197272787823.0774,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -952,14 +952,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 1.02,
+"peso": 1.04,
 "ordine_statico": 9,
-"ps": 2.7657611237611603
+"ps": 2.727334991282438
 },
 {
 "sym": "WMT",
 "nome": "Walmart",
-"cap_usd": 999469280191.6609,
+"cap_usd": 986799740437.4872,
 "q": {
 "fine": "2026-07-31",
 "mesi": 3,
@@ -1038,14 +1038,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.84,
+"peso": 0.86,
 "ordine_statico": 15,
-"ps": 1.3582698415303067
+"ps": 1.3410520499530973
 },
 {
 "sym": "005930.KS",
 "nome": "Samsung Electronics",
-"cap_usd": 921018048760.3687,
+"cap_usd": 865311967464.4883,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1123,15 +1123,98 @@
 ],
 "diminuiti": [],
 "valuta": "KRW",
-"fx_bilancio": 0.0007567445281893015,
-"peso": 0.78,
+"fx_bilancio": 0.0007554353796876967,
+"peso": 0.75,
 "ordine_statico": 22,
-"ps": 2.0473573965734557
+"ps": 1.926860171520978
+},
+{
+"sym": "JPM",
+"nome": "JPMorgan Chase",
+"cap_usd": 805127671488.355,
+"q": {
+"fine": "2026-09-30",
+"mesi": 3,
+"tipo": "trimestre",
+"periodo": "lug-set 2026",
+"conf": "anno",
+"periodo_conf": "lug-set 2025",
+"rev": 50172000000.0,
+"ni": 15305000000.0,
+"op": null,
+"rev_prev": 46430000000.0,
+"ni_prev": 14393000000.0,
+"op_prev": null,
+"opm": null,
+"opm_prev": null,
+"rev_g": 8.05944432479,
+"ni_g": 6.336413534356988,
+"opm_d": null,
+"debt": 531499000000.0,
+"cash": 326271000000.0,
+"debt_prev": 496558000000.0,
+"cash_prev": 303436000000.0
+},
+"rev_12m": 198653000000.0,
+"rev_12m_fonte": "somma degli ultimi 4 trimestri",
+"a": {
+"fine": "2025-12-31",
+"periodo": "gen-dic 2025",
+"rev": 181847000000.0,
+"ni": 57048000000.0,
+"op": null,
+"rev_prev": 169439000000.0,
+"ni_prev": 58471000000.0,
+"op_prev": null,
+"opm": null,
+"opm_prev": null,
+"rev_g": 7.322989394413337,
+"ni_g": -2.433685074652392,
+"opm_d": null
+},
+"base": "trimestre",
+"periodo": "lug-set 2026",
+"periodo_prec": "lug-set 2025",
+"rev": 50172000000.0,
+"rev_prev": 46430000000.0,
+"ni": 15305000000.0,
+"ni_prev": 14393000000.0,
+"op": null,
+"op_prev": null,
+"opm": null,
+"opm_prev": null,
+"rev_g": 8.05944432479,
+"ni_g": 6.336413534356988,
+"opm_d": null,
+"debt": 531499000000.0,
+"cash": 326271000000.0,
+"debt_prev": 496558000000.0,
+"cash_prev": 303436000000.0,
+"lev_d": -0.01723351704596654,
+"punteggio": 2,
+"stato": 1,
+"etichetta": "In miglioramento",
+"motivi": [
+"fatturato in crescita",
+"utile netto in crescita"
+],
+"aumentati": [
+"fatturato",
+"utile netto",
+"debito",
+"liquidità"
+],
+"diminuiti": [],
+"valuta": "USD",
+"fx_bilancio": 1.0,
+"peso": 0.7,
+"ordine_statico": 10,
+"ps": 4.052934873816932
 },
 {
 "sym": "MU",
 "nome": "Micron",
-"cap_usd": 838807271447.8901,
+"cap_usd": 805542349504.6958,
 "q": {
 "fine": "2026-08-31",
 "mesi": 3,
@@ -1212,97 +1295,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.71,
-"ordine_statico": 12,
-"ps": 6.297919267861145
-},
-{
-"sym": "JPM",
-"nome": "JPMorgan Chase",
-"cap_usd": 830382543852.6316,
-"q": {
-"fine": "2026-09-30",
-"mesi": 3,
-"tipo": "trimestre",
-"periodo": "lug-set 2026",
-"conf": "anno",
-"periodo_conf": "lug-set 2025",
-"rev": 50172000000.0,
-"ni": 15305000000.0,
-"op": null,
-"rev_prev": 46430000000.0,
-"ni_prev": 14393000000.0,
-"op_prev": null,
-"opm": null,
-"opm_prev": null,
-"rev_g": 8.05944432479,
-"ni_g": 6.336413534356988,
-"opm_d": null,
-"debt": 531499000000.0,
-"cash": 326271000000.0,
-"debt_prev": 496558000000.0,
-"cash_prev": 303436000000.0
-},
-"rev_12m": 198653000000.0,
-"rev_12m_fonte": "somma degli ultimi 4 trimestri",
-"a": {
-"fine": "2025-12-31",
-"periodo": "gen-dic 2025",
-"rev": 181847000000.0,
-"ni": 57048000000.0,
-"op": null,
-"rev_prev": 169439000000.0,
-"ni_prev": 58471000000.0,
-"op_prev": null,
-"opm": null,
-"opm_prev": null,
-"rev_g": 7.322989394413337,
-"ni_g": -2.433685074652392,
-"opm_d": null
-},
-"base": "trimestre",
-"periodo": "lug-set 2026",
-"periodo_prec": "lug-set 2025",
-"rev": 50172000000.0,
-"rev_prev": 46430000000.0,
-"ni": 15305000000.0,
-"ni_prev": 14393000000.0,
-"op": null,
-"op_prev": null,
-"opm": null,
-"opm_prev": null,
-"rev_g": 8.05944432479,
-"ni_g": 6.336413534356988,
-"opm_d": null,
-"debt": 531499000000.0,
-"cash": 326271000000.0,
-"debt_prev": 496558000000.0,
-"cash_prev": 303436000000.0,
-"lev_d": -0.01723351704596654,
-"punteggio": 2,
-"stato": 1,
-"etichetta": "In miglioramento",
-"motivi": [
-"fatturato in crescita",
-"utile netto in crescita"
-],
-"aumentati": [
-"fatturato",
-"utile netto",
-"debito",
-"liquidità"
-],
-"diminuiti": [],
-"valuta": "USD",
-"fx_bilancio": 1.0,
 "peso": 0.7,
-"ordine_statico": 10,
-"ps": 4.180065460137182
+"ordine_statico": 12,
+"ps": 6.048160115811453
 },
 {
 "sym": "V",
 "nome": "Visa",
-"cap_usd": 820429601143.028,
+"cap_usd": 802599463353.9668,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1382,14 +1382,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.69,
+"peso": 0.7,
 "ordine_statico": 13,
-"ps": 14.014136637053584
+"ps": 13.709571825051103
 },
 {
 "sym": "AMD",
 "nome": "AMD",
-"cap_usd": 724670471239.7686,
+"cap_usd": 674356487922.2871,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1469,14 +1469,14 @@
 "diminuiti": [],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.61,
+"peso": 0.59,
 "ordine_statico": 29,
-"ps": 15.949257664401983
+"ps": 14.841898228767654
 },
 {
 "sym": "XOM",
 "nome": "Exxon Mobil",
-"cap_usd": 666177807370.6008,
+"cap_usd": 656795583300.6018,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1556,14 +1556,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.56,
+"peso": 0.57,
 "ordine_statico": 17,
-"ps": 1.7159270935177957
+"ps": 1.6917605537426121
 },
 {
 "sym": "JNJ",
 "nome": "Johnson & Johnson",
-"cap_usd": 641740738385.5571,
+"cap_usd": 619136133189.7623,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1645,12 +1645,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.54,
 "ordine_statico": 19,
-"ps": 6.460368836619089
+"ps": 6.232809515173527
 },
 {
 "sym": "MA",
 "nome": "Mastercard",
-"cap_usd": 589524886978.274,
+"cap_usd": 577885986856.6029,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1732,99 +1732,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.5,
 "ordine_statico": 16,
-"ps": 16.245725500944502
-},
-{
-"sym": "ASML",
-"nome": "ASML",
-"cap_usd": 504604320772.23486,
-"q": {
-"fine": "2026-09-30",
-"mesi": 3,
-"tipo": "trimestre",
-"periodo": "lug-set 2026",
-"conf": "anno",
-"periodo_conf": "lug-set 2025",
-"rev": 11662000000.0,
-"ni": 4960400000.0,
-"op": 5172800000.0,
-"rev_prev": 7516000000.0,
-"ni_prev": 2124500000.0,
-"op_prev": 2468400000.0,
-"opm": 44.35602812553593,
-"opm_prev": 32.84193720063864,
-"rev_g": 55.16232038318254,
-"ni_g": 133.4855260061191,
-"opm_d": 11.514090924897289,
-"debt": 1963000000.0,
-"cash": 8030900000.0,
-"debt_prev": 2704700000.0,
-"cash_prev": 5126500000.0
-},
-"rev_12m": 39473500000.0,
-"rev_12m_fonte": "somma degli ultimi 4 trimestri",
-"a": {
-"fine": "2025-12-31",
-"periodo": "gen-dic 2025",
-"rev": 32667300000.0,
-"ni": 9609400000.0,
-"op": 11301400000.0,
-"rev_prev": 28262900000.0,
-"ni_prev": 7571600000.0,
-"op_prev": 9022600000.0,
-"opm": 34.595451720833985,
-"opm_prev": 31.923829472559433,
-"rev_g": 15.583680372502462,
-"ni_g": 26.913730255164037,
-"opm_d": 2.671622248274552
-},
-"base": "trimestre",
-"periodo": "lug-set 2026",
-"periodo_prec": "lug-set 2025",
-"rev": 11662000000.0,
-"rev_prev": 7516000000.0,
-"ni": 4960400000.0,
-"ni_prev": 2124500000.0,
-"op": 5172800000.0,
-"op_prev": 2468400000.0,
-"opm": 44.35602812553593,
-"opm_prev": 32.84193720063864,
-"rev_g": 55.16232038318254,
-"ni_g": 133.4855260061191,
-"opm_d": 11.514090924897289,
-"debt": 1963000000.0,
-"cash": 8030900000.0,
-"debt_prev": 2704700000.0,
-"cash_prev": 5126500000.0,
-"lev_d": -0.04952364356371301,
-"punteggio": 3,
-"stato": 1,
-"etichetta": "In miglioramento",
-"motivi": [
-"fatturato in crescita",
-"utile netto in crescita",
-"margine operativo in crescita"
-],
-"aumentati": [
-"fatturato",
-"utile netto",
-"utile operativo",
-"margine operativo",
-"liquidità"
-],
-"diminuiti": [
-"debito"
-],
-"valuta": "EUR",
-"fx_bilancio": 1.0868383646011353,
-"peso": 0.43,
-"ordine_statico": 21,
-"ps": 11.761978166806118
+"ps": 15.92498861487552
 },
 {
 "sym": "ABBV",
 "nome": "AbbVie",
-"cap_usd": 515330872955.38324,
+"cap_usd": 517982297414.38324,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1903,14 +1816,101 @@
 "diminuiti": [],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.43,
+"peso": 0.45,
 "ordine_statico": 26,
-"ps": 7.80638762922082
+"ps": 7.846552207325465
+},
+{
+"sym": "ASML",
+"nome": "ASML",
+"cap_usd": 480619782215.26514,
+"q": {
+"fine": "2026-09-30",
+"mesi": 3,
+"tipo": "trimestre",
+"periodo": "lug-set 2026",
+"conf": "anno",
+"periodo_conf": "lug-set 2025",
+"rev": 11662000000.0,
+"ni": 4960400000.0,
+"op": 5172800000.0,
+"rev_prev": 7516000000.0,
+"ni_prev": 2124500000.0,
+"op_prev": 2468400000.0,
+"opm": 44.35602812553593,
+"opm_prev": 32.84193720063864,
+"rev_g": 55.16232038318254,
+"ni_g": 133.4855260061191,
+"opm_d": 11.514090924897289,
+"debt": 1963000000.0,
+"cash": 8030900000.0,
+"debt_prev": 2704700000.0,
+"cash_prev": 5126500000.0
+},
+"rev_12m": 39473500000.0,
+"rev_12m_fonte": "somma degli ultimi 4 trimestri",
+"a": {
+"fine": "2025-12-31",
+"periodo": "gen-dic 2025",
+"rev": 32667300000.0,
+"ni": 9609400000.0,
+"op": 11301400000.0,
+"rev_prev": 28262900000.0,
+"ni_prev": 7571600000.0,
+"op_prev": 9022600000.0,
+"opm": 34.595451720833985,
+"opm_prev": 31.923829472559433,
+"rev_g": 15.583680372502462,
+"ni_g": 26.913730255164037,
+"opm_d": 2.671622248274552
+},
+"base": "trimestre",
+"periodo": "lug-set 2026",
+"periodo_prec": "lug-set 2025",
+"rev": 11662000000.0,
+"rev_prev": 7516000000.0,
+"ni": 4960400000.0,
+"ni_prev": 2124500000.0,
+"op": 5172800000.0,
+"op_prev": 2468400000.0,
+"opm": 44.35602812553593,
+"opm_prev": 32.84193720063864,
+"rev_g": 55.16232038318254,
+"ni_g": 133.4855260061191,
+"opm_d": 11.514090924897289,
+"debt": 1963000000.0,
+"cash": 8030900000.0,
+"debt_prev": 2704700000.0,
+"cash_prev": 5126500000.0,
+"lev_d": -0.04952364356371301,
+"punteggio": 3,
+"stato": 1,
+"etichetta": "In miglioramento",
+"motivi": [
+"fatturato in crescita",
+"utile netto in crescita",
+"margine operativo in crescita"
+],
+"aumentati": [
+"fatturato",
+"utile netto",
+"utile operativo",
+"margine operativo",
+"liquidità"
+],
+"diminuiti": [
+"debito"
+],
+"valuta": "EUR",
+"fx_bilancio": 1.0828369855880737,
+"peso": 0.42,
+"ordine_statico": 21,
+"ps": 11.244312977585226
 },
 {
 "sym": "COST",
 "nome": "Costco",
-"cap_usd": 479133608606.25,
+"cap_usd": 473245593334.04114,
 "q": {
 "fine": "2026-08-31",
 "mesi": 3,
@@ -1988,14 +1988,14 @@
 "diminuiti": [],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.4,
+"peso": 0.41,
 "ordine_statico": 20,
-"ps": 1.5804957500354606
+"ps": 1.5610732279107027
 },
 {
 "sym": "CSCO",
 "nome": "Cisco",
-"cap_usd": 475340976341.7403,
+"cap_usd": 457639392417.5582,
 "q": {
 "fine": "2026-10-31",
 "mesi": 3,
@@ -2077,12 +2077,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.4,
 "ordine_statico": 34,
-"ps": 7.098985593299486
+"ps": 6.834621072858887
 },
 {
 "sym": "PLTR",
 "nome": "Palantir",
-"cap_usd": 453973427900.1833,
+"cap_usd": 435805796357.2556,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -2165,97 +2165,12 @@
 "fx_bilancio": 1.0,
 "peso": 0.38,
 "ordine_statico": 28,
-"ps": 62.28831406950126
-},
-{
-"sym": "PG",
-"nome": "Procter & Gamble",
-"cap_usd": 409158255404.46484,
-"q": {
-"fine": "2026-09-30",
-"mesi": 3,
-"tipo": "trimestre",
-"periodo": "lug-set 2026",
-"conf": "anno",
-"periodo_conf": "lug-set 2025",
-"rev": 23276000000.0,
-"ni": 4731000000.0,
-"op": 5937000000.0,
-"rev_prev": 22386000000.0,
-"ni_prev": 4750000000.0,
-"op_prev": 5856000000.0,
-"opm": 25.506959958755797,
-"opm_prev": 26.159206647011523,
-"rev_g": 3.9756990976503204,
-"ni_g": -0.40000000000000036,
-"opm_d": -0.6522466882557261,
-"debt": 38925000000.0,
-"cash": 15365000000.0,
-"debt_prev": 35946000000.0,
-"cash_prev": 11171000000.0
-},
-"rev_12m": 87923000000.0,
-"rev_12m_fonte": "somma degli ultimi 4 trimestri",
-"a": {
-"fine": "2026-06-30",
-"periodo": "lug 2025-giu 2026",
-"rev": 87032000000.0,
-"ni": 16046000000.0,
-"op": 19748000000.0,
-"rev_prev": 84284000000.0,
-"ni_prev": 15974000000.0,
-"op_prev": 20451000000.0,
-"opm": 22.69050464197077,
-"opm_prev": 24.264391818138677,
-"rev_g": 3.2604052963788988,
-"ni_g": 0.4507324402153401,
-"opm_d": -1.5738871761679079
-},
-"base": "trimestre",
-"periodo": "lug-set 2026",
-"periodo_prec": "lug-set 2025",
-"rev": 23276000000.0,
-"rev_prev": 22386000000.0,
-"ni": 4731000000.0,
-"ni_prev": 4750000000.0,
-"op": 5937000000.0,
-"op_prev": 5856000000.0,
-"opm": 25.506959958755797,
-"opm_prev": 26.159206647011523,
-"rev_g": 3.9756990976503204,
-"ni_g": -0.40000000000000036,
-"opm_d": -0.6522466882557261,
-"debt": 38925000000.0,
-"cash": 15365000000.0,
-"debt_prev": 35946000000.0,
-"cash_prev": 11171000000.0,
-"lev_d": -0.02362926889760769,
-"punteggio": 1,
-"stato": 0,
-"etichetta": "Stabile",
-"motivi": [
-"fatturato in crescita"
-],
-"aumentati": [
-"fatturato",
-"utile operativo",
-"debito",
-"liquidità"
-],
-"diminuiti": [
-"utile netto",
-"margine operativo"
-],
-"valuta": "USD",
-"fx_bilancio": 1.0,
-"peso": 0.35,
-"ordine_statico": 25,
-"ps": 4.653597527432695
+"ps": 59.79558857083249
 },
 {
 "sym": "KO",
 "nome": "Coca-Cola",
-"cap_usd": 413326784223.8184,
+"cap_usd": 409455065558.1364,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -2336,14 +2251,14 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.35,
+"peso": 0.36,
 "ordine_statico": 31,
-"ps": 8.09587464691931
+"ps": 8.020038891333419
 },
 {
 "sym": "CVX",
 "nome": "Chevron",
-"cap_usd": 414387735768.2141,
+"cap_usd": 409919377927.7322,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -2424,14 +2339,99 @@
 ],
 "valuta": "USD",
 "fx_bilancio": 1.0,
-"peso": 0.35,
+"peso": 0.36,
 "ordine_statico": 33,
-"ps": 1.835368815382361
+"ps": 1.815577967515722
+},
+{
+"sym": "PG",
+"nome": "Procter & Gamble",
+"cap_usd": 402668455530.7521,
+"q": {
+"fine": "2026-09-30",
+"mesi": 3,
+"tipo": "trimestre",
+"periodo": "lug-set 2026",
+"conf": "anno",
+"periodo_conf": "lug-set 2025",
+"rev": 23276000000.0,
+"ni": 4731000000.0,
+"op": 5937000000.0,
+"rev_prev": 22386000000.0,
+"ni_prev": 4750000000.0,
+"op_prev": 5856000000.0,
+"opm": 25.506959958755797,
+"opm_prev": 26.159206647011523,
+"rev_g": 3.9756990976503204,
+"ni_g": -0.40000000000000036,
+"opm_d": -0.6522466882557261,
+"debt": 38925000000.0,
+"cash": 15365000000.0,
+"debt_prev": 35946000000.0,
+"cash_prev": 11171000000.0
+},
+"rev_12m": 87923000000.0,
+"rev_12m_fonte": "somma degli ultimi 4 trimestri",
+"a": {
+"fine": "2026-06-30",
+"periodo": "lug 2025-giu 2026",
+"rev": 87032000000.0,
+"ni": 16046000000.0,
+"op": 19748000000.0,
+"rev_prev": 84284000000.0,
+"ni_prev": 15974000000.0,
+"op_prev": 20451000000.0,
+"opm": 22.69050464197077,
+"opm_prev": 24.264391818138677,
+"rev_g": 3.2604052963788988,
+"ni_g": 0.4507324402153401,
+"opm_d": -1.5738871761679079
+},
+"base": "trimestre",
+"periodo": "lug-set 2026",
+"periodo_prec": "lug-set 2025",
+"rev": 23276000000.0,
+"rev_prev": 22386000000.0,
+"ni": 4731000000.0,
+"ni_prev": 4750000000.0,
+"op": 5937000000.0,
+"op_prev": 5856000000.0,
+"opm": 25.506959958755797,
+"opm_prev": 26.159206647011523,
+"rev_g": 3.9756990976503204,
+"ni_g": -0.40000000000000036,
+"opm_d": -0.6522466882557261,
+"debt": 38925000000.0,
+"cash": 15365000000.0,
+"debt_prev": 35946000000.0,
+"cash_prev": 11171000000.0,
+"lev_d": -0.02362926889760769,
+"punteggio": 1,
+"stato": 0,
+"etichetta": "Stabile",
+"motivi": [
+"fatturato in crescita"
+],
+"aumentati": [
+"fatturato",
+"utile operativo",
+"debito",
+"liquidità"
+],
+"diminuiti": [
+"utile netto",
+"margine operativo"
+],
+"valuta": "USD",
+"fx_bilancio": 1.0,
+"peso": 0.35,
+"ordine_statico": 25,
+"ps": 4.579785215822391
 },
 {
 "sym": "TCEHY",
 "nome": "Tencent",
-"cap_usd": 400615007282.42487,
+"cap_usd": 396112703481.92487,
 "q": {
 "fine": "2026-06-30",
 "mesi": 12,
@@ -2509,15 +2509,15 @@
 "margine operativo"
 ],
 "valuta": "CNY",
-"fx_bilancio": 0.15011633932590485,
+"fx_bilancio": 0.14996550977230072,
 "peso": 0.34,
 "ordine_statico": 23,
-"ps": 3.5499036746866657
+"ps": 3.5135383842385233
 },
 {
 "sym": "HD",
 "nome": "Home Depot",
-"cap_usd": 349866949970.8146,
+"cap_usd": 344408696961.6432,
 "q": {
 "fine": "2026-10-31",
 "mesi": 3,
@@ -2597,7 +2597,7 @@
 "fx_bilancio": 1.0,
 "peso": 0.3,
 "ordine_statico": 24,
-"ps": 2.0433527815982444
+"ps": 2.0114745591199914
 }
 ],
 "riepilogo": {
@@ -2605,9 +2605,9 @@
 "migliora": 18,
 "stabile": 10,
 "peggiora": 2,
-"peso_migliora": 19.82,
-"peso_stabile": 10.24,
-"peso_peggiora": 2.18,
+"peso_migliora": 19.73,
+"peso_stabile": 10.28,
+"peso_peggiora": 2.23,
 "peso_totale": 32.24
 }
 }
