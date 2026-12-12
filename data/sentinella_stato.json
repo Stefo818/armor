@@ -16,8 +16,6 @@
   "f_currcir",
   "f_drtspm",
   "f_fodsp",
-  "f_ihlidxus",
-  "f_ihlidxustpsoftdeve",
   "f_ir3tib01ezm156n",
   "f_irstci01ezm156n",
   "f_isratio",
@@ -118,14 +116,10 @@
   "secmod_sc_13d",
   "secmod_sc_13g"
  ],
- "avvisi": {
-  "serie": "2026-12-11T15:07:00.936419+00:00"
- },
+ "avvisi": {},
  "ultimo": {
-  "controllo": "2026-12-11T15:07:00.936419+00:00",
-  "problemi": [
-   "23 dati hanno smesso di aggiornarsi: f_businv, f_cmrmtspl, f_csushpinsa, f_isratio, f_lrhuttttjpm156s, f_mrtssm44x72uss, f_retailsmsa, isratio…"
-  ],
-  "serie_ferme_note": 117
+  "controllo": "2026-12-12T07:45:12.616450+00:00",
+  "problemi": [],
+  "serie_ferme_note": 115
  }
 }
