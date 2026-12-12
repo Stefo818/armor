@@ -1,9 +1,9 @@
 {
- "data": "2026-12-11 11:52 UTC",
+ "data": "2026-12-11 23:58 UTC",
  "yahoo": {
   "richieste": 335,
   "riuscite": 330,
-  "nuove_righe": 8,
+  "nuove_righe": 0,
   "fallite": {
    "sml": "simbolo inesistente",
    "tyvix": "simbolo inesistente",
@@ -20,7 +20,7 @@
  "fred": {
   "richieste": 258,
   "riuscite": 258,
-  "nuove_righe": 1,
+  "nuove_righe": 115,
   "fallite": {},
   "codici_inesistenti_saltati": [
    "ACMTP02",
@@ -49,12 +49,12 @@
  "intraday_5m": {
   "richieste": 52,
   "riuscite": 52,
-  "barre_nuove": 1295,
+  "barre_nuove": 4629,
   "fallite": {}
  },
  "opzioni": {
   "richieste": 10,
-  "righe_oggi": 301,
+  "righe_oggi": 296,
   "fallite": {}
  },
  "componenti": {
@@ -75,60 +75,60 @@
  },
  "ofr_stress": {
   "colonne": 9,
-  "righe_nuove": 0
+  "righe_nuove": 9
  },
  "mmf_ofr": {
   "ultima": "2026-10-31",
   "righe_nuove": 0
  },
  "tesoro_cassa_aste": {
-  "tga_nuove": 0,
-  "debito_nuove": 0,
+  "tga_nuove": 1,
+  "debito_nuove": 1,
   "aste_righe": 9525
  },
  "cot_cftc": {
-  "righe_totali": 32199,
+  "righe_totali": 32254,
   "mercati": 96
  },
  "cripto": {
   "stablecoin": 0,
   "tvl": 0,
-  "paura_cripto": 0
+  "paura_cripto": 1
  },
  "nyfed_tassi_overnight": {
-  "righe_nuove": 0,
+  "righe_nuove": 18,
   "fallite": {}
  },
  "tsa": {
-  "righe_nuove": 0
+  "righe_nuove": 1
  },
  "finra_vendite_scoperto": {
-  "giorni_richiesti": 24,
-  "righe_nuove": 0,
+  "giorni_richiesti": 25,
+  "righe_nuove": 537,
   "senza_file": 0,
   "fallite": {
-   "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260703": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260119": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260403": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260101": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260119": "403 Client Error: Forbidden for url: https://cdn.f",
    "20251127": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250901": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
    "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
    "20240704": "403 Client Error: Forbidden for url: https://cdn.f",
    "20240902": "403 Client Error: Forbidden for url: https://cdn.f"
   }
@@ -142,13 +142,72 @@
   "righe_nuove": 6159
  },
  "mercati_previsione": {
-  "righe_oggi": 143
+  "righe_oggi": 145
  },
  "nyfed_dealer": {
   "serie_richieste": 260,
   "richieste": 260,
-  "riuscite": 260,
-  "fallite": {}
+  "riuscite": 202,
+  "fallite": {
+   "PDFTR-FGEMC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDFTR-FGMC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDPOSMBSFGS-STC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-ABS": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-ABSTAG30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-E": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-ETAG30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-ETAL30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-FGCMTAL30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-FGCMTOTC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-FGEMTAL30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-FGMC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-FGMTAL30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-OC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-OTAL30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-UTSET": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-UTSETTA30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-UTST": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-UTSTC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSIOSB-UTSTTAG30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-ABS": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-ABSC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-ABSTAG30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-ABSTAL30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-CD": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-CDTAG30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-E": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-CDTAL30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-EC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-FGCM": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-FGCMC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-FGEMTAG30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-FGEMTAL30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-FGMTAG30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-FGMTAL30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-OC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-OTAG30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-UTSET": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-UTSETTAG30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-UTSETTAL30": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDSOOS-UTST": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRAB-CC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRAB-OAB": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRAB-CCC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRAB-SLBC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCS-CP": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCS-TOTC": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCSIND-BELG10": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCSIND-BELG13": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCSIND-BELG5L10": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCSIND-BELG5L10C": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCSIND-BELL13C": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCSIND-G10": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCSIND-G10C": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCSIND-G13C": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRCSIND-L13": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRFGSXM-DN": "404 Client Error: Not Found for url: https://markets.newyork",
+   "PDTRGS-FRN": "404 Client Error: Not Found for url: https://markets.newyork"
+  }
  },
  "sec_fails_to_deliver": {
   "file_letti": 7,
@@ -166,16 +225,21 @@
   "problemi": {}
  },
  "sec_parole_di_stress": {
-  "richieste": 40,
-  "righe_nuove": 3,
+  "richieste": 44,
+  "righe_nuove": 5,
   "problemi": {
    "dubbio_sostanziale": "500 Server Error: Internal Server Error for url: h",
+   "violazione_covenant": "500 Server Error: Internal Server Error for url: h",
+   "chapter_11": "500 Server Error: Internal Server Error for url: h",
+   "forbearance": "500 Server Error: Internal Server Error for url: h",
+   "margin_call": "500 Server Error: Internal Server Error for url: h",
+   "linea_credito_ritirata": "500 Server Error: Internal Server Error for url: h",
    "ristrutturazione_debito": "500 Server Error: Internal Server Error for url: h",
-   "default_cross": "500 Server Error: Internal Server Error for url: h"
+   "ritardo_bilancio": "500 Server Error: Internal Server Error for url: h"
   }
  },
  "cripto_leva": {
-  "righe_nuove": 0,
+  "righe_nuove": 16,
   "problemi": {}
  },
  "giappone_curva_titoli_di_stato": {
@@ -183,13 +247,13 @@
   "righe_nuove": 0
  },
  "testi_e_giornali": {
-  "titoli_oggi": 663,
-  "righe_conteggi_nuove": 0,
+  "titoli_oggi": 661,
+  "righe_conteggi_nuove": 10,
   "problemi": {}
  },
  "retail_forum": {
   "titoli": 200,
-  "righe_nuove": 0
+  "righe_nuove": 1
  },
  "french": {
   "richieste": 4,
@@ -205,17 +269,17 @@
  },
  "derivati_componenti": {
   "indicatori": 30,
-  "giorni": 3003,
-  "ultimo": "2026-12-10",
-  "righe_nuove": 0
+  "giorni": 3004,
+  "ultimo": "2026-12-11",
+  "righe_nuove": 30
  },
  "derivati_intraday": {
   "strumenti": 51,
   "giorni": 26,
-  "righe_nuove": 7
+  "righe_nuove": 281
  },
  "tesoro_curve": {
-  "righe_nuove": 0,
+  "righe_nuove": 34,
   "fallite": {}
  },
  "finra_short_interest": {
@@ -238,13 +302,7 @@
  "gdelt": {
   "errore": "gdelt bloccata oltre 120 secondi: saltata"
  },
- "google_trends": {
-  "righe_giornaliere": 330,
-  "righe_settimanali": 0,
-  "problemi": {
-   "US:buy bitcoin": "The request failed: Google returned a response wit",
-   "IT:crollo borsa": "The request failed: Google returned a response wit",
-   "mondo:stock market crash": "The request failed: Google returned a response wit"
-  }
+ "trends": {
+  "errore": "trends bloccata oltre 120 secondi: saltata"
  }
 }
