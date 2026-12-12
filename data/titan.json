@@ -1,52 +1,52 @@
 {
- "data": "2026-12-10",
- "armor_index": 46.8,
- "armor_tarato": 54.2,
- "super_armor": 52.8,
- "radar_decennio": 77.5,
+ "data": "2026-12-11",
+ "armor_index": 46.7,
+ "armor_tarato": 54.0,
+ "super_armor": 51.7,
+ "radar_decennio": 76.8,
  "pilastri": {
-  "p1": 59.0,
-  "p2": 45.0,
-  "p3": 62.9,
-  "p4": 60.0,
-  "p5": 36.2,
-  "p6": 59.2
+  "p1": 58.7,
+  "p2": 44.7,
+  "p3": 49.7,
+  "p4": 61.2,
+  "p5": 35.9,
+  "p6": 64.8
  },
  "previsioni": {
   "1 settimana": {
-   "calo": 0.1257,
-   "rialzo": 0.3412,
+   "calo": 0.1138,
+   "rialzo": 0.4018,
    "soglia_calo": 0.05,
    "normale": 0.0622,
-   "data": "2026-12-10"
+   "data": "2026-12-11"
   },
   "1 mese": {
-   "calo": 0.0741,
-   "rialzo": 0.7121,
+   "calo": 0.0679,
+   "rialzo": 0.7116,
    "soglia_calo": 0.1,
    "normale": 0.052,
-   "data": "2026-12-10"
+   "data": "2026-12-11"
   },
   "3 mesi": {
-   "calo": 0.2191,
-   "rialzo": 0.5679,
+   "calo": 0.2112,
+   "rialzo": 0.5676,
    "soglia_calo": 0.1,
    "normale": 0.1525,
-   "data": "2026-12-10"
+   "data": "2026-12-11"
   },
   "6 mesi": {
-   "calo": 0.3237,
-   "rialzo": 0.5694,
+   "calo": 0.3194,
+   "rialzo": 0.5691,
    "soglia_calo": 0.1,
    "normale": 0.2548,
-   "data": "2026-12-10"
+   "data": "2026-12-11"
   },
   "12 mesi": {
-   "calo": 0.4457,
-   "rialzo": 0.5736,
+   "calo": 0.4443,
+   "rialzo": 0.5732,
    "soglia_calo": 0.1,
    "normale": 0.3747,
-   "data": "2026-12-10"
+   "data": "2026-12-11"
   }
  },
  "versione": "titan-v47"
