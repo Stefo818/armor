@@ -1,16 +1,22 @@
 {
+ "dtcc_cds_avviso": "nessun file scaricato: cftc_credits|2026-12-12: 403 Client Error: Forbidden for url: htt; cftc_commodities|2026-12-12: 403 Client Error: Forbidden for url: htt",
  "dtcc_cds": {
   "da_fare": 7,
-  "scaricati_per_sezione": {
+  "scaricati_per_sezione": {},
+  "errori_per_sezione": {
    "cftc_credits": 1,
    "cftc_commodities": 1,
-   "sec_credits": 1,
-   "cftc_rates": 1,
-   "sec_rates": 1,
    "cftc_equities": 1,
-   "sec_equities": 1
+   "cftc_rates": 1,
+   "sec_credits": 1,
+   "sec_equities": 1,
+   "sec_rates": 1
   },
-  "errori_per_sezione": {},
-  "esempi_errori": []
+  "esempi_errori": [
+   "cftc_credits|2026-12-12: 403 Client Error: Forbidden for url: htt",
+   "cftc_commodities|2026-12-12: 403 Client Error: Forbidden for url: htt",
+   "cftc_equities|2026-12-12: 403 Client Error: Forbidden for url: htt",
+   "cftc_rates|2026-12-12: 403 Client Error: Forbidden for url: htt"
+  ]
  }
 }
