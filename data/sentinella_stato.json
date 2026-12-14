@@ -14,6 +14,8 @@
   "f_cscicp03usm665s",
   "f_csushpinsa",
   "f_currcir",
+  "f_dcpn3m",
+  "f_dprime",
   "f_drtspm",
   "f_fodsp",
   "f_ir3tib01ezm156n",
@@ -116,10 +118,14 @@
   "secmod_sc_13d",
   "secmod_sc_13g"
  ],
- "avvisi": {},
+ "avvisi": {
+  "serie": "2026-12-14T14:05:49.860898+00:00"
+ },
  "ultimo": {
-  "controllo": "2026-12-13T21:37:04.557574+00:00",
-  "problemi": [],
-  "serie_ferme_note": 115
+  "controllo": "2026-12-14T14:05:49.860898+00:00",
+  "problemi": [
+   "2 dati hanno smesso di aggiornarsi: f_dcpn3m, f_dprime"
+  ],
+  "serie_ferme_note": 117
  }
 }
