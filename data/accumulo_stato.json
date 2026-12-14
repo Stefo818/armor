@@ -1,9 +1,9 @@
 {
- "data": "2026-12-13 02:59 UTC",
+ "data": "2026-12-14 02:30 UTC",
  "yahoo": {
   "richieste": 335,
   "riuscite": 330,
-  "nuove_righe": 13,
+  "nuove_righe": 26,
   "fallite": {
    "sml": "simbolo inesistente",
    "tyvix": "simbolo inesistente",
@@ -20,7 +20,7 @@
  "fred": {
   "richieste": 258,
   "riuscite": 258,
-  "nuove_righe": 0,
+  "nuove_righe": 2,
   "fallite": {},
   "codici_inesistenti_saltati": [
    "ACMTP02",
@@ -49,7 +49,7 @@
  "intraday_5m": {
   "richieste": 52,
   "riuscite": 52,
-  "barre_nuove": 103,
+  "barre_nuove": 992,
   "fallite": {}
  },
  "opzioni": {
@@ -70,8 +70,10 @@
  },
  "bce": {
   "richieste": 46,
-  "riuscite": 46,
-  "fallite": {}
+  "riuscite": 45,
+  "fallite": {
+   "sov_finlandia": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443)"
+  }
  },
  "ofr_stress": {
   "colonne": 9,
@@ -107,30 +109,30 @@
   "righe_nuove": 0,
   "senza_file": 0,
   "fallite": {
-   "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260703": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260403": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260119": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260101": "403 Client Error: Forbidden for url: https://cdn.f",
    "20251127": "403 Client Error: Forbidden for url: https://cdn.f",
    "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250901": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
    "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20240902": "403 Client Error: Forbidden for url: https://cdn.f",
    "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20240704": "403 Client Error: Forbidden for url: https://cdn.f"
+   "20240704": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20240902": "403 Client Error: Forbidden for url: https://cdn.f"
   }
  },
  "vix_future_curva": {
@@ -142,7 +144,7 @@
   "righe_nuove": 6159
  },
  "mercati_previsione": {
-  "righe_oggi": 147
+  "righe_oggi": 145
  },
  "nyfed_dealer": {
   "serie_richieste": 260,
@@ -179,8 +181,8 @@
   "righe_nuove": 0
  },
  "testi_e_giornali": {
-  "titoli_oggi": 625,
-  "righe_conteggi_nuove": 9,
+  "titoli_oggi": 626,
+  "righe_conteggi_nuove": 8,
   "problemi": {}
  },
  "retail_forum": {
@@ -207,8 +209,8 @@
  },
  "derivati_intraday": {
   "strumenti": 51,
-  "giorni": 28,
-  "righe_nuove": 16
+  "giorni": 29,
+  "righe_nuove": 110
  },
  "tesoro_curve": {
   "righe_nuove": 0,
