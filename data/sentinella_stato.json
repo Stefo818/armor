@@ -1,5 +1,6 @@
 {
  "morte_nota": [
+  "bce_ciss_cina",
   "cape",
   "cboe_pc_azioni",
   "cboe_pc_indici",
@@ -15,9 +16,31 @@
   "f_csushpinsa",
   "f_currcir",
   "f_dcpn3m",
+  "f_dexbzus",
+  "f_dexcaus",
+  "f_dexchus",
+  "f_dexhkus",
+  "f_dexinus",
+  "f_dexjpus",
+  "f_dexkous",
+  "f_dexmaus",
+  "f_dexmxus",
+  "f_dexsfus",
+  "f_dexsius",
+  "f_dexszus",
+  "f_dextaus",
+  "f_dexthus",
+  "f_dexusal",
+  "f_dexusnz",
+  "f_dexusuk",
+  "f_dexvzus",
   "f_dprime",
   "f_drtspm",
+  "f_dtwexafegs",
+  "f_dtwexemegs",
   "f_fodsp",
+  "f_ihlidxus",
+  "f_ihlidxustpsoftdeve",
   "f_ir3tib01ezm156n",
   "f_irstci01ezm156n",
   "f_isratio",
@@ -31,6 +54,8 @@
   "f_sloas",
   "f_stlfsi3",
   "f_tedrate",
+  "f_threeff1",
+  "f_threefytp10",
   "f_usslind",
   "f_wshofdsl",
   "ff_fattori3_hml",
@@ -122,10 +147,10 @@
   "serie": "2026-12-14T14:05:49.860898+00:00"
  },
  "ultimo": {
-  "controllo": "2026-12-14T14:05:49.860898+00:00",
+  "controllo": "2026-12-15T07:45:25.760563+00:00",
   "problemi": [
-   "2 dati hanno smesso di aggiornarsi: f_dcpn3m, f_dprime"
+   "25 dati hanno smesso di aggiornarsi: bce_ciss_cina, f_dexbzus, f_dexcaus, f_dexchus, f_dexhkus, f_dexinus, f_dexjpus, f_dexkous…"
   ],
-  "serie_ferme_note": 117
+  "serie_ferme_note": 142
  }
 }
