@@ -2,7 +2,7 @@
  "data": "2026-12-14",
  "armor_index": 47.2,
  "armor_tarato": 55.0,
- "super_armor": 53.6,
+ "super_armor": 53.7,
  "radar_decennio": 76.7,
  "pilastri": {
   "p1": 60.8,
@@ -10,7 +10,7 @@
   "p3": 53.4,
   "p4": 65.1,
   "p5": 36.5,
-  "p6": 66.7
+  "p6": 66.8
  },
  "previsioni": {
   "1 settimana": {
@@ -29,7 +29,7 @@
   },
   "3 mesi": {
    "calo": 0.216,
-   "rialzo": 0.5646,
+   "rialzo": 0.5645,
    "soglia_calo": 0.1,
    "normale": 0.1525,
    "data": "2026-12-14"
