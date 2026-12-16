@@ -23,7 +23,6 @@
   "f_irstci01ezm156n",
   "f_isratio",
   "f_lrhuttttezm156s",
-  "f_lrhuttttjpm156s",
   "f_mdoah",
   "f_mortgage5us",
   "f_mrtssm44x72uss",
@@ -32,8 +31,6 @@
   "f_sloas",
   "f_stlfsi3",
   "f_tedrate",
-  "f_threeff1",
-  "f_threefytp10",
   "f_usslind",
   "f_wshofdsl",
   "ff_fattori3_hml",
@@ -123,8 +120,8 @@
  ],
  "avvisi": {},
  "ultimo": {
-  "controllo": "2026-12-15T13:57:13.693014+00:00",
+  "controllo": "2026-12-16T07:45:22.087399+00:00",
   "problemi": [],
-  "serie_ferme_note": 120
+  "serie_ferme_note": 117
  }
 }
