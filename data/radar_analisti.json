@@ -138,5 +138,33 @@
   "n4": 4,
   "media_sorpresa4": 0.1542499995,
   "_ora": "2026-12-14T21:46Z"
+ },
+ "MU": {
+  "eps": 38.44403,
+  "eps_basso": 37.79,
+  "eps_alto": 40.2,
+  "eps_anno_fa": 4.78,
+  "eps_cresc": 7.0427003,
+  "n": 31,
+  "ricavi": 62160857510.0,
+  "ricavi_cresc": 3.5562,
+  "ricavi_prox": 67380466420.0,
+  "ricavi_prox_cresc": 1.8239999,
+  "rev30": 0.00398915888943896,
+  "su30": 2,
+  "giu30": 1,
+  "obiettivo": 1394.5778,
+  "prezzo": 743.26,
+  "compra": 0.8958333333333334,
+  "ultimo": {
+   "trim": "2026-08-31",
+   "reale": 33.42,
+   "stima": 31.81801,
+   "sorpresa": 0.050300002
+  },
+  "battuti4": 4,
+  "n4": 4,
+  "media_sorpresa4": 0.2005250005,
+  "_ora": "2026-12-16T07:32Z"
  }
 }
