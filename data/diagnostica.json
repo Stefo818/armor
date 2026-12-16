@@ -1,5 +1,5 @@
 {
- "data_utc": "2026-12-16T10:18:07Z",
+ "data_utc": "2026-12-16T15:41:09Z",
  "oggi": "2026-12-16",
  "ultima_previsione": "2026-12-15",
  "giorni_da_ultima": 1,
@@ -36,8 +36,8 @@
   {
    "nome": "anfci",
    "chiave": false,
-   "ultima_data": "2026-12-04",
-   "giorni_ritardo": 12,
+   "ultima_data": "2026-12-11",
+   "giorni_ritardo": 5,
    "stato": "ok"
   },
   {
@@ -407,15 +407,15 @@
   {
    "nome": "breadth200",
    "chiave": false,
-   "ultima_data": "2026-12-15",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-16",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "breadth50",
    "chiave": false,
-   "ultima_data": "2026-12-15",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-16",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -4509,8 +4509,8 @@
   {
    "nome": "epu",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -6980,8 +6980,8 @@
   {
    "nome": "gov_fondo",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7029,15 +7029,15 @@
   {
    "nome": "hy_fondo",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "hy_oas",
    "chiave": true,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7064,29 +7064,29 @@
   {
    "nome": "ig_fondo",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "ig_oas",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "indpro",
    "chiave": false,
-   "ultima_data": "2026-10-01",
-   "giorni_ritardo": 76,
+   "ultima_data": "2026-11-01",
+   "giorni_ritardo": 45,
    "stato": "ok"
   },
   {
    "nome": "indpro_g12",
    "chiave": false,
-   "ultima_data": "2026-10-01",
-   "giorni_ritardo": 76,
+   "ultima_data": "2026-11-01",
+   "giorni_ritardo": 45,
    "stato": "ok"
   },
   {
@@ -7386,8 +7386,8 @@
   {
    "nome": "nfci",
    "chiave": true,
-   "ultima_data": "2026-12-04",
-   "giorni_ritardo": 12,
+   "ultima_data": "2026-12-11",
+   "giorni_ritardo": 5,
    "stato": "ok"
   },
   {
@@ -7414,8 +7414,8 @@
   {
    "nome": "nh_nl",
    "chiave": false,
-   "ultima_data": "2026-12-15",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-16",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7799,8 +7799,8 @@
   {
    "nome": "retail",
    "chiave": false,
-   "ultima_data": "2026-10-01",
-   "giorni_ritardo": 76,
+   "ultima_data": "2026-11-01",
+   "giorni_ritardo": 45,
    "stato": "ok"
   },
   {
