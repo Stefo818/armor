@@ -4,11 +4,11 @@
   "scaricati_per_sezione": {
    "cftc_credits": 2,
    "cftc_commodities": 2,
-   "cftc_equities": 2,
    "sec_credits": 2,
    "cftc_rates": 2,
-   "sec_equities": 2,
-   "sec_rates": 2
+   "sec_rates": 2,
+   "cftc_equities": 2,
+   "sec_equities": 2
   },
   "errori_per_sezione": {},
   "esempi_errori": []
