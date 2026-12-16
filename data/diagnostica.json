@@ -1,5 +1,5 @@
 {
- "data_utc": "2026-12-16T09:42:47Z",
+ "data_utc": "2026-12-16T10:18:07Z",
  "oggi": "2026-12-16",
  "ultima_previsione": "2026-12-15",
  "giorni_da_ultima": 1,
@@ -1226,50 +1226,50 @@
   {
    "nome": "d_pct_giu_5",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_pct_in_rialzo",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_pct_nuovi_massimi_252",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_pct_nuovi_minimi_252",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_pct_sopra_20",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_pct_sopra_200",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_pct_sopra_50",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -1317,8 +1317,8 @@
   {
    "nome": "d_pct_sopra_50_industrials",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -1352,57 +1352,57 @@
   {
    "nome": "d_pct_sotto_massimo_20",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_pct_su_5",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_quota_volume_in_rialzo",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_quota_volume_top10",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_ritorno_mediano",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_ritorno_medio",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_vol_realizzata_21",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "d_volume_dollari_totale",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -3368,50 +3368,50 @@
   {
    "nome": "di_vix_ampiezza",
    "chiave": false,
-   "ultima_data": "2026-12-15",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-16",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "di_vix_barre",
    "chiave": false,
-   "ultima_data": "2026-12-15",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-16",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "di_vix_calo_massimo_giornata",
    "chiave": false,
-   "ultima_data": "2026-12-15",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-16",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "di_vix_ritorno_giornata",
    "chiave": false,
-   "ultima_data": "2026-12-15",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-16",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "di_vix_ritorno_prima_ora",
    "chiave": false,
-   "ultima_data": "2026-12-15",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-16",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "di_vix_ritorno_ultima_ora",
    "chiave": false,
-   "ultima_data": "2026-12-15",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-16",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
    "nome": "di_vix_vol_realizzata",
    "chiave": false,
-   "ultima_data": "2026-12-15",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-16",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -10109,8 +10109,8 @@
   {
    "nome": "x_ada_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -10193,8 +10193,8 @@
   {
    "nome": "x_avax_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -10277,8 +10277,8 @@
   {
    "nome": "x_bnb_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -10522,8 +10522,8 @@
   {
    "nome": "x_doge_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -11054,8 +11054,8 @@
   {
    "nome": "x_inds",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -11215,8 +11215,8 @@
   {
    "nome": "x_link_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -11635,8 +11635,8 @@
   {
    "nome": "x_sol_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -12293,8 +12293,8 @@
   {
    "nome": "x_xrp_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -12426,8 +12426,8 @@
   {
    "nome": "xv_ada_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -12489,8 +12489,8 @@
   {
    "nome": "xv_avax_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -12552,8 +12552,8 @@
   {
    "nome": "xv_bnb_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -12720,8 +12720,8 @@
   {
    "nome": "xv_doge_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -13168,8 +13168,8 @@
   {
    "nome": "xv_inds",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -13287,8 +13287,8 @@
   {
    "nome": "xv_link_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -13602,8 +13602,8 @@
   {
    "nome": "xv_sol_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -14057,8 +14057,8 @@
   {
    "nome": "xv_xrp_usd",
    "chiave": false,
-   "ultima_data": "2026-12-14",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-15",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
