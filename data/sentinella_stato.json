@@ -9,7 +9,6 @@
   "cpi_shiller",
   "div_shiller",
   "earn_shiller",
-  "f_businv",
   "f_cmrmtspl",
   "f_cscicp03usm665s",
   "f_csushpinsa",
@@ -21,13 +20,10 @@
   "f_ihlidxustpsoftdeve",
   "f_ir3tib01ezm156n",
   "f_irstci01ezm156n",
-  "f_isratio",
   "f_lrhuttttezm156s",
   "f_mdoah",
   "f_mortgage5us",
-  "f_mrtssm44x72uss",
   "f_resbalns",
-  "f_retailsmsa",
   "f_sloas",
   "f_stlfsi3",
   "f_tedrate",
@@ -120,8 +116,8 @@
  ],
  "avvisi": {},
  "ultimo": {
-  "controllo": "2026-12-16T08:34:25.669825+00:00",
+  "controllo": "2026-12-16T21:04:38.304740+00:00",
   "problemi": [],
-  "serie_ferme_note": 117
+  "serie_ferme_note": 113
  }
 }
