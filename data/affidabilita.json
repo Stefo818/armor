@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-14",
+ "asof": "2026-12-15",
  "segnali": [
   {
    "id": "disaccordo",
@@ -14,9 +14,9 @@
   {
    "id": "mai_visto",
    "acceso": false,
-   "dettaglio": "distanza dalla norma 3.2, limite 8.9 (superato solo dall'1% dei 9305 giorni di storia)",
-   "valore": 3.2455241930485057,
-   "soglia": 8.929068639306447
+   "dettaglio": "distanza dalla norma 3.4, limite 8.9 (superato solo dall'1% dei 9306 giorni di storia)",
+   "valore": 3.4403827113371026,
+   "soglia": 8.929419179597492
   },
   {
    "id": "errori",
@@ -27,19 +27,19 @@
   {
    "id": "instabilita",
    "acceso": true,
-   "dettaglio": "a 3 mesi la probabilità va da 21% a 28% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
+   "dettaglio": "a 3 mesi la probabilità va da 22% a 25% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
    "per_finestra": {
     "dal 1950": {
-     "1m": 0.119,
-     "3m": 0.268
+     "1m": 0.11233333333333333,
+     "3m": 0.25333333333333335
     },
     "dal 1990": {
-     "1m": 0.13466666666666666,
-     "3m": 0.2806666666666667
+     "1m": 0.12066666666666667,
+     "3m": 0.249
     },
     "ultimi 15 anni": {
-     "1m": 0.109,
-     "3m": 0.209
+     "1m": 0.127,
+     "3m": 0.219
     }
    }
   }
@@ -51,30 +51,30 @@
   {
    "hz": "10g",
    "soglia": 5,
-   "a1": 0.09491502721506,
-   "sfidante": 0.1244,
-   "normale": 0.06231237322515213
+   "a1": 0.10481598393522486,
+   "sfidante": 0.1228,
+   "normale": 0.062350411748002106
   },
   {
    "hz": "1m",
    "soglia": 10,
-   "a1": 0.06205210875856206,
-   "sfidante": 0.094,
-   "normale": 0.05191589543757103
+   "a1": 0.06981635346582533,
+   "sfidante": 0.0958,
+   "normale": 0.05191378820473272
   },
   {
    "hz": "3m",
    "soglia": 10,
-   "a1": 0.13679279887443574,
-   "sfidante": 0.2282,
-   "normale": 0.15219159144506791
+   "a1": 0.1467197913775852,
+   "sfidante": 0.2292,
+   "normale": 0.15218540353730434
   },
   {
    "hz": "6m",
    "soglia": 10,
-   "a1": 0.25905804813021877,
-   "sfidante": 0.307,
-   "normale": 0.25400513635807753
+   "a1": 0.2749662254175596,
+   "sfidante": 0.3064,
+   "normale": 0.25399478232512634
   }
  ]
 }
