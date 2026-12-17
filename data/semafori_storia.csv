@@ -2052,8 +2052,8 @@ date,key,light
 2026-12-17,real10y,ba
 2026-12-17,real_ff,ok
 2026-12-17,rel_banche,wa
-2026-12-17,rel_cicl,ok
-2026-12-17,rel_credito,ba
+2026-12-17,rel_cicl,wa
+2026-12-17,rel_credito,wa
 2026-12-17,rel_eqw,ok
 2026-12-17,rel_rame_oro,ok
 2026-12-17,rel_semi,ba
