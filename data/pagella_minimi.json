@@ -1,6 +1,6 @@
 {
  "inizio": "2026-11-12",
- "giorni": 25,
+ "giorni": 26,
  "serie": {
   "eur": {
    "1s": {
@@ -122,10 +122,10 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 24,
-      "maturi": 19,
-      "tenuto": 0.263,
-      "q_media": 0.494
+      "n": 25,
+      "maturi": 20,
+      "tenuto": 0.25,
+      "q_media": 0.493
      }
     },
     "ultimo": "non_ancora"
@@ -147,10 +147,10 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 24,
-      "maturi": 3,
+      "n": 25,
+      "maturi": 4,
       "tenuto": 0.0,
-      "q_media": 0.461
+      "q_media": 0.456
      }
     },
     "ultimo": "non_ancora"
@@ -172,7 +172,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 24,
+      "n": 25,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
@@ -197,7 +197,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 24,
+      "n": 25,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
