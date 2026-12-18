@@ -108,13 +108,18 @@
   "price_shiller",
   "putcall_cboe",
   "secmod_15_12b",
+  "secmod_nt_10_k",
   "secmod_sc_13d",
   "secmod_sc_13g"
  ],
- "avvisi": {},
+ "avvisi": {
+  "serie": "2026-12-18T05:23:52.156410+00:00"
+ },
  "ultimo": {
-  "controllo": "2026-12-17T22:05:57.935539+00:00",
-  "problemi": [],
-  "serie_ferme_note": 110
+  "controllo": "2026-12-18T05:23:52.156410+00:00",
+  "problemi": [
+   "1 dati hanno smesso di aggiornarsi: secmod_nt_10_k"
+  ],
+  "serie_ferme_note": 111
  }
 }
