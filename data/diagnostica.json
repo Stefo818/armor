@@ -1,5 +1,5 @@
 {
- "data_utc": "2026-12-18T02:40:15Z",
+ "data_utc": "2026-12-18T10:50:02Z",
  "oggi": "2026-12-18",
  "ultima_previsione": "2026-12-17",
  "giorni_da_ultima": 1,
@@ -421,8 +421,8 @@
   {
    "nome": "btc",
    "chiave": false,
-   "ultima_data": "2026-12-16",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-17",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -4530,8 +4530,8 @@
   {
    "nome": "eth",
    "chiave": false,
-   "ultima_data": "2026-12-16",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-17",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -6350,8 +6350,8 @@
   {
    "nome": "fear_greed",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7344,8 +7344,8 @@
   {
    "nome": "mweq",
    "chiave": false,
-   "ultima_data": "2026-12-16",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-17",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7421,8 +7421,8 @@
   {
    "nome": "nikkei",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
@@ -7869,8 +7869,8 @@
   {
    "nome": "sec_xlc",
    "chiave": false,
-   "ultima_data": "2026-12-16",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-17",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7911,8 +7911,8 @@
   {
    "nome": "sec_xlre",
    "chiave": false,
-   "ultima_data": "2026-12-16",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-17",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -8751,8 +8751,8 @@
   {
    "nome": "vwce_de",
    "chiave": false,
-   "ultima_data": "2026-12-16",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-17",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {

@@ -443,10 +443,10 @@
  },
  "salute": {
   "mercato": {
-   "valore": 50.9,
+   "valore": 51.2,
    "zona": 1,
    "stato": "In difficoltà",
-   "posizione": 0.8282307444408636
+   "posizione": 0.8317757009345794
   },
   "economia": {
    "valore": 15.2,
@@ -459,7 +459,7 @@
   "1 settimana": 0.0893,
   "1 mese": 0.0554,
   "3 mesi": 0.1905,
-  "6 mesi": 0.3069,
-  "12 mesi": 0.4383
+  "6 mesi": 0.307,
+  "12 mesi": 0.4385
  }
 }

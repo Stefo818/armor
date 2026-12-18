@@ -15,18 +15,18 @@
      },
      "possibile": {
       "n": 12,
-      "maturi": 7,
+      "maturi": 8,
       "tenuto": 0.0,
-      "q_media": 0.582
+      "q_media": 0.584
      },
      "non_ancora": {
-      "n": 11,
+      "n": 12,
       "maturi": 11,
       "tenuto": 0.455,
       "q_media": 0.56
      }
     },
-    "ultimo": "possibile"
+    "ultimo": "non_ancora"
    },
    "1m": {
     "nome": "1 mese",
@@ -45,10 +45,10 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 23,
-      "maturi": 4,
+      "n": 24,
+      "maturi": 5,
       "tenuto": 0.0,
-      "q_media": 0.503
+      "q_media": 0.496
      }
     },
     "ultimo": "non_ancora"
@@ -70,7 +70,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 19,
+      "n": 20,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
@@ -95,7 +95,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 23,
+      "n": 24,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
