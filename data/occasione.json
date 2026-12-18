@@ -443,10 +443,10 @@
  },
  "salute": {
   "mercato": {
-   "valore": 51.1,
+   "valore": 50.9,
    "zona": 1,
    "stato": "In difficoltà",
-   "posizione": 0.8307014716940595
+   "posizione": 0.8282307444408636
   },
   "economia": {
    "valore": 15.2,
@@ -458,8 +458,8 @@
  "titan_calo": {
   "1 settimana": 0.0893,
   "1 mese": 0.0554,
-  "3 mesi": 0.1894,
-  "6 mesi": 0.3066,
-  "12 mesi": 0.4356
+  "3 mesi": 0.1905,
+  "6 mesi": 0.3069,
+  "12 mesi": 0.4383
  }
 }

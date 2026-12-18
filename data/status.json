@@ -3,154 +3,154 @@
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 24859,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "vix": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 9312,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "vix3m": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 5139,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "vix9d": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 4014,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "vvix": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 5013,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "skew": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 9235,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "move": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 5959,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "nasdaq100": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 10384,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "vt": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 4648,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 4649,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "hyg": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 4954,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 4955,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "ief": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 6136,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 6137,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "rsp": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 5946,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 5947,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "spy": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 8529,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 8530,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "gold": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 6601,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "wti": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 6608,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "dxy": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 14209,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "eurusd": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 5980,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "vwce_de": {
   "ok": true,
@@ -159,52 +159,52 @@
   "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 1879,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "baa10y": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 10239,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "t10y2y": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 12633,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "t10y3m": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 11242,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "hy_oas": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 815,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "ig_oas": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 814,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "nfci": {
   "ok": true,
@@ -213,7 +213,7 @@
   "new_rows": 0,
   "last_date": "2026-12-11",
   "rows": 2919,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "stlfsi": {
   "ok": true,
@@ -222,52 +222,52 @@
   "new_rows": 0,
   "last_date": "2026-12-11",
   "rows": 1720,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "real10y": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 5993,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "be10y": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 5994,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "dgs10": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 16224,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "dgs2": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 12632,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "fedfunds": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 26467,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "usd_broad": {
   "ok": true,
@@ -276,25 +276,25 @@
   "new_rows": 0,
   "last_date": "2026-12-11",
   "rows": 5250,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "epu": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 15325,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "icsa": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-12",
   "rows": 3128,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "unrate": {
   "ok": true,
@@ -303,7 +303,7 @@
   "new_rows": 0,
   "last_date": "2026-11-01",
   "rows": 946,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "cpi": {
   "ok": true,
@@ -312,7 +312,7 @@
   "new_rows": 0,
   "last_date": "2026-11-01",
   "rows": 958,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "equity_value": {
   "ok": true,
@@ -321,7 +321,7 @@
   "new_rows": 0,
   "last_date": "2026-07-01",
   "rows": 306,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "gdp": {
   "ok": true,
@@ -330,16 +330,16 @@
   "new_rows": 0,
   "last_date": "2026-07-01",
   "rows": 319,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "pput": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 10191,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "ps_m": {
   "ok": false,
@@ -348,7 +348,7 @@
   "new_rows": 0,
   "last_date": "2026-11-20",
   "rows": 112,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "cape_m": {
   "ok": false,
@@ -357,7 +357,7 @@
   "new_rows": 0,
   "last_date": "2026-11-20",
   "rows": 1881,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "pe_m": {
   "ok": false,
@@ -366,7 +366,7 @@
   "new_rows": 0,
   "last_date": "2026-11-20",
   "rows": 1882,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "aaii_bull": {
   "ok": false,
@@ -375,7 +375,7 @@
   "new_rows": 0,
   "last_date": null,
   "rows": 0,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "aaii_bear": {
   "ok": false,
@@ -384,7 +384,7 @@
   "new_rows": 0,
   "last_date": null,
   "rows": 0,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "aaii_spread": {
   "ok": false,
@@ -393,7 +393,7 @@
   "new_rows": 0,
   "last_date": null,
   "rows": 0,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "gpr": {
   "ok": true,
@@ -402,7 +402,7 @@
   "new_rows": 0,
   "last_date": "2026-12-14",
   "rows": 15323,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "gpr_threat": {
   "ok": true,
@@ -411,7 +411,7 @@
   "new_rows": 0,
   "last_date": "2026-12-14",
   "rows": 15323,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "gpr_act": {
   "ok": true,
@@ -420,7 +420,7 @@
   "new_rows": 0,
   "last_date": "2026-12-14",
   "rows": 15323,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "fear_greed": {
   "ok": true,
@@ -429,97 +429,97 @@
   "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 279,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "breadth50": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 479,
-  "checked_at": "2026-12-18 01:03 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 480,
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "breadth200": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 329,
-  "checked_at": "2026-12-18 01:03 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 330,
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "nh_nl": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 329,
-  "checked_at": "2026-12-18 01:03 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 330,
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "top_ps": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 36,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "top_pe": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 36,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "top_fcf_yield": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 36,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "ai_capex_ocf": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 36,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "stoxx50": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 4944,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 4945,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "dax": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 9855,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 9856,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "ftsemib": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 7398,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 7399,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "nikkei": {
   "ok": true,
@@ -528,97 +528,97 @@
   "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 15229,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "eem": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 5958,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 5959,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xlk": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 7039,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 7040,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xlf": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 7039,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 7040,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xle": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 7039,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 7040,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xlv": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 7039,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 7040,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xly": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 7039,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 7040,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xlp": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 7039,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 7040,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xli": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 7039,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 7040,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xlu": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 7039,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 7040,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xlb": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 7039,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 7040,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xlre": {
   "ok": true,
@@ -627,7 +627,7 @@
   "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 2814,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "sec_xlc": {
   "ok": true,
@@ -636,7 +636,7 @@
   "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 2136,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "umcsent": {
   "ok": true,
@@ -645,16 +645,16 @@
   "new_rows": 0,
   "last_date": "2026-10-01",
   "rows": 678,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "philly": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-01",
   "rows": 704,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "empire": {
   "ok": true,
@@ -663,7 +663,7 @@
   "new_rows": 0,
   "last_date": "2026-12-01",
   "rows": 306,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "dgorder": {
   "ok": true,
@@ -672,7 +672,7 @@
   "new_rows": 0,
   "last_date": "2026-10-01",
   "rows": 417,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "neworder": {
   "ok": true,
@@ -681,7 +681,7 @@
   "new_rows": 0,
   "last_date": "2026-10-01",
   "rows": 417,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "indpro": {
   "ok": true,
@@ -690,7 +690,7 @@
   "new_rows": 0,
   "last_date": "2026-11-01",
   "rows": 1295,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "payems": {
   "ok": true,
@@ -699,7 +699,7 @@
   "new_rows": 0,
   "last_date": "2026-11-01",
   "rows": 1055,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "retail": {
   "ok": true,
@@ -708,97 +708,97 @@
   "new_rows": 0,
   "last_date": "2026-11-01",
   "rows": 419,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "walcl": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 1253,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "wresbal": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 1253,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "rrp": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 3390,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "tga": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 1253,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "val_pe_vwce": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 36,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "val_ps_vwce": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 36,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "val_pe_sp500": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 36,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "val_ps_sp500": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 36,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "val_pe_ndx": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 36,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "val_ps_ndx": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 36,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "cot_lev_net": {
   "ok": true,
@@ -807,7 +807,7 @@
   "new_rows": 0,
   "last_date": "2026-12-14",
   "rows": 857,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "cot_am_net": {
   "ok": true,
@@ -816,7 +816,7 @@
   "new_rows": 0,
   "last_date": "2026-12-14",
   "rows": 857,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "cot_dealer_net": {
   "ok": true,
@@ -825,7 +825,7 @@
   "new_rows": 0,
   "last_date": "2026-12-14",
   "rows": 857,
-  "checked_at": "2026-12-18 01:02 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "anfci": {
   "ok": true,
@@ -834,7 +834,7 @@
   "new_rows": 0,
   "last_date": "2026-12-11",
   "rows": 2919,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "sloos": {
   "ok": true,
@@ -843,7 +843,7 @@
   "new_rows": 0,
   "last_date": "2026-10-01",
   "rows": 147,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "credit_ratio": {
   "ok": true,
@@ -852,52 +852,52 @@
   "new_rows": 0,
   "last_date": "2026-04-01",
   "rows": 323,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "iwm": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 6679,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 6680,
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "smh": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 6674,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 6675,
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "iyt": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 5776,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 5777,
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "kre": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 5154,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 5155,
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "copper": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 6605,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "cp": {
   "ok": true,
@@ -1131,7 +1131,7 @@
   "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 12258,
-  "checked_at": "2026-12-18 01:03 UTC"
+  "checked_at": "2026-12-18 02:37 UTC"
  },
  "margin_debt": {
   "ok": true,
@@ -1209,19 +1209,19 @@
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 4771,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "vix1y": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 18,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "dexuseu": {
   "ok": true,
@@ -1230,43 +1230,43 @@
   "new_rows": 0,
   "last_date": "2026-12-11",
   "rows": 7007,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "sp_open": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 9309,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "sp_high": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 9309,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "sp_low": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 9309,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "vwce_ls": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 1732,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "btc": {
   "ok": true,
@@ -1275,7 +1275,7 @@
   "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 4474,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "eth": {
   "ok": true,
@@ -1284,43 +1284,43 @@
   "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 3325,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "silver": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 6602,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "natgas": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 6606,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "urth": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 3754,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 3755,
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "stoxx600": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 5696,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 5697,
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "mweq": {
   "ok": true,
@@ -1329,7 +1329,7 @@
   "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 562,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "putcall_cboe": {
   "ok": true,
@@ -1338,7 +1338,7 @@
   "new_rows": 0,
   "last_date": "2019-10-04",
   "rows": 3253,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "mmf_assets": {
   "ok": true,
@@ -1347,16 +1347,16 @@
   "new_rows": 0,
   "last_date": "2026-11-02",
   "rows": 2440,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "sp_vol": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 9308,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "gdpnow": {
   "ok": true,
@@ -1365,7 +1365,7 @@
   "new_rows": 0,
   "last_date": "2026-10-01",
   "rows": 62,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "gdp_real_g": {
   "ok": true,
@@ -1374,196 +1374,196 @@
   "new_rows": 0,
   "last_date": "2026-07-01",
   "rows": 318,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "hy_fondo": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 11836,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 11837,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "gov_fondo": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 11712,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 11713,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "ig_fondo": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 11836,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 11837,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "baa_d": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 10275,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "aaa_d": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-16",
   "rows": 11034,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "vxn": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 6515,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "vxd": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 5295,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "ovx": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 4934,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "gvz": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 4666,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "jnk": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 4789,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 4790,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "lqd": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 6136,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 6137,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "tlt": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 6136,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 6137,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "shy": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 6136,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 6137,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "emb": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 4778,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 4779,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "kbe": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 0,
-  "last_date": "2026-12-16",
-  "rows": 5304,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "new_rows": 1,
+  "last_date": "2026-12-17",
+  "rows": 5305,
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "rut": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 9893,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "tnx": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 16229,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "fvx": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 16229,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:35 UTC"
  },
  "irx": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 16719,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "tyx": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-17",
   "rows": 12487,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "jpy": {
   "ok": true,
   "stato": "ok",
   "msg": "",
-  "new_rows": 1,
+  "new_rows": 0,
   "last_date": "2026-12-18",
   "rows": 7815,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  },
  "bis_dsr": {
   "ok": false,
@@ -1572,6 +1572,6 @@
   "new_rows": 0,
   "last_date": null,
   "rows": 0,
-  "checked_at": "2026-12-18 01:01 UTC"
+  "checked_at": "2026-12-18 02:36 UTC"
  }
 }
