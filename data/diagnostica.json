@@ -1,5 +1,5 @@
 {
- "data_utc": "2026-12-19T02:29:35Z",
+ "data_utc": "2026-12-19T10:23:41Z",
  "oggi": "2026-12-19",
  "ultima_previsione": "2026-12-18",
  "giorni_da_ultima": 1,
@@ -421,8 +421,8 @@
   {
    "nome": "btc",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -1408,8 +1408,8 @@
   {
    "nome": "dax",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -4530,8 +4530,8 @@
   {
    "nome": "eth",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -6798,8 +6798,8 @@
   {
    "nome": "ftsemib",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -6980,8 +6980,8 @@
   {
    "nome": "gov_fondo",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7029,8 +7029,8 @@
   {
    "nome": "hy_fondo",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7064,8 +7064,8 @@
   {
    "nome": "ig_fondo",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -8289,15 +8289,15 @@
   {
    "nome": "stoxx50",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
    "nome": "stoxx600",
    "chiave": false,
-   "ultima_data": "2026-12-17",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-18",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
