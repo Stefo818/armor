@@ -1,5 +1,5 @@
 {
-"date": "2026-12-19",
+"date": "2026-12-20",
 "segnali": [
 {
 "segnale": "Utili in calo (12 mesi)",
@@ -76,7 +76,7 @@
 {
 "segnale": "Credito alle imprese in calo (6 mesi)",
 "colonna": "busloans_g6",
-"valore": 4.45,
+"valore": 4.65,
 "acceso": false
 }
 ],
@@ -84,7 +84,7 @@
 "totale": 13,
 "percentile_accesi": 54,
 "analoghi": {
-"data": "2026-12-19",
+"data": "2026-12-20",
 "colonne": [
 "eps_g12",
 "eps_g3",
@@ -308,14 +308,14 @@
 "modello": "Famiglie combinate (storia lunga)",
 "ob": "calo10",
 "h": 3,
-"p": 0.1602,
+"p": 0.1611,
 "base": 0.1485
 },
 {
 "modello": "Due stadi: recessione poi calo (storia lunga)",
 "ob": "calo10",
 "h": 3,
-"p": 0.3163,
+"p": 0.3171,
 "base": 0.1485
 }
 ]
