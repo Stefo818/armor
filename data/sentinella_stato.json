@@ -87,7 +87,6 @@
   "ff_settori49_util",
   "ff_settori49_whlsl",
   "gs10_shiller",
-  "isratio",
   "jgb_10y",
   "jgb_15y",
   "jgb_1y",
@@ -114,8 +113,8 @@
  ],
  "avvisi": {},
  "ultimo": {
-  "controllo": "2026-12-20T17:25:15.913593+00:00",
+  "controllo": "2026-12-20T21:37:12.451394+00:00",
   "problemi": [],
-  "serie_ferme_note": 111
+  "serie_ferme_note": 110
  }
 }
