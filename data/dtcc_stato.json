@@ -5,10 +5,10 @@
    "cftc_credits": 1,
    "cftc_commodities": 1,
    "cftc_equities": 1,
-   "cftc_rates": 1,
    "sec_credits": 1,
-   "sec_rates": 1,
-   "sec_equities": 1
+   "cftc_rates": 1,
+   "sec_equities": 1,
+   "sec_rates": 1
   },
   "errori_per_sezione": {},
   "esempi_errori": []
