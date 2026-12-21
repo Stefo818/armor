@@ -113,14 +113,10 @@
   "secmod_sc_14d9",
   "secmod_sc_to_t"
  ],
- "avvisi": {
-  "serie": "2026-12-21T05:41:13.127275+00:00"
- },
+ "avvisi": {},
  "ultimo": {
-  "controllo": "2026-12-21T05:41:13.127275+00:00",
-  "problemi": [
-   "2 dati hanno smesso di aggiornarsi: secmod_sc_14d9, secmod_sc_to_t"
-  ],
+  "controllo": "2026-12-21T15:21:48.482228+00:00",
+  "problemi": [],
   "serie_ferme_note": 112
  }
 }
