@@ -109,12 +109,18 @@
   "secmod_15_12b",
   "secmod_nt_10_k",
   "secmod_sc_13d",
-  "secmod_sc_13g"
+  "secmod_sc_13g",
+  "secmod_sc_14d9",
+  "secmod_sc_to_t"
  ],
- "avvisi": {},
+ "avvisi": {
+  "serie": "2026-12-21T05:41:13.127275+00:00"
+ },
  "ultimo": {
-  "controllo": "2026-12-20T21:37:12.451394+00:00",
-  "problemi": [],
-  "serie_ferme_note": 110
+  "controllo": "2026-12-21T05:41:13.127275+00:00",
+  "problemi": [
+   "2 dati hanno smesso di aggiornarsi: secmod_sc_14d9, secmod_sc_to_t"
+  ],
+  "serie_ferme_note": 112
  }
 }
