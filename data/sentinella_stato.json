@@ -7,34 +7,13 @@
   "cboe_pc_totale",
   "cboe_pc_vix",
   "cpi_shiller",
-  "dexuseu",
   "div_shiller",
   "earn_shiller",
   "f_cmrmtspl",
   "f_cscicp03usm665s",
   "f_csushpinsa",
   "f_currcir",
-  "f_dexbzus",
-  "f_dexcaus",
-  "f_dexchus",
-  "f_dexhkus",
-  "f_dexinus",
-  "f_dexjpus",
-  "f_dexkous",
-  "f_dexmaus",
-  "f_dexmxus",
-  "f_dexsfus",
-  "f_dexsius",
-  "f_dexszus",
-  "f_dextaus",
-  "f_dexthus",
-  "f_dexusal",
-  "f_dexusnz",
-  "f_dexusuk",
-  "f_dexvzus",
   "f_drtspm",
-  "f_dtwexafegs",
-  "f_dtwexemegs",
   "f_fodsp",
   "f_ihlidxus",
   "f_ihlidxustpsoftdeve",
@@ -134,19 +113,12 @@
   "secmod_15_12b",
   "secmod_nt_10_k",
   "secmod_sc_13d",
-  "secmod_sc_13g",
-  "secmod_sc_14d9",
-  "secmod_sc_to_t",
-  "usd_broad"
+  "secmod_sc_13g"
  ],
- "avvisi": {
-  "serie": "2026-12-22T00:36:34.821804+00:00"
- },
+ "avvisi": {},
  "ultimo": {
-  "controllo": "2026-12-22T00:36:34.821804+00:00",
-  "problemi": [
-   "26 dati hanno smesso di aggiornarsi: dexuseu, f_dexbzus, f_dexcaus, f_dexchus, f_dexhkus, f_dexinus, f_dexjpus, f_dexkous…"
-  ],
-  "serie_ferme_note": 138
+  "controllo": "2026-12-22T14:00:33.263083+00:00",
+  "problemi": [],
+  "serie_ferme_note": 114
  }
 }
