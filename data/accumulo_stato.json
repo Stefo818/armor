@@ -1,9 +1,9 @@
 {
- "data": "2026-12-23 14:26 UTC",
+ "data": "2026-12-23 17:55 UTC",
  "yahoo": {
   "richieste": 335,
   "riuscite": 330,
-  "nuove_righe": 8,
+  "nuove_righe": 0,
   "fallite": {
    "sml": "simbolo inesistente",
    "tyvix": "simbolo inesistente",
@@ -20,7 +20,7 @@
  "fred": {
   "richieste": 258,
   "riuscite": 258,
-  "nuove_righe": 22,
+  "nuove_righe": 26,
   "fallite": {},
   "codici_inesistenti_saltati": [
    "ACMTP02",
@@ -49,12 +49,12 @@
  "intraday_5m": {
   "richieste": 52,
   "riuscite": 52,
-  "barre_nuove": 2074,
+  "barre_nuove": 2169,
   "fallite": {}
  },
  "opzioni": {
   "richieste": 10,
-  "righe_oggi": 297,
+  "righe_oggi": 292,
   "fallite": {}
  },
  "componenti": {
@@ -75,7 +75,7 @@
  },
  "ofr_stress": {
   "colonne": 9,
-  "righe_nuove": 0
+  "righe_nuove": 9
  },
  "mmf_ofr": {
   "ultima": "2026-11-30",
@@ -96,11 +96,11 @@
   "paura_cripto": 0
  },
  "nyfed_tassi_overnight": {
-  "righe_nuove": 18,
+  "righe_nuove": 0,
   "fallite": {}
  },
  "tsa": {
-  "righe_nuove": 1
+  "righe_nuove": 0
  },
  "finra_vendite_scoperto": {
   "giorni_richiesti": 23,
@@ -108,28 +108,28 @@
   "senza_file": 0,
   "fallite": {
    "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260703": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260403": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260703": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260101": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260119": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
    "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260403": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
    "20251127": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250901": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
    "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20240902": "403 Client Error: Forbidden for url: https://cdn.f"
+   "20240902": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20241128": "403 Client Error: Forbidden for url: https://cdn.f"
   }
  },
  "vix_future_curva": {
@@ -161,21 +161,22 @@
  "sec_moduli_depositati": {
   "trimestri_letti": 2,
   "moduli": 33,
-  "righe_nuove": 24,
+  "righe_nuove": 0,
   "problemi": {}
  },
  "sec_parole_di_stress": {
-  "richieste": 22,
-  "righe_nuove": 1,
+  "richieste": 17,
+  "righe_nuove": 0,
   "problemi": {
    "going_concern": "500 Server Error: Internal Server Error for url: h",
    "dubbio_sostanziale": "500 Server Error: Internal Server Error for url: h",
+   "violazione_covenant": "500 Server Error: Internal Server Error for url: h",
    "chapter_11": "500 Server Error: Internal Server Error for url: h",
    "riduzione_personale": "500 Server Error: Internal Server Error for url: h",
    "svalutazione_avviamento": "500 Server Error: Internal Server Error for url: h",
+   "linea_credito_ritirata": "500 Server Error: Internal Server Error for url: h",
    "ristrutturazione_debito": "500 Server Error: Internal Server Error for url: h",
-   "default_cross": "500 Server Error: Internal Server Error for url: h",
-   "ritardo_bilancio": "500 Server Error: Internal Server Error for url: h"
+   "default_cross": "500 Server Error: Internal Server Error for url: h"
   }
  },
  "cripto_leva": {
@@ -187,7 +188,7 @@
   "righe_nuove": 0
  },
  "testi_e_giornali": {
-  "titoli_oggi": 682,
+  "titoli_oggi": 679,
   "righe_conteggi_nuove": 0,
   "problemi": {}
  },
@@ -216,7 +217,7 @@
  "derivati_intraday": {
   "strumenti": 51,
   "giorni": 38,
-  "righe_nuove": 28
+  "righe_nuove": 260
  },
  "tesoro_curve": {
   "righe_nuove": 0,
