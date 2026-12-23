@@ -1,10 +1,10 @@
 {
- "controllo": "2026-12-22T23:07:13.056126+00:00",
+ "controllo": "2026-12-23T06:00:34.741725+00:00",
  "fonti": {
   "Opzioni (catena e posizionamento)": {
    "da": "2026-11-24",
-   "a": "2026-12-22",
-   "giorni_presenti": 26,
+   "a": "2026-12-23",
+   "giorni_presenti": 27,
    "feriali_mancanti": [
     "2026-11-30",
     "2026-12-07"
@@ -13,8 +13,8 @@
   },
   "Titoli di giornali e comunicati": {
    "da": "2026-09-23",
-   "a": "2026-12-22",
-   "giorni_presenti": 67,
+   "a": "2026-12-23",
+   "giorni_presenti": 68,
    "feriali_mancanti": [
     "2026-09-24",
     "2026-09-25",
@@ -31,8 +31,8 @@
   },
   "Discussioni dei piccoli investitori": {
    "da": "2026-11-23",
-   "a": "2026-12-22",
-   "giorni_presenti": 27,
+   "a": "2026-12-23",
+   "giorni_presenti": 28,
    "feriali_mancanti": [
     "2026-11-30",
     "2026-12-07"
@@ -41,8 +41,8 @@
   },
   "Mercati di previsione": {
    "da": "2026-11-23",
-   "a": "2026-12-22",
-   "giorni_presenti": 27,
+   "a": "2026-12-23",
+   "giorni_presenti": 28,
    "feriali_mancanti": [
     "2026-11-30",
     "2026-12-07"
@@ -51,8 +51,8 @@
   },
   "Patrimonio e premi degli ETF": {
    "da": "2026-11-23",
-   "a": "2026-12-22",
-   "giorni_presenti": 27,
+   "a": "2026-12-23",
+   "giorni_presenti": 28,
    "feriali_mancanti": [
     "2026-11-30",
     "2026-12-07"
@@ -61,8 +61,8 @@
   },
   "Barre a 5 minuti": {
    "da": "2026-11-16",
-   "a": "2026-12-22",
-   "giorni_presenti": 37,
+   "a": "2026-12-23",
+   "giorni_presenti": 38,
    "feriali_mancanti": [],
    "n_mancanti": 0
   }
