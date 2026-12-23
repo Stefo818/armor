@@ -2,7 +2,7 @@
  "data": "2026-12-22",
  "armor_index": 42.9,
  "armor_tarato": 46.7,
- "super_armor": 48.2,
+ "super_armor": 48.3,
  "radar_decennio": 76.9,
  "pilastri": {
   "p1": 52.2,
@@ -10,7 +10,7 @@
   "p3": 31.7,
   "p4": 58.4,
   "p5": 44.6,
-  "p6": 57.4
+  "p6": 57.8
  },
  "previsioni": {
   "1 settimana": {
@@ -29,21 +29,21 @@
   },
   "3 mesi": {
    "calo": 0.1619,
-   "rialzo": 0.5795,
+   "rialzo": 0.5794,
    "soglia_calo": 0.1,
    "normale": 0.1524,
    "data": "2026-12-22"
   },
   "6 mesi": {
    "calo": 0.2804,
-   "rialzo": 0.5813,
+   "rialzo": 0.5811,
    "soglia_calo": 0.1,
    "normale": 0.2548,
    "data": "2026-12-22"
   },
   "12 mesi": {
-   "calo": 0.4144,
-   "rialzo": 0.5831,
+   "calo": 0.4145,
+   "rialzo": 0.583,
    "soglia_calo": 0.1,
    "normale": 0.3746,
    "data": "2026-12-22"
