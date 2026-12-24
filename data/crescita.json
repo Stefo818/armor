@@ -1,7 +1,7 @@
 {
- "data": "2026-12-23",
+ "data": "2026-12-24",
  "trimestre": "2026 T4",
- "stima": 1.4654,
+ "stima": 0.7758,
  "banda": "debole",
  "precedente": {
   "trimestre": "2026 T3",
@@ -150,7 +150,7 @@
   ],
   [
    "2026 T4",
-   1.47,
+   0.78,
    null
   ]
  ],
