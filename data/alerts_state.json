@@ -17,8 +17,8 @@
   "1a": "non_ancora"
  },
  "fase": "Rischio di contrazione lunga",
- "t1": false,
+ "t1": true,
  "crescita": "giallo",
- "sent_day": "2026-12-18",
+ "sent_day": "2026-12-25",
  "move_day": "2026-11-22"
 }
