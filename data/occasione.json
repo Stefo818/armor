@@ -4,7 +4,7 @@
  "stato": "osservazione",
  "panico": 2.0,
  "panico_rec": 47.3,
- "svolta": 63.1,
+ "svolta": 66.8,
  "voci_panico": {
   "caduta": 0.0,
   "paura": 0.0,
@@ -17,7 +17,7 @@
   "curva": 100.0,
   "cred_stop": 1.0,
   "risale": 53.3,
-  "ampiezza": 61.1
+  "ampiezza": 79.6
  },
  "sconto": -5.0,
  "sp": 7430.9,
@@ -443,10 +443,10 @@
  },
  "salute": {
   "mercato": {
-   "valore": 45.1,
+   "valore": 45.0,
    "zona": 1,
    "stato": "In difficoltà",
-   "posizione": 0.6993772815117029
+   "posizione": 0.696048958557011
   },
   "economia": {
    "valore": 11.4,
@@ -458,8 +458,8 @@
  "titan_calo": {
   "1 settimana": 0.0535,
   "1 mese": 0.039,
-  "3 mesi": 0.1533,
-  "6 mesi": 0.2652,
-  "12 mesi": 0.3998
+  "3 mesi": 0.1541,
+  "6 mesi": 0.2664,
+  "12 mesi": 0.4039
  }
 }
