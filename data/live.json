@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T03:18:55Z",
+ "updated": "2026-12-25T11:47:34Z",
  "quotes": {
   "vwce": {
    "price": 171.2,
    "prev": 169.58,
-   "time": "2026-12-25T03:18:53Z",
+   "time": "2026-12-25T11:47:32Z",
    "open": false,
    "name": "VWCE",
    "ccy": "€",
@@ -98,7 +98,7 @@
     ],
     "Tradegate": [
      171.2,
-     "2026-12-25T03:18:53Z"
+     "2026-12-25T11:47:32Z"
     ]
    }
   },
@@ -133,11 +133,11 @@
    "symbol": "^VIX"
   },
   "eurusd": {
-   "price": 1.0701,
+   "price": 1.0716,
    "prev": 1.0699764490127563,
-   "chg": 0.0001154707539194888,
-   "time": "2026-12-25T03:18:10Z",
-   "open": true,
+   "chg": 0.00151737076899372,
+   "time": "2026-12-25T07:49:10Z",
+   "open": false,
    "name": "Cambio EUR/USD",
    "ccy": "",
    "symbol": "EURUSD=X"
@@ -166,6 +166,7 @@
  "errors": [
   "VWCE.F: 'close'",
   "VWCE.SG: 'NoneType' object is not subscriptable",
-  "VWCE.BE: 'NoneType' object is not subscriptable"
+  "VWCE.BE: 'NoneType' object is not subscriptable",
+  "vix 1m: 'close'"
  ]
 }

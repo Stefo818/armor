@@ -1,5 +1,5 @@
 {
- "data_utc": "2026-12-25T03:20:26Z",
+ "data_utc": "2026-12-25T11:49:25Z",
  "oggi": "2026-12-25",
  "ultima_previsione": "2026-12-24",
  "giorni_da_ultima": 1,
@@ -421,8 +421,8 @@
   {
    "nome": "btc",
    "chiave": false,
-   "ultima_data": "2026-12-23",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-24",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -4530,8 +4530,8 @@
   {
    "nome": "eth",
    "chiave": false,
-   "ultima_data": "2026-12-23",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-24",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -7421,8 +7421,8 @@
   {
    "nome": "nikkei",
    "chiave": false,
-   "ultima_data": "2026-12-24",
-   "giorni_ritardo": 1,
+   "ultima_data": "2026-12-25",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {
