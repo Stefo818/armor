@@ -1,9 +1,9 @@
 {
- "data": "2026-12-24 17:47 UTC",
+ "data": "2026-12-25 02:53 UTC",
  "yahoo": {
   "richieste": 335,
   "riuscite": 330,
-  "nuove_righe": 0,
+  "nuove_righe": 317,
   "fallite": {
    "sml": "simbolo inesistente",
    "tyvix": "simbolo inesistente",
@@ -20,7 +20,7 @@
  "fred": {
   "richieste": 258,
   "riuscite": 258,
-  "nuove_righe": 27,
+  "nuove_righe": 8,
   "fallite": {},
   "codici_inesistenti_saltati": [
    "ACMTP02",
@@ -48,9 +48,11 @@
  },
  "intraday_5m": {
   "richieste": 52,
-  "riuscite": 52,
-  "barre_nuove": 2031,
-  "fallite": {}
+  "riuscite": 51,
+  "barre_nuove": 510,
+  "fallite": {
+   "^SKEW": "nessun dato"
+  }
  },
  "opzioni": {
   "richieste": 10,
@@ -70,42 +72,20 @@
  },
  "bce": {
   "richieste": 46,
-  "riuscite": 25,
-  "fallite": {
-   "rend_tutti_2a": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443)",
-   "sov_portogallo": "nessuna risposta entro 240 secondi",
-   "sov_irlanda": "nessuna risposta entro 240 secondi",
-   "sov_belgio": "nessuna risposta entro 240 secondi",
-   "sov_olanda": "nessuna risposta entro 240 secondi",
-   "sov_austria": "nessuna risposta entro 240 secondi",
-   "sov_finlandia": "nessuna risposta entro 240 secondi",
-   "sov_area_euro_pesata": "nessuna risposta entro 240 secondi",
-   "sov_area_euro_pil": "nessuna risposta entro 240 secondi",
-   "ciss_belgio": "nessuna risposta entro 240 secondi",
-   "ciss_olanda": "nessuna risposta entro 240 secondi",
-   "ciss_irlanda": "nessuna risposta entro 240 secondi",
-   "ciss_portogallo": "nessuna risposta entro 240 secondi",
-   "ciss_austria": "nessuna risposta entro 240 secondi",
-   "ciss_finlandia": "nessuna risposta entro 240 secondi",
-   "ciss_contr_banche": "nessuna risposta entro 240 secondi",
-   "ciss_contr_monetario": "nessuna risposta entro 240 secondi",
-   "ciss_contr_azioni": "nessuna risposta entro 240 secondi",
-   "ciss_contr_obbligazioni": "nessuna risposta entro 240 secondi",
-   "ciss_contr_cambi": "nessuna risposta entro 240 secondi",
-   "ciss_contr_correlazione": "nessuna risposta entro 240 secondi"
-  }
+  "riuscite": 46,
+  "fallite": {}
  },
  "ofr_stress": {
   "colonne": 9,
-  "righe_nuove": 9
+  "righe_nuove": 0
  },
  "mmf_ofr": {
   "ultima": "2026-11-30",
   "righe_nuove": 0
  },
  "tesoro_cassa_aste": {
-  "tga_nuove": 0,
-  "debito_nuove": 0,
+  "tga_nuove": 1,
+  "debito_nuove": 1,
   "aste_righe": 9525
  },
  "cot_cftc": {
@@ -113,9 +93,9 @@
   "mercati": 96
  },
  "cripto": {
-  "stablecoin": 0,
-  "tvl": 0,
-  "paura_cripto": 0
+  "stablecoin": 1,
+  "tvl": 1,
+  "paura_cripto": 1
  },
  "nyfed_tassi_overnight": {
   "righe_nuove": 0,
@@ -125,33 +105,33 @@
   "righe_nuove": 0
  },
  "finra_vendite_scoperto": {
-  "giorni_richiesti": 23,
-  "righe_nuove": 0,
+  "giorni_richiesti": 24,
+  "righe_nuove": 537,
   "senza_file": 0,
   "fallite": {
-   "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
    "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260703": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260403": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260101": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260119": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260101": "403 Client Error: Forbidden for url: https://cdn.f",
    "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20251127": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250901": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250901": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20240902": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20241225": "403 Client Error: Forbidden for url: https://cdn.f"
+   "20240902": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20241128": "403 Client Error: Forbidden for url: https://cdn.f"
   }
  },
  "vix_future_curva": {
@@ -163,7 +143,7 @@
   "righe_nuove": 6120
  },
  "mercati_previsione": {
-  "righe_oggi": 132
+  "righe_oggi": 124
  },
  "nyfed_dealer": {
   "serie_richieste": 260,
@@ -176,9 +156,8 @@
   "righe": 15903,
   "problemi": []
  },
- "etf_patrimonio_quote": {
-  "richiesti": 68,
-  "letti": 68
+ "etf_quote": {
+  "errore": "nessun dato letto"
  },
  "sec_moduli_depositati": {
   "trimestri_letti": 2,
@@ -187,14 +166,15 @@
   "problemi": {}
  },
  "sec_parole_di_stress": {
-  "richieste": 31,
-  "righe_nuove": 0,
+  "richieste": 39,
+  "righe_nuove": 4,
   "problemi": {
    "going_concern": "500 Server Error: Internal Server Error for url: h",
    "dubbio_sostanziale": "500 Server Error: Internal Server Error for url: h",
    "violazione_covenant": "500 Server Error: Internal Server Error for url: h",
    "chapter_11": "500 Server Error: Internal Server Error for url: h",
    "forbearance": "500 Server Error: Internal Server Error for url: h",
+   "margin_call": "500 Server Error: Internal Server Error for url: h",
    "riduzione_personale": "500 Server Error: Internal Server Error for url: h",
    "svalutazione_avviamento": "500 Server Error: Internal Server Error for url: h",
    "ristrutturazione_debito": "500 Server Error: Internal Server Error for url: h",
@@ -202,7 +182,7 @@
   }
  },
  "cripto_leva": {
-  "righe_nuove": 0,
+  "righe_nuove": 16,
   "problemi": {}
  },
  "giappone_curva_titoli_di_stato": {
@@ -210,13 +190,15 @@
   "righe_nuove": 0
  },
  "testi_e_giornali": {
-  "titoli_oggi": 635,
-  "righe_conteggi_nuove": 1,
-  "problemi": {}
+  "titoli_oggi": 602,
+  "righe_conteggi_nuove": 7,
+  "problemi": {
+   "margin_call": "429 troppe richieste"
+  }
  },
  "retail_forum": {
   "titoli": 200,
-  "righe_nuove": 0
+  "righe_nuove": 1
  },
  "french": {
   "richieste": 4,
@@ -232,17 +214,17 @@
  },
  "derivati_componenti": {
   "indicatori": 30,
-  "giorni": 3012,
-  "ultimo": "2026-12-23",
-  "righe_nuove": 0
+  "giorni": 3013,
+  "ultimo": "2026-12-24",
+  "righe_nuove": 30
  },
  "derivati_intraday": {
   "strumenti": 51,
-  "giorni": 39,
-  "righe_nuove": 281
+  "giorni": 40,
+  "righe_nuove": 30
  },
  "tesoro_curve": {
-  "righe_nuove": 0,
+  "righe_nuove": 34,
   "fallite": {}
  },
  "finra_short_interest": {
