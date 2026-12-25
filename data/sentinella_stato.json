@@ -112,14 +112,10 @@
   "secmod_sc_13d",
   "secmod_sc_13g"
  ],
- "avvisi": {
-  "serie": "2026-12-25T06:00:16.409510+00:00"
- },
+ "avvisi": {},
  "ultimo": {
-  "controllo": "2026-12-25T06:00:16.409510+00:00",
-  "problemi": [
-   "1 dati hanno smesso di aggiornarsi: f_dprime"
-  ],
+  "controllo": "2026-12-25T13:47:01.704972+00:00",
+  "problemi": [],
   "serie_ferme_note": 111
  }
 }
