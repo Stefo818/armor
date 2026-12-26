@@ -449,10 +449,10 @@
    "posizione": 0.6993772815117029
   },
   "economia": {
-   "valore": 11.4,
+   "valore": 11.2,
    "zona": 0,
    "stato": "In salute",
-   "posizione": 0.6379643547348078
+   "posizione": 0.6321666308782478
   }
  },
  "titan_calo": {
@@ -460,6 +460,6 @@
   "1 mese": 0.039,
   "3 mesi": 0.1541,
   "6 mesi": 0.2665,
-  "12 mesi": 0.4041
+  "12 mesi": 0.404
  }
 }

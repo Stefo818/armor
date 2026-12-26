@@ -1,5 +1,5 @@
 {
-"date": "2026-12-25",
+"date": "2026-12-26",
 "segnali": [
 {
 "segnale": "Utili in calo (12 mesi)",
@@ -84,7 +84,7 @@
 "totale": 13,
 "percentile_accesi": 39,
 "analoghi": {
-"data": "2026-12-25",
+"data": "2026-12-26",
 "colonne": [
 "eps_g12",
 "eps_g3",
@@ -308,7 +308,7 @@
 "modello": "Famiglie combinate (storia lunga)",
 "ob": "calo10",
 "h": 3,
-"p": 0.1459,
+"p": 0.1456,
 "base": 0.1485
 },
 {
