@@ -1,5 +1,5 @@
 {
-"date": "2026-12-26",
+"date": "2026-12-27",
 "fonte": "Yahoo Finance (bilanci trimestrali e annuali); contratti già firmati (RPO): SEC EDGAR",
 "pesi": "stimati dalla capitalizzazione",
 "aziende": [
@@ -684,10 +684,10 @@
 ],
 "diminuiti": [],
 "valuta": "TWD",
-"fx_bilancio": 0.0303,
+"fx_bilancio": 0.030286509543657303,
 "peso": 1.66,
 "ordine_statico": 7,
-"ps": 12.050240439548574
+"ps": 12.055607952841395
 },
 {
 "sym": "TSLA",
@@ -1027,7 +1027,7 @@
 {
 "sym": "005930.KS",
 "nome": "Samsung Electronics",
-"cap_usd": 956992850997.92,
+"cap_usd": 897553258587.7802,
 "q": {
 "fine": "2026-09-30",
 "mesi": 3,
@@ -1105,8 +1105,8 @@
 ],
 "diminuiti": [],
 "valuta": "KRW",
-"fx_bilancio": 0.0008,
-"peso": 0.88,
+"fx_bilancio": 0.0007503113592974842,
+"peso": 0.82,
 "ordine_statico": 22,
 "ps": 2.0123036583763714
 },
@@ -2221,10 +2221,10 @@
 "margine operativo"
 ],
 "valuta": "CNY",
-"fx_bilancio": 0.1499,
+"fx_bilancio": 0.14969387650489807,
 "peso": 0.38,
 "ordine_statico": 23,
-"ps": 3.662101302502256
+"ps": 3.6671438943404358
 },
 {
 "sym": "PG",
@@ -2575,9 +2575,9 @@
 "migliora": 17,
 "stabile": 12,
 "peggiora": 1,
-"peso_migliora": 19.05,
+"peso_migliora": 18.99,
 "peso_stabile": 15.99,
 "peso_peggiora": 1.43,
-"peso_totale": 36.47
+"peso_totale": 36.41
 }
 }
