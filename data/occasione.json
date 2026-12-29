@@ -446,7 +446,7 @@
    "valore": 41.3,
    "zona": 1,
    "stato": "In difficoltà",
-   "posizione": 0.5967793880837359
+   "posizione": 0.5966720343531938
   },
   "economia": {
    "valore": 11.5,
@@ -458,8 +458,8 @@
  "titan_calo": {
   "1 settimana": 0.0553,
   "1 mese": 0.0406,
-  "3 mesi": 0.1558,
-  "6 mesi": 0.2687,
-  "12 mesi": 0.4065
+  "3 mesi": 0.1559,
+  "6 mesi": 0.2688,
+  "12 mesi": 0.4066
  }
 }
