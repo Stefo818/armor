@@ -1,5 +1,5 @@
 {
- "data": "2026-12-27",
+ "data": "2026-12-29",
  "trimestre": "2026 T4",
  "stima": 0.7758,
  "banda": "debole",
@@ -15,7 +15,7 @@
  },
  "sahm": 0.0,
  "recessione": 1.18,
- "curva": 0.58,
+ "curva": 0.54,
  "prova": {
   "tutto": {
    "n": 61,
