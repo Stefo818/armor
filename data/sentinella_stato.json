@@ -26,6 +26,8 @@
   "f_sloas",
   "f_stlfsi3",
   "f_tedrate",
+  "f_threeff1",
+  "f_threefytp10",
   "f_usslind",
   "f_wshofdsl",
   "ff_fattori3_hml",
@@ -104,19 +106,23 @@
   "jgb_7y",
   "jgb_8y",
   "jgb_9y",
+  "mmf_assets",
   "pe_trailing",
   "price_shiller",
   "putcall_cboe",
   "secmod_15_12b",
-  "secmod_nt_10_k",
   "secmod_nt_10_q",
   "secmod_sc_13d",
   "secmod_sc_13g"
  ],
- "avvisi": {},
+ "avvisi": {
+  "serie": "2026-12-29T07:07:33.719907+00:00"
+ },
  "ultimo": {
-  "controllo": "2026-12-28T22:28:50.608957+00:00",
-  "problemi": [],
-  "serie_ferme_note": 112
+  "controllo": "2026-12-29T07:07:33.719907+00:00",
+  "problemi": [
+   "3 dati hanno smesso di aggiornarsi: f_threeff1, f_threefytp10, mmf_assets"
+  ],
+  "serie_ferme_note": 114
  }
 }
