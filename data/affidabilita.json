@@ -15,8 +15,8 @@
    "id": "mai_visto",
    "acceso": false,
    "dettaglio": "distanza dalla norma 3.4, limite 8.9 (superato solo dall'1% dei 9314 giorni di storia)",
-   "valore": 3.3970364820102033,
-   "soglia": 8.929418665537657
+   "valore": 3.397036482010205,
+   "soglia": 8.929418665537652
   },
   {
    "id": "errori",
@@ -58,21 +58,21 @@
   {
    "hz": "1m",
    "soglia": 10,
-   "a1": 0.026497565945864134,
+   "a1": 0.026497565945864113,
    "sfidante": 0.0306,
    "normale": 0.05189693649827551
   },
   {
    "hz": "3m",
    "soglia": 10,
-   "a1": 0.10055037197801628,
+   "a1": 0.10055037197801926,
    "sfidante": 0.1286,
    "normale": 0.15237979108238833
   },
   {
    "hz": "6m",
    "soglia": 10,
-   "a1": 0.2130590814233082,
+   "a1": 0.21305908142330582,
    "sfidante": 0.205,
    "normale": 0.2539119804400978
   }

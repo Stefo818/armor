@@ -1,5 +1,5 @@
 {
- "data_utc": "2026-12-29T04:05:58Z",
+ "data_utc": "2026-12-29T04:55:16Z",
  "oggi": "2026-12-29",
  "ultima_previsione": "2026-12-28",
  "giorni_da_ultima": 1,
@@ -43,8 +43,8 @@
   {
    "nome": "armor_index",
    "chiave": false,
-   "ultima_data": "2026-12-24",
-   "giorni_ritardo": 5,
+   "ultima_data": "2026-12-28",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
