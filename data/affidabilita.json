@@ -15,8 +15,8 @@
    "id": "mai_visto",
    "acceso": false,
    "dettaglio": "distanza dalla norma 3.4, limite 8.9 (superato solo dall'1% dei 9315 giorni di storia)",
-   "valore": 3.449540115267435,
-   "soglia": 8.929766323643582
+   "valore": 3.4495401152674394,
+   "soglia": 8.929766323643596
   },
   {
    "id": "errori",
@@ -27,15 +27,15 @@
   {
    "id": "instabilita",
    "acceso": true,
-   "dettaglio": "a 3 mesi la probabilità va da 12% a 16% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
+   "dettaglio": "a 3 mesi la probabilità va da 12% a 15% a seconda di quanta storia si usa per stimare il modello (dal 1950, dal 1990, ultimi 15 anni)",
    "per_finestra": {
     "dal 1950": {
      "1m": 0.04733333333333333,
      "3m": 0.154
     },
     "dal 1990": {
-     "1m": 0.056666666666666664,
-     "3m": 0.16133333333333333
+     "1m": 0.05466666666666667,
+     "3m": 0.15366666666666667
     },
     "ultimi 15 anni": {
      "1m": 0.041,
@@ -51,28 +51,28 @@
   {
    "hz": "10g",
    "soglia": 5,
-   "a1": 0.042884483100233114,
+   "a1": 0.04288448310023297,
    "sfidante": 0.0402,
    "normale": 0.06240875912408759
   },
   {
    "hz": "1m",
    "soglia": 10,
-   "a1": 0.02694595336918264,
+   "a1": 0.026945953369182492,
    "sfidante": 0.0322,
    "normale": 0.05189483080418729
   },
   {
    "hz": "3m",
    "soglia": 10,
-   "a1": 0.1024213501464249,
+   "a1": 0.10242135014642159,
    "sfidante": 0.1274,
    "normale": 0.15241424158673386
   },
   {
    "hz": "6m",
    "soglia": 10,
-   "a1": 0.21718619358481067,
+   "a1": 0.21718619358479782,
    "sfidante": 0.2046,
    "normale": 0.2539016340002445
   }

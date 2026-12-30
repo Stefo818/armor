@@ -20,10 +20,10 @@
       "q_media": 0.587
      },
      "non_ancora": {
-      "n": 15,
-      "maturi": 11,
-      "tenuto": 0.455,
-      "q_media": 0.56
+      "n": 16,
+      "maturi": 12,
+      "tenuto": 0.5,
+      "q_media": 0.566
      }
     },
     "ultimo": "non_ancora"
@@ -45,10 +45,10 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 27,
-      "maturi": 9,
-      "tenuto": 0.222,
-      "q_media": 0.463
+      "n": 28,
+      "maturi": 10,
+      "tenuto": 0.3,
+      "q_media": 0.457
      }
     },
     "ultimo": "non_ancora"
@@ -70,7 +70,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 23,
+      "n": 24,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
@@ -95,7 +95,7 @@
       "q_media": null
      },
      "non_ancora": {
-      "n": 27,
+      "n": 28,
       "maturi": 0,
       "tenuto": null,
       "q_media": null
