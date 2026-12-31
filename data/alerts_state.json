@@ -9,7 +9,7 @@
  "vix": "calma",
  "aix_band": "moderato",
  "divergence": false,
- "event": "2026-12-10",
+ "event": "2027-01-01",
  "minimi": {
   "1s": "non_ancora",
   "1m": "non_ancora",
@@ -19,6 +19,6 @@
  "fase": "Rischio di contrazione lunga",
  "t1": false,
  "crescita": "giallo",
- "sent_day": "2026-12-30",
+ "sent_day": "2026-12-31",
  "move_day": "2026-11-22"
 }
