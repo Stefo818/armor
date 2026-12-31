@@ -1,9 +1,9 @@
 {
- "data": "2026-12-31 03:06 UTC",
+ "data": "2026-12-31 14:57 UTC",
  "yahoo": {
   "richieste": 335,
   "riuscite": 330,
-  "nuove_righe": 322,
+  "nuove_righe": 8,
   "fallite": {
    "sml": "simbolo inesistente",
    "tyvix": "simbolo inesistente",
@@ -20,7 +20,7 @@
  "fred": {
   "richieste": 258,
   "riuscite": 258,
-  "nuove_righe": 27,
+  "nuove_righe": 16,
   "fallite": {},
   "codici_inesistenti_saltati": [
    "ACMTP02",
@@ -49,14 +49,14 @@
  "intraday_5m": {
   "richieste": 52,
   "riuscite": 42,
-  "barre_nuove": 1479,
+  "barre_nuove": 999,
   "fallite": {
    "ES=F": "nessun dato",
    "NQ=F": "nessun dato",
    "YM=F": "nessun dato",
+   "ZN=F": "nessun dato",
    "RTY=F": "nessun dato",
    "ZB=F": "nessun dato",
-   "ZN=F": "nessun dato",
    "CL=F": "nessun dato",
    "GC=F": "nessun dato",
    "NG=F": "nessun dato",
@@ -65,7 +65,7 @@
  },
  "opzioni": {
   "richieste": 10,
-  "righe_oggi": 298,
+  "righe_oggi": 303,
   "fallite": {}
  },
  "componenti": {
@@ -86,15 +86,15 @@
  },
  "ofr_stress": {
   "colonne": 9,
-  "righe_nuove": 0
+  "righe_nuove": 9
  },
  "mmf_ofr": {
   "ultima": "2026-11-30",
   "righe_nuove": 0
  },
  "tesoro_cassa_aste": {
-  "tga_nuove": 1,
-  "debito_nuove": 1,
+  "tga_nuove": 0,
+  "debito_nuove": 0,
   "aste_righe": 9525
  },
  "cot_cftc": {
@@ -102,45 +102,45 @@
   "mercati": 96
  },
  "cripto": {
-  "stablecoin": 1,
-  "tvl": 1,
-  "paura_cripto": 1
+  "stablecoin": 0,
+  "tvl": 0,
+  "paura_cripto": 0
  },
  "nyfed_tassi_overnight": {
-  "righe_nuove": 0,
+  "righe_nuove": 18,
   "fallite": {}
  },
  "tsa": {
-  "righe_nuove": 0
+  "righe_nuove": 1
  },
  "finra_vendite_scoperto": {
-  "giorni_richiesti": 25,
-  "righe_nuove": 537,
+  "giorni_richiesti": 24,
+  "righe_nuove": 0,
   "senza_file": 0,
   "fallite": {
-   "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
    "20261225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260703": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260403": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260119": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260403": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260101": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260119": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20251127": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250901": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
    "20240902": "403 Client Error: Forbidden for url: https://cdn.f"
   }
  },
@@ -162,8 +162,8 @@
   "fallite": {}
  },
  "sec_fails_to_deliver": {
-  "file_letti": 8,
-  "righe": 15903,
+  "file_letti": 9,
+  "righe": 17999,
   "problemi": []
  },
  "etf_patrimonio_quote": {
@@ -173,20 +173,19 @@
  "sec_moduli_depositati": {
   "trimestri_letti": 2,
   "moduli": 33,
-  "righe_nuove": 47,
+  "righe_nuove": 0,
   "problemi": {}
  },
  "sec_parole_di_stress": {
-  "richieste": 33,
-  "righe_nuove": 9,
+  "richieste": 35,
+  "righe_nuove": 4,
   "problemi": {
-   "going_concern": "500 Server Error: Internal Server Error for url: h",
-   "violazione_covenant": "500 Server Error: Internal Server Error for url: h",
-   "riduzione_personale": "500 Server Error: Internal Server Error for url: h"
+   "forbearance": "500 Server Error: Internal Server Error for url: h",
+   "ritardo_bilancio": "500 Server Error: Internal Server Error for url: h"
   }
  },
  "cripto_leva": {
-  "righe_nuove": 16,
+  "righe_nuove": 0,
   "problemi": {}
  },
  "giappone_curva_titoli_di_stato": {
@@ -194,13 +193,13 @@
   "righe_nuove": 0
  },
  "testi_e_giornali": {
-  "titoli_oggi": 542,
-  "righe_conteggi_nuove": 11,
+  "titoli_oggi": 540,
+  "righe_conteggi_nuove": 0,
   "problemi": {}
  },
  "retail_forum": {
   "titoli": 200,
-  "righe_nuove": 1
+  "righe_nuove": 0
  },
  "french": {
   "richieste": 4,
@@ -218,15 +217,15 @@
   "indicatori": 30,
   "giorni": 3016,
   "ultimo": "2026-12-30",
-  "righe_nuove": 30
+  "righe_nuove": 0
  },
  "derivati_intraday": {
   "strumenti": 51,
   "giorni": 46,
-  "righe_nuove": 30
+  "righe_nuove": 28
  },
  "tesoro_curve": {
-  "righe_nuove": 34,
+  "righe_nuove": 0,
   "fallite": {}
  },
  "finra_short_interest": {
@@ -249,13 +248,7 @@
  "gdelt": {
   "errore": "gdelt bloccata oltre 120 secondi: saltata"
  },
- "google_trends": {
-  "righe_giornaliere": 330,
-  "righe_settimanali": 0,
-  "problemi": {
-   "US:buy bitcoin": "The request failed: Google returned a response wit",
-   "IT:crollo borsa": "The request failed: Google returned a response wit",
-   "mondo:stock market crash": "The request failed: Google returned a response wit"
-  }
+ "trends": {
+  "errore": "trends bloccata oltre 120 secondi: saltata"
  }
 }
