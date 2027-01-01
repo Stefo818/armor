@@ -1,9 +1,9 @@
 {
- "data": "2027-01-01 03:17 UTC",
+ "data": "2027-01-01 15:26 UTC",
  "yahoo": {
   "richieste": 335,
   "riuscite": 330,
-  "nuove_righe": 316,
+  "nuove_righe": 8,
   "fallite": {
    "sml": "simbolo inesistente",
    "tyvix": "simbolo inesistente",
@@ -20,7 +20,7 @@
  "fred": {
   "richieste": 258,
   "riuscite": 258,
-  "nuove_righe": 46,
+  "nuove_righe": 4,
   "fallite": {},
   "codici_inesistenti_saltati": [
    "ACMTP02",
@@ -49,7 +49,7 @@
  "intraday_5m": {
   "richieste": 52,
   "riuscite": 42,
-  "barre_nuove": 1245,
+  "barre_nuove": 418,
   "fallite": {
    "ES=F": "nessun dato",
    "NQ=F": "nessun dato",
@@ -58,8 +58,8 @@
    "ZN=F": "nessun dato",
    "ZB=F": "nessun dato",
    "CL=F": "nessun dato",
-   "GC=F": "nessun dato",
    "NG=F": "nessun dato",
+   "GC=F": "nessun dato",
    "HG=F": "nessun dato"
   }
  },
@@ -86,15 +86,15 @@
  },
  "ofr_stress": {
   "colonne": 9,
-  "righe_nuove": 0
+  "righe_nuove": 9
  },
  "mmf_ofr": {
   "ultima": "2026-11-30",
   "righe_nuove": 0
  },
  "tesoro_cassa_aste": {
-  "tga_nuove": 1,
-  "debito_nuove": 1,
+  "tga_nuove": 0,
+  "debito_nuove": 0,
   "aste_righe": 9525
  },
  "cot_cftc": {
@@ -102,45 +102,45 @@
   "mercati": 96
  },
  "cripto": {
-  "stablecoin": 1,
-  "tvl": 1,
-  "paura_cripto": 1
+  "stablecoin": 0,
+  "tvl": 0,
+  "paura_cripto": 0
  },
  "nyfed_tassi_overnight": {
   "righe_nuove": 0,
   "fallite": {}
  },
  "tsa": {
-  "righe_nuove": 0
+  "righe_nuove": 1
  },
  "finra_vendite_scoperto": {
-  "giorni_richiesti": 25,
-  "righe_nuove": 537,
+  "giorni_richiesti": 24,
+  "righe_nuove": 0,
   "senza_file": 0,
   "fallite": {
-   "20261225": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
    "20261126": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260703": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260619": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260907": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260403": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260216": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20260525": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20261225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260119": "403 Client Error: Forbidden for url: https://cdn.f",
    "20260101": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250901": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250704": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20251225": "403 Client Error: Forbidden for url: https://cdn.f",
    "20251127": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250619": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250217": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250418": "403 Client Error: Forbidden for url: https://cdn.f",
    "20250101": "403 Client Error: Forbidden for url: https://cdn.f",
-   "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250526": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250120": "403 Client Error: Forbidden for url: https://cdn.f",
    "20241225": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20250109": "403 Client Error: Forbidden for url: https://cdn.f",
+   "20241128": "403 Client Error: Forbidden for url: https://cdn.f",
    "20240902": "403 Client Error: Forbidden for url: https://cdn.f"
   }
  },
@@ -153,7 +153,7 @@
   "righe_nuove": 6120
  },
  "mercati_previsione": {
-  "righe_oggi": 130
+  "righe_oggi": 133
  },
  "nyfed_dealer": {
   "serie_richieste": 260,
@@ -173,18 +173,18 @@
  "sec_moduli_depositati": {
   "trimestri_letti": 1,
   "moduli": 33,
-  "righe_nuove": 22,
+  "righe_nuove": 0,
   "problemi": {
    "2027q1": "https://www.sec.gov/Archives/edgar/full-index/2027/QTR1/form"
   }
  },
  "sec_parole_di_stress": {
-  "richieste": 48,
-  "righe_nuove": 12,
+  "richieste": 36,
+  "righe_nuove": 0,
   "problemi": {}
  },
  "cripto_leva": {
-  "righe_nuove": 16,
+  "righe_nuove": 0,
   "problemi": {}
  },
  "giappone_curva_titoli_di_stato": {
@@ -192,13 +192,13 @@
   "righe_nuove": 0
  },
  "testi_e_giornali": {
-  "titoli_oggi": 551,
-  "righe_conteggi_nuove": 12,
+  "titoli_oggi": 545,
+  "righe_conteggi_nuove": 1,
   "problemi": {}
  },
  "retail_forum": {
   "titoli": 200,
-  "righe_nuove": 1
+  "righe_nuove": 0
  },
  "french": {
   "richieste": 4,
@@ -216,15 +216,15 @@
   "indicatori": 30,
   "giorni": 3017,
   "ultimo": "2026-12-31",
-  "righe_nuove": 30
+  "righe_nuove": 0
  },
  "derivati_intraday": {
   "strumenti": 51,
   "giorni": 47,
-  "righe_nuove": 16
+  "righe_nuove": 14
  },
  "tesoro_curve": {
-  "righe_nuove": 15,
+  "righe_nuove": 0,
   "fallite": {
    "curva": "404 Client Error: Not Found for url: https://home.treasury.g",
    "bills": "404 Client Error: Not Found for url: https://home.treasury.g",

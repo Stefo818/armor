@@ -1,12 +1,25 @@
 data,tema,evento,mercato,prob_si,volume,fine
-2027-01-01,recession,Japan recession in 2026?,Japan recession in 2026?,0.16,4537.008512,2027-05-01
+2027-01-01,recession,US recession in 2025?,US recession in 2025?,0.0,11734512.428529,2026-02-28
+2027-01-01,recession,U.S. Recession in 2024?,U.S. Recession in 2024?,0.0,875848.13851399,2024-12-31
+2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will no Fed rate hikes happen in 2026?,0.0,140419.60613400003,2026-12-31
+2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will 1 Fed rate hike happen in 2026?,0.0,1247817.0460070001,2026-12-31
+2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will 2 Fed rate hikes happen in 2026?,0.999,398242.397291,2026-12-31
+2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will 3 Fed rate hikes happen in 2026?,0.0005,269864.2191,2026-12-31
+2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will 4 Fed rate hikes happen in 2026?,0.0005,104733.666478,2026-12-31
+2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will 5 or more Fed rate hikes happen in 2026?,0.0005,92496.954993,2026-12-31
+2027-01-01,recession,Japan recession in 2026?,Japan recession in 2026?,0.155,4537.008512,2027-05-01
 2027-01-01,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be greater than 2% in Q1 2025?,0.0,99755.99141,2025-04-30
 2027-01-01,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be between 2% and 1% in Q1 2025?,0.0,92949.409877,2025-04-30
 2027-01-01,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be between 1% and 0% in Q1 2025?,0.0,80448.13308,2025-04-30
 2027-01-01,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be between 0% and -1% in Q1 2025?,1.0,74108.127123,2025-04-30
 2027-01-01,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be between -1% and -2% in Q1 2025?,0.0,80917.712504,2025-04-30
 2027-01-01,recession,US GDP growth in Q1 2025?,Will U.S. GDP growth be less than -2% in Q1 2025?,0.0,162013.207461,2025-04-30
-2027-01-01,recession,US recession by end of 2026?,US recession by end of 2026?,0.007,2851490.245697,2027-01-31
+2027-01-01,recession,US recession by end of 2026?,US recession by end of 2026?,0.006,2854842.425697,2027-01-31
+2027-01-01,recession,US recession by end of 2027?,US recession by end of 2027?,0.27,82528.170997,2027-12-31
+2027-01-01,recession,Dem sweep & US recession by end of 2027?,Will the Democrats sweep the House and Senate and the US enter a recession by the end of 2027?,0.2695,4735.615002,2028-02-01
+2027-01-01,recession,Dem sweep & US recession by end of 2027?,Will the Democrats sweep the House and Senate and the US not enter a recession by the end of 2027?,0.67,3642.579992,2028-02-01
+2027-01-01,recession,Dem sweep & US recession by end of 2027?,Will the Democrats fail to sweep the House and Senate and the US enter a recession by the end of 202,0.0,16916.503835,2028-02-01
+2027-01-01,recession,Dem sweep & US recession by end of 2027?,Will the Democrats fail to sweep the House and Senate and the US not enter a recession by the end of,0.0,11202.933880999999,2028-02-01
 2027-01-01,recession,When will the next recession happen in the US?,Will the next recession in the US happen in Q4 2021?,2.642985862270381e-07,1648.395942,2022-01-27
 2027-01-01,recession,When will the next recession happen in the US?,Will the next recession in the US happen by Q1 2022?,0.9999994115359188,15604.877638,2022-04-28
 2027-01-01,recession,When will the next recession happen in the US?,Will the next recession in the US happen by Q2 2022?,0.9999994048442495,22175.587562,2022-07-28
@@ -14,40 +27,32 @@ data,tema,evento,mercato,prob_si,volume,fine
 2027-01-01,recession,When will the next recession happen in the US?,Will the next recession in the US happen by Q4 2022?,0.9999995909264291,27035.205181,2023-01-27
 2027-01-01,recession,Will there be a recession in Q2 of 2022?,Will there be a recession in Q2 of 2022?,0.9999992103229602,104780.227449,2022-07-28
 2027-01-01,recession,"Will Biden say ""recession"" in his Tuesday remarks on inflation?","Will Biden say ""recession"" in his Tuesday remarks on inflation?",6.194094419512708e-07,1984.032159,2022-05-10
-2027-01-01,recession,US recession in 2025?,US recession in 2025?,0.0,11734512.428529,2026-02-28
-2027-01-01,recession,U.S. Recession in 2024?,U.S. Recession in 2024?,0.0,875848.13851399,2024-12-31
-2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will no Fed rate cuts happen in 2027?,0.395,177631.353766,2028-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will 1 Fed rate cut happen in 2027?,0.275,18225.130239,2028-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will 2 Fed rate cuts happen in 2027?,0.1685,7305.286697,2028-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will 3 Fed rate cuts happen in 2027?,0.065,20231.085516,2028-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will 4 Fed rate cuts happen in 2027?,0.0405,1798.42575,2028-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will 5 Fed rate cuts happen in 2027?,0.035,1602.847034,2028-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will no Fed rate cuts happen in 2026?,0.9995,10832449.63358,2027-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will 1 Fed rate cut happen in 2026?,0.001,4462811.11258,2027-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will 2 Fed rate cuts happen in 2026?,0.0005,3859666.709446,2027-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will 3 Fed rate cuts happen in 2026?,0.0005,3180867.65603,2027-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will 4 Fed rate cuts happen in 2026?,0.0005,2873762.927957,2027-01-01
-2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will 5 Fed rate cuts happen in 2026?,0.0005,3085394.594138,2027-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will no Fed rate cuts happen in 2026?,1.0,10843889.16358,2027-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will 1 Fed rate cut happen in 2026?,0.0,4462811.11258,2027-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will 2 Fed rate cuts happen in 2026?,0.0,3859666.709446,2027-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will 3 Fed rate cuts happen in 2026?,0.0,3180867.65603,2027-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will 4 Fed rate cuts happen in 2026?,0.0,2873762.927957,2027-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2026?,Will 5 Fed rate cuts happen in 2026?,0.0,3085394.594138,2027-01-01
+2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will no Fed rate hikes happen in 2027?,0.0275,33400.609933,2028-01-01
+2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will 1 Fed rate hike happen in 2027?,0.24,31612.837776,2028-01-01
+2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will 2 Fed rate hikes happen in 2027?,0.445,36626.061863,2028-01-01
+2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will 3 Fed rate hikes happen in 2027?,0.215,52048.260066,2028-01-01
+2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will 4 Fed rate hikes happen in 2027?,0.0605,5378.549549,2028-01-01
+2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will 5 Fed rate hikes happen in 2027?,0.008,3188.442303,2028-01-01
 2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by January 2026 meeting?,0.0,588114.763678,2026-01-28
 2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by March 2026 meeting?,0.0,,2026-03-18
 2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by April 2026 meeting?,0.0,542979.3072430016,2026-04-29
 2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by June 2026 meeting?,0.0,784968.3769240015,2026-06-17
-2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by January 2027 meeting?,0.0155,44485.659804,2027-02-08
-2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by March 2027 meeting?,0.0385,31191.196192,2027-04-08
-2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will no Fed rate hikes happen in 2027?,0.034,33285.713981,2028-01-01
-2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will 1 Fed rate hike happen in 2027?,0.24,31140.824618,2028-01-01
-2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will 2 Fed rate hikes happen in 2027?,0.445,36531.044007,2028-01-01
-2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will 3 Fed rate hikes happen in 2027?,0.205,50358.921037,2028-01-01
-2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will 4 Fed rate hikes happen in 2027?,0.0595,4742.550549,2028-01-01
-2027-01-01,fed rate,How many Fed rate hikes in 2027?,Will 5 Fed rate hikes happen in 2027?,0.0085,2351.220078,2028-01-01
-2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will no Fed rate hikes happen in 2026?,0.0,140419.60613400003,2026-12-31
-2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will 1 Fed rate hike happen in 2026?,0.0,1247817.0460070001,2026-12-31
-2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will 2 Fed rate hikes happen in 2026?,0.999,398242.397291,2026-12-31
-2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will 3 Fed rate hikes happen in 2026?,0.0005,269864.2191,2026-12-31
-2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will 4 Fed rate hikes happen in 2026?,0.0005,104733.666478,2026-12-31
-2027-01-01,fed rate,How many Fed rate hikes in 2026?,Will 5 or more Fed rate hikes happen in 2026?,0.0005,92496.954993,2026-12-31
-2027-01-01,fed rate,Predicted Fed rate under each Fed Chair,Will Kevin Warsh be confirmed as Fed Chair and will rates hit 2.5% or lower in 2026?,0.0015,6464.654722,2027-01-01
-2027-01-01,fed rate,Predicted Fed rate under each Fed Chair,Will Kevin Warsh be confirmed as Fed Chair and will rates stay above 2.5% in 2026?,0.9995,13568.041011,2027-01-01
+2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by January 2027 meeting?,0.0125,44936.052929,2027-02-08
+2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by March 2027 meeting?,0.0325,31220.607957,2027-04-08
+2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will no Fed rate cuts happen in 2027?,0.395,177741.353766,2028-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will 1 Fed rate cut happen in 2027?,0.275,18225.130239,2028-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will 2 Fed rate cuts happen in 2027?,0.162,7416.78095,2028-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will 3 Fed rate cuts happen in 2027?,0.055,20233.045516,2028-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will 4 Fed rate cuts happen in 2027?,0.04,1798.42575,2028-01-01
+2027-01-01,fed rate,How many Fed rate cuts in 2027?,Will 5 Fed rate cuts happen in 2027?,0.035,1602.847034,2028-01-01
+2027-01-01,fed rate,Predicted Fed rate under each Fed Chair,Will Kevin Warsh be confirmed as Fed Chair and will rates hit 2.5% or lower in 2026?,0.0,6464.654722,2027-01-01
+2027-01-01,fed rate,Predicted Fed rate under each Fed Chair,Will Kevin Warsh be confirmed as Fed Chair and will rates stay above 2.5% in 2026?,1.0,13568.041011,2027-01-01
 2027-01-01,fed rate,Predicted Fed rate under each Fed Chair,Will Kevin Hassett be confirmed as Fed Chair and will rates hit 2.5% or lower in 2026?,0.0,15586.873285,2026-12-31
 2027-01-01,fed rate,Predicted Fed rate under each Fed Chair,Will Kevin Hassett be confirmed as Fed Chair and will rates stay above 2.5% in 2026?,0.0,11142.963933,2026-12-31
 2027-01-01,fed rate,Predicted Fed rate under each Fed Chair,Will Rick Rieder be confirmed as Fed Chair and will rates hit 2.5% or lower in 2026?,0.0,36110.890624,2026-12-31
@@ -64,6 +69,12 @@ data,tema,evento,mercato,prob_si,volume,fine
 2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by June 12?,0.0,1253483.915707,2024-06-12
 2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by July 31?,0.0,1727507.986293,2024-07-31
 2027-01-01,fed rate,Fed rate cut by...?,Fed rate cut by September 18?,1.0,20345317.826273,2024-09-18
+2027-01-01,fed rate,How many Fed rate cuts in 2025?,Will no Fed rate cuts happen in 2025?,0.0,3257922.893311,2025-12-10
+2027-01-01,fed rate,How many Fed rate cuts in 2025?,Will 1 Fed rate cut happen in 2025?,0.0,2906248.945921,2025-12-10
+2027-01-01,fed rate,How many Fed rate cuts in 2025?,Will 2 Fed rate cuts happen in 2025?,0.0,3706364.415322,2025-12-10
+2027-01-01,fed rate,How many Fed rate cuts in 2025?,Will 3 Fed rate cuts happen in 2025?,1.0,3568731.458998,2025-12-10
+2027-01-01,fed rate,How many Fed rate cuts in 2025?,Will 4 Fed rate cuts happen in 2025?,0.0,3089647.671223,2025-12-10
+2027-01-01,fed rate,How many Fed rate cuts in 2025?,Will 5 Fed rate cuts happen in 2025?,0.0,2273086.225375,2025-12-10
 2027-01-01,stock market crash,$DJT market cap on April 30?,$DJT market cap less than $1b on April 30?,0.0,72838.874206,2024-04-30
 2027-01-01,stock market crash,$DJT market cap on April 30?,$DJT market cap between $1b and $2b on April 30?,0.0,29621.423238,2024-04-30
 2027-01-01,stock market crash,$DJT market cap on April 30?,$DJT market cap between $2b and $3b on April 30?,0.0,51316.334013,2024-04-30
@@ -106,19 +117,19 @@ data,tema,evento,mercato,prob_si,volume,fine
 2027-01-01,bank failure,US bank failure by June 30?,US bank failure by June 30?,0.0,60338.289459,2024-06-30
 2027-01-01,bank failure,US bank failure in April?,US bank failure in April?,1.0,56886.521219,2024-04-30
 2027-01-01,bank failure,US bank failure in February?,US bank failure in February?,0.0,117045.907372,2024-02-29
-2027-01-01,bank failure,US bank failure by...?,"US bank failure by December 31, 2026?",0.0095,3090.376657,2027-01-01
-2027-01-01,bank failure,US bank failure by...?,"US bank failure by January 31, 2027?",0.33,2796.517314,2027-02-01
+2027-01-01,bank failure,US bank failure by...?,"US bank failure by December 31, 2026?",0.0,3205.376657,2027-01-01
+2027-01-01,bank failure,US bank failure by...?,"US bank failure by January 31, 2027?",0.235,3586.992575,2027-02-01
 2027-01-01,bank failure,US bank failure by January 31?,US bank failure by January 31?,1.0,693336.673599,2026-01-31
 2027-01-01,bank failure,US bank failure by October 31?,US bank failure by October 31?,1.0,204194.479453,2024-10-31
 2027-01-01,bank failure,US bank failure before December?,US bank failure before December?,0.0,145735.134524,2024-11-30
 2027-01-01,bank failure,US bank failure before September?,US bank failure before September?,0.0,121125.603379,2024-08-31
-2027-01-01,default,Which AI companies default before 2028?,Will OpenAI default before 2028?,0.085,98624.299186,2028-01-31
-2027-01-01,default,Which AI companies default before 2028?,Will Anthropic default before 2028?,0.055,77050.564773,2028-01-31
+2027-01-01,default,Which AI companies default before 2028?,Will OpenAI default before 2028?,0.085,103855.001798,2028-01-31
+2027-01-01,default,Which AI companies default before 2028?,Will Anthropic default before 2028?,0.055,77308.745274,2028-01-31
 2027-01-01,default,Which AI companies default before 2028?,Will Oracle default before 2028?,0.0,7505.106207,2028-01-31
-2027-01-01,default,Which AI companies default before 2028?,Will CoreWeave default before 2028?,0.185,164312.311612,2028-01-31
+2027-01-01,default,Which AI companies default before 2028?,Will CoreWeave default before 2028?,0.185,164372.313191,2028-01-31
 2027-01-01,default,Which AI companies default before 2028?,Will Nebius default before 2028?,0.125,51699.746996,2028-01-31
 2027-01-01,default,Which AI companies default before 2028?,Will Lambda default before 2028?,0.175,151839.020184,2028-01-31
-2027-01-01,default,Tennessee makes electric chair execution default in 2026?,Tennessee makes electric chair execution default in 2026?,0.022,2861.856401,2027-07-01
+2027-01-01,default,Tennessee makes electric chair execution default in 2026?,Tennessee makes electric chair execution default in 2026?,0.0,3755.507067,2027-07-01
 2027-01-01,default,Will Vanke default on debt by December 31?,Will Vanke default on debt by December 31?,0.0,5917.177614,2025-12-31
 2027-01-01,default,What will the announcers say during Germany vs Paraguay World Cup Match?,"Will the announcers say ""Goal"" 60+ times during the Germany vs Paraguay FIFA World Cup Match?",1.0,2775.620391,2026-06-29
 2027-01-01,default,What will the announcers say during Germany vs Paraguay World Cup Match?,"Will the announcers say ""Corner"" 10+ times during the Germany vs Paraguay FIFA World Cup Match?",1.0,858.7916150000001,2026-06-29
@@ -126,6 +137,6 @@ data,tema,evento,mercato,prob_si,volume,fine
 2027-01-01,default,What will the announcers say during Germany vs Paraguay World Cup Match?,"Will the announcers say ""Pressure"" 5+ times during the Germany vs Paraguay FIFA World Cup Match?",1.0,1433.1240260000004,2026-06-29
 2027-01-01,default,What will the announcers say during Germany vs Paraguay World Cup Match?,"Will the announcers say ""Bundesliga"" during the Germany vs Paraguay FIFA World Cup Match?",1.0,619.7784670000001,2026-06-29
 2027-01-01,default,What will the announcers say during Germany vs Paraguay World Cup Match?,"Will the announcers say ""Arsenal"" during the Germany vs Paraguay FIFA World Cup Match?",1.0,273.82,2026-06-29
-2027-01-01,default,"France defaults on debt by December 31, 2027?","France defaults on debt by December 31, 2027?",0.0315,31707.901008,2028-01-01
 2027-01-01,default,US defaults on debt in 2025?,US defaults on debt in 2025?,0.0,138353.934783,2025-12-31
-2027-01-01,default,US defaults on debt by 2027?,US defaults on debt by 2027?,0.0015,20980.976544,2027-01-01
+2027-01-01,default,"France defaults on debt by December 31, 2027?","France defaults on debt by December 31, 2027?",0.0315,31707.901008,2028-01-01
+2027-01-01,default,US defaults on debt by 2027?,US defaults on debt by 2027?,0.0,20980.976544,2027-01-01
