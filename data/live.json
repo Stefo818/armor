@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31T12:43:06Z",
+ "updated": "2027-01-01T02:13:56Z",
  "quotes": {
   "vwce": {
    "price": 173.14,
    "prev": 173.12,
-   "time": "2026-12-31T12:43:03Z",
+   "time": "2027-01-01T02:13:54Z",
    "open": false,
    "name": "VWCE",
    "ccy": "€",
@@ -45,8 +45,8 @@
      "2026-12-30T12:59:55Z"
     ],
     "Amsterdam": [
-     171.38,
-     "2026-12-31T12:22:01Z"
+     171.3,
+     "2026-12-31T13:20:00Z"
     ],
     "Quotrix": [
      173.14,
@@ -98,15 +98,15 @@
     ],
     "Tradegate": [
      173.14,
-     "2026-12-31T12:43:03Z"
+     "2027-01-01T02:13:54Z"
     ]
    }
   },
   "sp500": {
-   "price": 7331.44,
-   "prev": 7393.3798828125,
-   "chg": -0.008377749255992217,
-   "time": "2026-12-30T21:31:57Z",
+   "price": 7265.61,
+   "prev": 7331.52001953125,
+   "chg": -0.00898995288230342,
+   "time": "2026-12-31T21:30:26Z",
    "open": false,
    "name": "S&P 500",
    "ccy": "",
@@ -123,40 +123,40 @@
    "symbol": "ES=F"
   },
   "vix": {
-   "price": 17.96,
+   "price": 17.69,
    "prev": 16.809999465942383,
-   "chg": 0.06841169367004185,
-   "time": "2026-12-31T12:28:01Z",
-   "open": true,
+   "chg": 0.052349825224,
+   "time": "2026-12-31T21:15:01Z",
+   "open": false,
    "name": "VIX (paura)",
    "ccy": "",
    "symbol": "^VIX"
   },
   "eurusd": {
-   "price": 1.0588,
+   "price": 1.054,
    "prev": 1.0599957704544067,
-   "chg": -0.0011280898355794378,
-   "time": "2026-12-31T12:42:42Z",
-   "open": true,
+   "chg": -0.005656409790990358,
+   "time": "2026-12-31T22:29:44Z",
+   "open": false,
    "name": "Cambio EUR/USD",
    "ccy": "",
    "symbol": "EURUSD=X"
   },
   "vt": {
-   "price": 148.98,
-   "prev": 150.0449981689453,
-   "chg": -0.007097858522056022,
-   "time": "2026-12-30T21:00:00Z",
+   "price": 148.18,
+   "prev": 148.9600067138672,
+   "chg": -0.005236349883935398,
+   "time": "2026-12-31T21:00:00Z",
    "open": false,
    "name": "VT (azioni mondiali in dollari)",
    "ccy": "$",
    "symbol": "VT"
   },
   "ndx": {
-   "price": 27555.184,
-   "prev": 27755.990234375,
-   "chg": -0.007234698984952992,
-   "time": "2026-12-30T22:15:59Z",
+   "price": 27264.361,
+   "prev": 27551.94921875,
+   "chg": -0.010438035308016791,
+   "time": "2026-12-31T22:15:59Z",
    "open": false,
    "name": "Nasdaq 100",
    "ccy": "",
@@ -167,6 +167,7 @@
   "VWCE.F: 'close'",
   "VWCE.SG: 'NoneType' object is not subscriptable",
   "VWCE.BE: 'NoneType' object is not subscriptable",
-  "sp_fut: 'close'"
+  "sp_fut: 'close'",
+  "eurusd 1m: 'close'"
  ]
 }

@@ -11,7 +11,7 @@
  "divergence": false,
  "event": "2027-01-01",
  "minimi": {
-  "1s": "non_ancora",
+  "1s": "possibile",
   "1m": "non_ancora",
   "3m": "non_ancora",
   "1a": "non_ancora"
@@ -19,6 +19,6 @@
  "fase": "Rischio di contrazione lunga",
  "t1": false,
  "crescita": "giallo",
- "sent_day": "2026-12-31",
+ "sent_day": "2027-01-01",
  "move_day": "2026-11-22"
 }

@@ -247,3 +247,7 @@ date,serie,scala,verdetto,q,candidato
 2026-12-30,eur,1m,non_ancora,0.5653,0
 2026-12-30,eur,3m,non_ancora,0.5913,0
 2026-12-30,eur,1a,non_ancora,0.5997,0
+2026-12-31,usd,1s,possibile,0.5733,1
+2026-12-31,usd,1m,non_ancora,0.512,0
+2026-12-31,usd,3m,non_ancora,0.578,0
+2026-12-31,usd,1a,non_ancora,0.635,0
