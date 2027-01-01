@@ -10,7 +10,7 @@
    "minimo_livello": 169.22,
    "minimo_data": "2026-12-22",
    "candidato": false,
-   "q": 0.6784276468326123,
+   "q": 0.6761857044317118,
    "q_grezza": 0.6153333333333333,
    "r50": 0.006212460638710282,
    "r80": 0.018832851359937442,
@@ -20,9 +20,9 @@
    "fasce": [
     {
      "fascia": "bassa",
-     "n": 102,
-     "q_media": 0.5,
-     "reale": 0.549
+     "n": 104,
+     "q_media": 0.501,
+     "reale": 0.538
     },
     {
      "fascia": "media",
@@ -40,7 +40,7 @@
    "copertura80": {
     "tutto": 0.837,
     "taratura": 0.827,
-    "conferma": 0.845
+    "conferma": 0.846
    }
   },
   "1m": {
@@ -61,7 +61,7 @@
    "fasce": [
     {
      "fascia": "bassa",
-     "n": 161,
+     "n": 163,
      "q_media": 0.477,
      "reale": 0.54
     },
@@ -79,9 +79,9 @@
     }
    ],
    "copertura80": {
-    "tutto": 0.857,
+    "tutto": 0.858,
     "taratura": 0.848,
-    "conferma": 0.867
+    "conferma": 0.869
    }
   },
   "3m": {
@@ -108,9 +108,9 @@
     },
     {
      "fascia": "media",
-     "n": 62,
-     "q_media": 0.589,
-     "reale": 0.597
+     "n": 64,
+     "q_media": 0.59,
+     "reale": 0.578
     },
     {
      "fascia": "alta",
@@ -120,9 +120,9 @@
     }
    ],
    "copertura80": {
-    "tutto": 0.851,
+    "tutto": 0.852,
     "taratura": 0.81,
-    "conferma": 0.905
+    "conferma": 0.908
    }
   },
   "1a": {

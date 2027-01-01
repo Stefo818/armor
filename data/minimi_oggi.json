@@ -20,9 +20,9 @@
    "fasce": [
     {
      "fascia": "bassa",
-     "n": 284,
+     "n": 286,
      "q_media": 0.489,
-     "reale": 0.475
+     "reale": 0.472
     },
     {
      "fascia": "media",
@@ -38,9 +38,9 @@
     }
    ],
    "copertura80": {
-    "tutto": 0.788,
+    "tutto": 0.787,
     "taratura": 0.788,
-    "conferma": 0.789
+    "conferma": 0.787
    }
   },
   "1m": {
@@ -61,9 +61,9 @@
    "fasce": [
     {
      "fascia": "bassa",
-     "n": 311,
+     "n": 314,
      "q_media": 0.458,
-     "reale": 0.45
+     "reale": 0.449
     },
     {
      "fascia": "media",
@@ -79,9 +79,9 @@
     }
    ],
    "copertura80": {
-    "tutto": 0.789,
+    "tutto": 0.788,
     "taratura": 0.783,
-    "conferma": 0.8
+    "conferma": 0.798
    }
   },
   "3m": {

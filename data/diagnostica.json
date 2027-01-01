@@ -1,5 +1,5 @@
 {
- "data_utc": "2027-01-01T03:57:19Z",
+ "data_utc": "2027-01-01T13:12:29Z",
  "oggi": "2027-01-01",
  "ultima_previsione": "2026-12-31",
  "giorni_da_ultima": 1,
@@ -421,8 +421,8 @@
   {
    "nome": "btc",
    "chiave": false,
-   "ultima_data": "2026-12-30",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-31",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -4530,8 +4530,8 @@
   {
    "nome": "eth",
    "chiave": false,
-   "ultima_data": "2026-12-30",
-   "giorni_ritardo": 2,
+   "ultima_data": "2026-12-31",
+   "giorni_ritardo": 1,
    "stato": "ok"
   },
   {
@@ -6350,8 +6350,8 @@
   {
    "nome": "fear_greed",
    "chiave": false,
-   "ultima_data": "2026-12-31",
-   "giorni_ritardo": 1,
+   "ultima_data": "2027-01-01",
+   "giorni_ritardo": 0,
    "stato": "ok"
   },
   {

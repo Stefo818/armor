@@ -1,10 +1,10 @@
 {
- "updated": "2027-01-01T03:56:14Z",
+ "updated": "2027-01-01T13:10:43Z",
  "quotes": {
   "vwce": {
    "price": 173.14,
    "prev": 173.12,
-   "time": "2027-01-01T03:56:13Z",
+   "time": "2027-01-01T13:10:41Z",
    "open": false,
    "name": "VWCE",
    "ccy": "€",
@@ -98,7 +98,7 @@
     ],
     "Tradegate": [
      173.14,
-     "2027-01-01T03:56:13Z"
+     "2027-01-01T13:10:41Z"
     ]
    }
   },
@@ -136,8 +136,8 @@
    "price": 1.0552,
    "prev": 1.0539628267288208,
    "chg": 0.001173830081862448,
-   "time": "2027-01-01T03:29:44Z",
-   "open": true,
+   "time": "2027-01-01T04:29:45Z",
+   "open": false,
    "name": "Cambio EUR/USD",
    "ccy": "",
    "symbol": "EURUSD=X"
@@ -167,6 +167,7 @@
   "VWCE.F: 'close'",
   "VWCE.SG: 'NoneType' object is not subscriptable",
   "VWCE.BE: 'NoneType' object is not subscriptable",
-  "sp_fut: 'close'"
+  "sp_fut: 'close'",
+  "vix 1m: 'close'"
  ]
 }
