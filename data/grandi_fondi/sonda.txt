@@ -59,7 +59,7 @@ file nel pacchetto: DERIV_HOLDING.tsv, DERIV_TRANS.tsv, FOOTNOTES.tsv, NONDERIV_
 0  0001709048-26-000199  31-JUL-2026      29-JUL-2026              NaN                 NaN                 0                     NaN                  NaN             4  0001709048  GLOBALFOUNDRIES Inc.                 GFS     NaN          0
 1  0001437749-26-025288  31-JUL-2026      30-JUL-2026              NaN                 NaN               NaN          
 Description:           Master Index of EDGAR Dissemination Feed by Form Type
-Last Data Received:    September 30, 2026
+Last Data Received:    January 2, 2027
 Comments:              webmaster@sec.gov
 Anonymous FTP:         ftp://ftp.sec.gov/edgar/
 
@@ -68,9 +68,3 @@ Anonymous FTP:         ftp://ftp.sec.gov/edgar/
 
 Form Type   Company Name                                                  CIK         Date Filed  File Name
 ---------------------------------------------------------------------------------------------------------------------------------------------
-1                Bitnomial Exchange, LLC (Security Futures Product Exchange)   2154047     2026-09-04  edgar/data/2154047/9999999997-26-001474.txt         
-1                Coinbase Derivatives, LLC (Security Futures Product Exchange  2154036     2026-09-01  edgar/data/2154036/9999999997-26-001472.txt         
-13F-HR           13D Management LLC                                            1600133     2026-08-14  edgar/data/1600133/0001172661-26-003515.txt         
-N-PX             13D Management LLC                                            1600133     2026-08-31  edgar/data/1600133/0001172661-26-004225.txt         
-SC 13D/A         GENCO SHIPPING & TRADING LTD                                  1326200     2026-07-08  edgar/data/1326200/0001104659-26-081696.txt         
-SC 13D/A         GENCO SHIPPING & TRADING LTD                                  1326200     2026-07-08  edgar/data/1326200/0001104659-26-081818.txt         
