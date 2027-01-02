@@ -1,5 +1,5 @@
 {
-"date": "2027-01-01",
+"date": "2027-01-02",
 "segnali": [
 {
 "segnale": "Utili in calo (12 mesi)",
@@ -84,7 +84,7 @@
 "totale": 13,
 "percentile_accesi": 54,
 "analoghi": {
-"data": "2027-01-01",
+"data": "2027-01-02",
 "colonne": [
 "eps_g12",
 "eps_g3",
